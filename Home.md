@@ -1,6 +1,6 @@
 Welcome to the maps wiki!
 
-* [[Fallout London]]
+* Articles: [[Fallout London]]
 
 ## License
 
