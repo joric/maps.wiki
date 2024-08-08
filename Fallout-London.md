@@ -20,3 +20,4 @@ Download xEdit from nexus, load LondonWorldSpace.esm.
 * https://github.com/TES5Edit (xEdit on github)
 * https://www.nexusmods.com/fallout4/mods/2737/ (xEdit on Nexus)
 * https://github.com/TES5Edit/TES5Edit/issues/655 (a way to fully automate xEdit)
+* https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map
