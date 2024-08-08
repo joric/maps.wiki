@@ -1,6 +1,6 @@
 ## Fallout London Interactive Map
 
-* https://joric.github.io/maps/fallout-london/
+* Live map: https://joric.github.io/maps/fallout-london/
 
 ### Images
 
