@@ -5,7 +5,7 @@
 ### Images
 
 * The map image (`WorldMap_d.DDS`) is in `textures13.ba` (searched in `*textures.ba2`, by pip-boy).
-* Run `py gentiles.py -t png -w 512 WorldMap_d.DDS 0-2 ..\tiles\folon\base` to make tiles.
+* Run `py gentiles.py -t png -w 512 WorldMap_d.DDS 0-2 ..\tiles\LondonWorld` to make tiles.
 
 ### xEdit
 
