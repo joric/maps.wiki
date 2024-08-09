@@ -1,12 +1,12 @@
 * Live map: https://joric.github.io/maps/fallout-london/
 * Scripts directory: https://github.com/joric/maps/tree/main/fallout-london/scripts
 
-### Images
+## Images
 
 * The map image (`WorldMap_d.DDS`) is in `textures13.ba` (searched in `*textures.ba2`, by pip-boy).
 * Run `py gentiles.py -t png -w 512 WorldMap_d.DDS 0-2 ..\tiles\LondonWorld` to make tiles.
 
-### Markers
+## Markers
 
 I export markers unchanged, directly from the game data files. Download [xEdit](https://www.nexusmods.com/fallout4/mods/2737/) from nexus, load `LondonWorldSpace.esm`:
 * Copy [Export Markers.fo4pas](https://github.com/joric/maps/blob/main/fallout-london/scripts/Export%20Markers.fo4pas) to scripts directory as `*.pas`, right click on any esm, click `Apply Script...`.
