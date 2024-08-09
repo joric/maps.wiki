@@ -14,7 +14,7 @@ Download [xEdit](https://www.nexusmods.com/fallout4/mods/2737/) from nexus, load
 
 * Copy `*.fo4pas` to scripts directory as `*.pas`, right click on any esm, "Apply Script..."
 * You can click on `*.fo4pas` file and it launches xEdit automatically if you ever ran it before.
-* You can play with a built-in `Worldspace browser` script (press Alt+F3 in xEdit for markers/locations).
+* You can play with a built-in [Worldspace browser](https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Build/Edit%20Scripts/Worldspace%20browser.pas) script (press Alt+F3 in xEdit for markers/locations).
 
 ## References
 
