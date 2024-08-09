@@ -13,7 +13,7 @@ I export Pip-Boy markers unchanged, directly from the game data files. Download 
 * Alternatively, you can just click on `*.fo4pas` file and it launches xEdit and runs export automatically (see [#655](https://github.com/TES5Edit/TES5Edit/issues/655)).
 * You can also play with a built-in [Worldspace browser.pas](https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Build/Edit%20Scripts/Worldspace%20browser.pas) script (press Alt+F3 in xEdit to see markers/locations).
 
-I would much rather just export all the data into a single json and work with that. If you have the tools, let me know.
+I would much rather just export all the data into a large json and work with that. If you have the tools, let me know.
 
 ## References
 
