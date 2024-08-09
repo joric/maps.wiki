@@ -14,7 +14,7 @@ Download [xEdit](https://www.nexusmods.com/fallout4/mods/2737/) from nexus, load
 
 * Copy `*.fo4pas` to scripts directory as `*.pas`, right click on any esm, "Apply Script..."
 * You can click on `*.fo4pas` file and it launches xEdit automatically if you ever ran it before.
-* Alt+F3 for Worldspace browser script, overlay map markers/locations.
+* You can also play with a built-in `Worldspace browser` script (Alt+F3 in xEdit for map markers/locations).
 
 ## References
 
