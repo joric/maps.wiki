@@ -10,7 +10,7 @@
 
 ### Markers
 
-I export markers directly for the data files. Download [xEdit](https://www.nexusmods.com/fallout4/mods/2737/) from nexus, load `LondonWorldSpace.esm`.
+I export markers unchanged, directly from the game data files. Download [xEdit](https://www.nexusmods.com/fallout4/mods/2737/) from nexus, load `LondonWorldSpace.esm`.
 
 * Copy [Export Markers.fo4pas](https://github.com/joric/maps/blob/main/fallout-london/scripts/Export%20Markers.fo4pas) to scripts directory as `*.pas`, right click on any esm, click "Apply Script..."
 * You can also just click on `*.fo4pas` file and it launches xEdit and runs export automatically (see xEdit issue [#655](https://github.com/TES5Edit/TES5Edit/issues/655)).
