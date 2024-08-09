@@ -10,7 +10,7 @@
 
 ### Markers
 
-Download xEdit from nexus, load LondonWorldSpace.esm.
+Download `xEdit` from nexus, load `LondonWorldSpace.esm`.
 
 * Copy `*.fo4pas` to scripts directory as `*.pas`, right click on any esm, "Apply Script..."
 * You can click on `*.fo4pas` file and it launches xEdit automatically if you ever ran it before.
