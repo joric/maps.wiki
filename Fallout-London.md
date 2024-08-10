@@ -16,7 +16,7 @@ The result is here: [markers.json](https://github.com/joric/maps/blob/main/fallo
 
 * You can also play with a built-in [Worldspace browser.pas](https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Build/Edit%20Scripts/Worldspace%20browser.pas) script (press Alt+F3 in xEdit to see markers/locations).
 
-Custom exports are bad, it's easier to parse all data on a client. If you managed to convert esm to JSON, let me know.
+Custom exports are bad, it's easier to parse all data on a client. If you managed to convert the entire esm to JSON, let me know.
 
 ## References
 
