@@ -22,7 +22,7 @@ let me know. You can zip 200 MB JSON into about 10 MB, and parse it on the clien
 Marker coordinates don't really match the pictures (except the base map).
 Couldn't find proper transformations for the markers, so I did it by hands, didn't take long.
 Some world transformations help (i.e. offsets), but they're still a little off.
-Regions on the base map are rather randomly scaled and rotated in comparison to separate region maps.
+Regions on the base map are also rather randomly scaled and rotated in comparison to separate region maps and need separate transformations (game doesn have it as it doesn't draw region markers on the base map).
 
 ## References
 
