@@ -50,7 +50,7 @@ begin
 end;
 ```
 
-It is also possible to query esm for the base item ID (file index matches load order):
+It is also possible to query ESMs for the base item ID (file index matches load order):
 
 ```pas
 items := RecordByFormID(FileByIndex(0), $00023736, False); // Stimpack
