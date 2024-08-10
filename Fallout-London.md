@@ -19,7 +19,7 @@ The result is here: [markers.json](https://github.com/joric/maps/blob/main/fallo
 Custom exports are bad, it's much more handy to have all the data on the client. If you've managed to convert entire ESMs to JSON,
 let me know. You can easily zip a 200 MB JSON into about 10 MB, and parse it on the client, I've done that before
 
-* While in xEdit, you can also play with a built-in [Worldspace browser.pas](https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Build/Edit%20Scripts/Worldspace%20browser.pas) script (press Alt+F3 to see markers/locations).
+* While in xEdit, you can also play with a built-in [Worldspace browser](https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Build/Edit%20Scripts/Worldspace%20browser.pas) script (press Alt+F3 to see markers/locations).
 
 Marker coordinates don't really match the Pip-Boy map images (except the base map).
 Couldn't find proper transformations for the markers, so I did it by hands, didn't take long.
