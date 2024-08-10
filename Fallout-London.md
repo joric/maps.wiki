@@ -50,6 +50,18 @@ begin
 end;
 ```
 
+It is also possible to query root for the base ID:
+
+```pas
+  items := RecordByFormID(FileByIndex(0), $00023736, False); // Stimpack
+  for i := 0 to Pred(ReferencedByCount(items)) do begin
+    e := ReferencedByIndex(items, i);  
+    ref := LinksTo(ElementBySignature(e, 'NAME'));
+      if not Assigned(ref) then continue;
+    // e is instance, ref is base item
+  end;
+```
+
 ## References
 
 * https://github.com/TES5Edit (xEdit on GitHub)
