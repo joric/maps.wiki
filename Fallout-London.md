@@ -63,7 +63,7 @@ end;
 ```
 
 There are issues with worldspaces. Internal cells don't belong to worldspace even if you climb up the hierarchy and references.
-The closest thing is parent location (PNAM), they are called similarly to wordspaces.
+The closest thing is parent location (PNAM) that links to LCTN, they are similar to worldspaces but have a different type.
 
 ## References
 
