@@ -62,7 +62,7 @@ for i := 0 to Pred(ReferencedByCount(items)) do begin
 end;
 ```
 
-There are issues with worldspaces. Internal cells don't belong to worldspace even if you climb up the hierarchy.
+There are issues with worldspaces. Internal cells don't belong to worldspace even if you climb up the hierarchy and references.
 The closest thing is parent location (PNAM), they are called similarly to wordspaces.
 
 ## References
