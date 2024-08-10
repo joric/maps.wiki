@@ -19,7 +19,7 @@ let me know. You can zip 200 MB JSON into about 10 MB, and parse it on the clien
 
 * While in xEdit, you can also play with a built-in [Worldspace browser.pas](https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Build/Edit%20Scripts/Worldspace%20browser.pas) script (press Alt+F3 to see markers/locations).
 
-Tried adding Westminster makers to the London map, it's still kind of distorted (not uniformly), so it's separate maps for now.
+Couldn't find projection info for the Pip-Boy maps, so I did it by hands. World nodes don't seem to match the scale.
 
 ## References
 
