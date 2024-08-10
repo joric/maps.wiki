@@ -30,6 +30,10 @@ Some world transformations (i.e. offsets) help, but they're still a little off.
 
 Regions on the base map are rather randomly scaled and rotated in comparison to separate region maps and need separate transformations (game doesn't have this info as it doesn't draw region markers on the base map).
 
+## Items
+
+Items are usually placed objects, i.e. `REFR` instanced objects with their own form ID. NPCs are placed by `ACHR`, not `REFR`.
+
 No reason to iterate over worldspaces and cells. if you go to an item's base record, you'll see a Referenced By tab. you can iterate over item base records, and each of their Referenced By records, and filter for placed objects.
 
 ```pas
