@@ -19,8 +19,9 @@ let me know. You can zip 200 MB JSON into about 10 MB, and parse it on the clien
 
 * While in xEdit, you can also play with a built-in [Worldspace browser.pas](https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Build/Edit%20Scripts/Worldspace%20browser.pas) script (press Alt+F3 to see markers/locations).
 
-The bitmap maps don't match the world scale. Couldn't find proper marker transformations for the Pip-Boy maps other than the base map, so I did it by hands, didn't take long. Regions on the base map also don't match child maps, because they're never
-supposed to, so they're rather randomly scaled and rotated.
+Marker coordinates don't really match world coordinates. Moreover, marker coordinates don't match maps other than the base map.
+Couldn't find transformation info for the child maps, so I did it by hands. Some world transformations help, but they're still a little off.
+Pip-Boy maps also don't match the rotation on the base map, they're rather randomly rotated.
 
 ## References
 
