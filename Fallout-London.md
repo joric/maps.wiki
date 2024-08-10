@@ -32,7 +32,7 @@ Regions on the base map are rather randomly scaled and rotated in comparison to 
 
 ## Items
 
-Items are usually placed objects, i.e. REFR instanced objects with their own form ID. NPCs are placed by ACHR, not REFR. Click on the NPC, look at the "reference" tab at the bottom, it will show where the ACHR is.You can Ctrl-click on it to go right to the record in question.
+Items are usually placed objects, i.e. REFR instanced objects with their own form ID. NPCs are placed by ACHR, not REFR. Click on the NPC, look at the "reference" tab at the bottom, it will show where the ACHR is. You can Ctrl-click on it to go right to the record in question.
 
 No reason to iterate over worldspaces and cells. if you go to an item's base record, you'll see a Referenced By tab. you can iterate over item base records, and each of their Referenced By records, and filter for placed objects.
 
@@ -61,6 +61,9 @@ for i := 0 to Pred(ReferencedByCount(items)) do begin
   // e is instance, ref is base item
 end;
 ```
+
+There are issues with worldspaces. Internal cells don't belong to worldspace even if you climb up the hierarchy.
+The closest thing is parent location (PNAM), they are called similarly to wordspaces.
 
 ## References
 
