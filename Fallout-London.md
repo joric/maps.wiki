@@ -19,7 +19,6 @@ The result is here: [markers.json](https://github.com/joric/maps/blob/main/fallo
 Markers are "placed objects" in the worldspace cells (e.g. search for the form ID `0728B6FE` in xEdit). Object signature is `REFR`.
 They can be found by collecting `STAT` entries (form ID `00000010`) using `RecordByFormID`.
 
-
 Custom exports are bad, it's much more handy to have all the data on the client. If you've managed to convert entire ESMs to JSON,
 let me know. You can easily zip a 200 MB JSON into about 10 MB, and parse it on the client, I've done that before
 
@@ -30,6 +29,22 @@ Couldn't find proper transformations for the markers, so I did it by hands, didn
 Some world transformations (i.e. offsets) help, but they're still a little off.
 
 Regions on the base map are rather randomly scaled and rotated in comparison to separate region maps and need separate transformations (game doesn't have this info as it doesn't draw region markers on the base map).
+
+No reason to iterate over worldspaces and cells. if you go to an item's base record, you'll see a Referenced By tab. you can iterate over item base records, and each of their Referenced By records, and filter for placed objects.
+
+```pas
+// just to make sure you get the idea that you'd be processing ARMO records, e.g.
+if Signature(e) <> 'ARMO' then
+  exit;
+
+for i := 0 to Pred(ReferencedByCount(e)) do
+begin
+  r := ReferencedByIndex(e, i);
+  if Signature(r) <> 'REFR' then
+    Continue;
+  // do work on references
+end;
+```
 
 ## References
 
