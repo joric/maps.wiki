@@ -16,7 +16,7 @@ I export Pip-Boy markers unchanged, directly from the `LondonWorldSpace.esm` and
 
 The result is here: [markers.json](https://github.com/joric/maps/blob/main/fallout-london/markers.json) (I only export Pip-Boy markers and Worldspace info).
 
-Markers are "placed objects" in the first worldspace cell (e.g. search for editor ID `0728B6FE` in xEdit). Object signature is `REFR`.
+Markers are "placed objects" in the worldspace cells (e.g. search for editor ID `0728B6FE` in xEdit). Object signature is `REFR`.
 
 
 Custom exports are bad, it's much more handy to have all the data on the client. If you've managed to convert entire ESMs to JSON,
