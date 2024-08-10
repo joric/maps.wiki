@@ -1,5 +1,5 @@
 * Live map: https://joric.github.io/maps/fallout-london/
-* Repository: https://github.com/joric/maps/
+* GitHub repository: https://github.com/joric/maps/
 * Scripts directory: https://github.com/joric/maps/tree/main/fallout-london/scripts/
 
 ## Images
