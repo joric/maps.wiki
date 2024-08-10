@@ -53,7 +53,7 @@ end;
 It is also possible to query ESMs for the base item ID (file index matches load order):
 
 ```pas
-items := RecordByFormID(FileByIndex(0), $00023736, False); // Stimpack
+items := RecordByFormID(FileByIndex(7), $00023736, False); // Stimpack
 for i := 0 to Pred(ReferencedByCount(items)) do begin
   e := ReferencedByIndex(items, i);  
   ref := LinksTo(ElementBySignature(e, 'NAME'));
