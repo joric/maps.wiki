@@ -35,6 +35,8 @@ Navigation:
 * For the open world markers, you can use `player.moveto <marker formID>`, e.g. `player.moveto 0719DC17` (crashed plane).
 * For the items in the interior cells, you can use `CenterOnCell <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
 
+The `player.moveto` command essentially centers the player on the object (use instance id for items in the player location).
+
 ## Items
 
 Items are usually placed objects, i.e. REFR instanced objects with their own form ID. NPCs are placed by ACHR, not REFR. Click on the NPC, look at the "reference" tab at the bottom, it will show where the ACHR is. You can Ctrl-click on it to go right to the record in question.
