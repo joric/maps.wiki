@@ -35,7 +35,7 @@ Navigation:
 * For the open world markers, you can use `player.moveto <marker formID>`, e.g. `player.moveto 0719DC17` (crashed plane).
 * For the items in the interior cells, you can use `CenterOnCell <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
 
-The `player.moveto` command essentially centers the player on the object (use instance id for items in the player location).
+The `player.moveto` command essentially centers the player on the object (use instance id for the items).
 
 ## Items
 
