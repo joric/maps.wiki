@@ -65,9 +65,10 @@ end;
 ```
 
 There are issues with worldspaces. Internal cells don't belong to worldspace even if you climb up the hierarchy and references.
-The closest thing is parent location (PNAM) that links to LCTN but that doesn't give item location in the external world.
+The closest thing is parent location (PNAM) that links to LCTN but that doesn't give item location in the external world. You can't
+use item coordinates as is because they are relative to the internal cell. 
 
-All item coordinates are relative to the cell (cell can be huge, e.g. world is a cell too). They may be intrinsically connected through a door, a quest or a even a script. All door refs are always persistent, so for interior cells they are located in Persistent cell child group. Having a FormID of interior cell as an input, to find exterior door one should traverse persistent referenses of DOOR records of that cell and look for XTEL subrecord.
+They may be intrinsically connected through a door, a quest or a even a script. All door refs are always persistent, so for interior cells they are located in Persistent cell child group. Having a FormID of interior cell as an input, to find exterior door one should traverse persistent referenses of DOOR records of that cell and look for XTEL subrecord.
 
 ## References
 
