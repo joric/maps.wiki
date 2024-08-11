@@ -2,6 +2,7 @@
 * GitHub repository: https://github.com/joric/maps/
 * Scripts directory: https://github.com/joric/maps/tree/main/fallout-london/scripts/
 * Reddit: https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map
+* Discord: https://discord.gg/falloutwiki
 
 ## Images
 
