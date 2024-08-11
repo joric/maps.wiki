@@ -29,6 +29,8 @@ let me know. You can easily zip a 200 MB JSON into about 10 MB, and parse it on 
 
 Regions on the base map are rather randomly scaled and rotated in comparison to separate region maps and need separate transformations (game doesn't have this info as it doesn't draw region markers on the base map).
 
+**Careful with form_ids in the map popups. if it's a marker, it's a marker instance form id. i'm still figuring out how to get location id from the marker instance.**
+
 ## Items
 
 Items are usually placed objects, i.e. REFR instanced objects with their own form ID. NPCs are placed by ACHR, not REFR. Click on the NPC, look at the "reference" tab at the bottom, it will show where the ACHR is. You can Ctrl-click on it to go right to the record in question.
