@@ -30,15 +30,6 @@ let me know. You can easily zip a 200 MB JSON into about 10 MB, and parse it on 
 
 Regions on the base map are rather randomly scaled and rotated in comparison to separate region maps and need separate transformations (game doesn't have this info as it doesn't draw region markers on the base map).
 
-### Navigation
-
-Open world markers don't have any info besides their own coordinates in a top level cell. But you can navigate between them.
-
-* For the open world markers, you can use `player.moveto <marker formID>`, e.g. `player.moveto 0719DC17` (crashed plane).
-* For the items in the interior cells, you can use `CenterOnCell <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
-
-The `player.moveto` command essentially centers the player on the object (use instance id for the items, not the base id).
-
 ## Items
 
 Items are usually placed objects, i.e. REFR instanced objects with their own form ID. NPCs are placed by ACHR, not REFR. Click on the NPC, look at the "reference" tab at the bottom, it will show where the ACHR is. You can Ctrl-click on it to go right to the record in question.
@@ -75,6 +66,15 @@ There are issues with item coordinates in the external world. Interior cells don
 are relative to the interior cell so you need to figure out how to get to that cell from the external world.
 
 Interior cells may be intrinsically connected to the world through a door, a quest or a even a script. All door refs are always persistent, so for interior cells they are located in Persistent cell child group. Having a FormID of interior cell as an input, to find exterior door one should traverse persistent references of DOOR records of that cell and look for XTEL subrecord.
+
+## Console Commands
+
+Open world markers don't have any info besides their own coordinates in a top level cell. But you can navigate between them.
+
+* For the open world markers, you can use `player.moveto <marker formID>`, e.g. `player.moveto 0719DC17` (crashed plane).
+* For the items in the interior cells, you can use `CenterOnCell <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
+
+The `player.moveto` command essentially centers the player on the object (use instance id for the items, not the base id).
 
 ## References
 
