@@ -30,7 +30,9 @@ let me know. You can easily zip a 200 MB JSON into about 10 MB, and parse it on 
 
 Regions on the base map are rather randomly scaled and rotated in comparison to separate region maps and need separate transformations (game doesn't have this info as it doesn't draw region markers on the base map).
 
-Navigation:
+### Navigation
+
+Markers have no references to the cells or locations or anything. The game doesn't put any information on the markers.
 
 * For the open world markers, you can use `player.moveto <marker formID>`, e.g. `player.moveto 0719DC17` (crashed plane).
 * For the items in the interior cells, you can use `CenterOnCell <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
