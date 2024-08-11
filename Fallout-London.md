@@ -19,14 +19,15 @@ The result is here: [markers.json](https://github.com/joric/maps/blob/main/fallo
 Markers are "placed objects" in the worldspace cells (e.g. search for the form ID `0728B6FE` in xEdit). Object signature is `REFR`.
 They can be found by collecting `STAT` entries (form ID `00000010`) using `RecordByFormID`.
 
+Marker coordinates don't really match the Pip-Boy map images (except the base map).
+Couldn't find proper transformations for the markers, so I did it by hands, didn't take long.
+Some world transformations help, but they're still a little off.
+
 Custom exports are bad, it's much more handy to have all the data on the client. If you've managed to convert entire ESMs to JSON,
 let me know. You can easily zip a 200 MB JSON into about 10 MB, and parse it on the client, I've done that before
 
 * While in xEdit, you can also play with a built-in [Worldspace browser](https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Build/Edit%20Scripts/Worldspace%20browser.pas) script (press Alt+F3 to see markers/locations).
 
-Marker coordinates don't really match the Pip-Boy map images (except the base map).
-Couldn't find proper transformations for the markers, so I did it by hands, didn't take long.
-Some world transformations (i.e. offsets) help, but they're still a little off.
 
 Regions on the base map are rather randomly scaled and rotated in comparison to separate region maps and need separate transformations (game doesn't have this info as it doesn't draw region markers on the base map).
 
