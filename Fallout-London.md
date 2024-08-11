@@ -19,6 +19,8 @@ The result is here: [markers.json](https://github.com/joric/maps/blob/main/fallo
 Markers are "placed objects" in the worldspace cells (e.g. search for the form ID `0728B6FE` in xEdit). Object signature is `REFR`.
 They can be found by collecting references to `STAT` entries (form ID `00000010`) using `RecordByFormID`.
 
+You can browse markers in xEdit by selecting `Static` - `Map Marker` and then clicking on the "Referenced By" tab below.
+
 Marker coordinates don't really match the Pip-Boy map images (except the base map).
 Couldn't find proper transformations for the markers, so I did it by hands, didn't take long.
 Some world transformations help, but they're still a little off.
