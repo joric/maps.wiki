@@ -37,7 +37,7 @@ Open world markers don't have any info besides their own coordinates in a top le
 * For the open world markers, you can use `player.moveto <marker formID>`, e.g. `player.moveto 0719DC17` (crashed plane).
 * For the items in the interior cells, you can use `CenterOnCell <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
 
-The `player.moveto` command essentially centers the player on the object (use instance id for items, not the object id).
+The `player.moveto` command essentially centers the player on the object (use instance id for the items, not the base id).
 
 ## Items
 
