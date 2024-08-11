@@ -21,9 +21,9 @@ The result is here: [markers.json](https://github.com/joric/maps/blob/main/fallo
 Markers are "placed objects" in the worldspace cells so their object signature is REFR.
 They can be found by collecting references to STAT entries (form ID $00000010). You can browse markers in xEdit by selecting "Static" - "Map Marker" in the file content browser and then clicking on the "Referenced By" tab below.
 
-Marker coordinates don't precisely align with the Pip-Boy map images (except for the base map). Regions on the base map are also arbitrarily scaled and rotated compared to individual region maps, requiring separate transformations (which the game doesn't provide as it doesn't render them there). In summary, I couldn't find accurate transformations for the markers in the game data, so I manually adjusted them, which didn't take long.
+I've noticed the marker coordinates don't quite line up with the Pip-Boy map images, except for the base map. The regions on the base map are all over the place compared to the separate region maps - they're scaled and rotated randomly. The game doesn't help here since it doesn't draw them that way. Long story short, I couldn't find any good way to transform the markers using the game data, so I just tweaked them by hand. Didn't take too long, thankfully.
 
-Custom export has limitations; it's far more convenient to have all the data on the client side. If you've successfully converted entire ESMs to JSON, please inform me. It's straightforward to compress a 200 MB JSON file to about 10 MB and parse it on the client, which I've done previously.
+As for custom export, it's not great. It's way handier to keep all the data on the client side. By the way, if you've managed to turn those whole ESMs into JSON, let me know! I've done this before - you can zip up a 200 MB JSON file to about 10 MB and parse it on the client. Works like a charm.
 
 ## Items
 
