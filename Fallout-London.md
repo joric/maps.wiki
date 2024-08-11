@@ -33,7 +33,7 @@ Regions on the base map are rather randomly scaled and rotated in comparison to 
 Navigation:
 
 * For the open world markers, you can use `player.moveto <marker formID>`, e.g. `player.moveto 0719DC17` (crashed plane).
-* For the items in the interior cells, you can use `coc <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
+* For the items in the interior cells, you can use `CenterOnCell <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
 
 ## Items
 
