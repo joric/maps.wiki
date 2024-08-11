@@ -27,9 +27,9 @@ Generally, custom export is not great. It's way handier to keep all the data on 
 
 ## Items
 
-Items are the "placed objects" as well, i.e. REFR-instanced objects with their own form ID. NPCs are placed by ACHR, not REFR. Click on the NPC, look at the "reference" tab at the bottom, it will show where the ACHR is. You can Ctrl-click on it to go right to the record in question.
+Items also represent "placed objects", the REFR-instanced objects with their own form ID. NPCs are placed using ACHR, not REFR. To find an NPC's reference, click on the NPC and look at the "reference" tab at the bottom. You can Ctrl-click this to go straight to that record.
 
-There is no reason to iterate over worldspaces and cells. if you go to an item's base record, you'll see a Referenced By tab. you can iterate over item base records, and each of their Referenced By records, and filter for placed objects.
+You don't need to go through worldspaces and cells. Instead, go to an item's base record and look at the Referenced By tab. You can go through item base records and their Referenced By records, then filter for placed objects. This is an easier way to find what you need.
 
 ```pas
 // just to make sure you get the idea that you'd be processing ARMO records, e.g.
