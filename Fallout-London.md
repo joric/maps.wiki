@@ -67,7 +67,7 @@ are relative to the interior cell so you need to figure out how to get to that c
 
 Interior cells may be intrinsically connected to the world through a door, a quest or a even a script. All door refs are always persistent, so for interior cells they are located in Persistent cell child group. Having a FormID of interior cell as an input, to find exterior door one should traverse persistent references of DOOR records of that cell and look for XTEL subrecord.
 
-## Console Commands
+## Navigation
 
 Open world markers don't have any info besides their own coordinates in a top level cell. But you can navigate between them.
 
