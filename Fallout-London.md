@@ -59,7 +59,7 @@ end;
 
 I've run into some problems with item coordinates in the outside world. The tricky part is that interior cells don't really belong to the worldspace, even if you try to trace back through the hierarchy and references. The closest thing we've got is this parent location (PNAM) that links to LCTN, but that's not much help either. The item coordinates are all relative to the interior cell, so you've got to figure out how to get to that cell from the outside world. It's a bit of a puzzle.
 
-Now, interior cells might be connected to the world in sneaky ways - through a door, a quest, or even a script. All door references are always persistent. For interior cells, you'll find them in the Persistent cell child group. So, if you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and keep an eye out for the XTEL subrecord.
+Interior cells might be connected to the world in sneaky ways - through a door, a quest, or even a script. All door references are always persistent. For interior cells, you'll find them in the Persistent cell child group. So, if you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and keep an eye out for the XTEL subrecord.
 
 ## Navigation
 
