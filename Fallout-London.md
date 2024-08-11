@@ -56,9 +56,9 @@ It is also possible to query ESMs for the base item ID (file index matches load 
 items := RecordByFormID(FileByIndex(7), $00023736, False); // Stimpack
 for i := 0 to Pred(ReferencedByCount(items)) do begin
   e := ReferencedByIndex(items, i);  
-  ref := LinksTo(ElementBySignature(e, 'NAME'));
-  if not Assigned(ref) then continue;
-  // e is instance, ref is base item
+  r := LinksTo(ElementBySignature(e, 'NAME'));
+  if not Assigned(r) then continue;
+  // e is instance, r is base item
 end;
 ```
 
