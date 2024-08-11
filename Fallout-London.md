@@ -13,6 +13,7 @@
 I export Pip-Boy markers unchanged, directly from the `LondonWorldSpace.esm` and other esm files, using the [xEdit](https://www.nexusmods.com/fallout4/mods/2737/) tool:
 * Copy [Export Markers.fo4pas](https://github.com/joric/maps/blob/main/fallout-london/scripts/Export%20Markers.fo4pas) to scripts directory, rename to `*.pas`, right click on any esm, click `Apply Script...`
 * Alternatively, you can just click on `*.fo4pas` file and it launches xEdit and runs export automatically (see [#655](https://github.com/TES5Edit/TES5Edit/issues/655))
+* While in xEdit, you can also play with a built-in [Worldspace browser](https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Build/Edit%20Scripts/Worldspace%20browser.pas) script (press Alt+F3 to see markers/locations).
 
 The result is here: [markers.json](https://github.com/joric/maps/blob/main/fallout-london/markers.json) (I only export Pip-Boy markers and Worldspace info).
 
@@ -24,8 +25,6 @@ You can browse markers in xEdit by selecting `Static` - `Map Marker` and then cl
 Marker coordinates don't really match the Pip-Boy map images (except the base map).
 Couldn't find proper transformations for the markers, so I did it by hands, didn't take long.
 Some world transformations help, but they're still a little off.
-
-* While in xEdit, you can also play with a built-in [Worldspace browser](https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Build/Edit%20Scripts/Worldspace%20browser.pas) script (press Alt+F3 to see markers/locations).
 
 Custom exports are bad, it's much more handy to have all the data on the client. If you've managed to convert entire ESMs to JSON,
 let me know. You can easily zip a 200 MB JSON into about 10 MB, and parse it on the client, I've done that before
