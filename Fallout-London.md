@@ -30,7 +30,10 @@ let me know. You can easily zip a 200 MB JSON into about 10 MB, and parse it on 
 
 Regions on the base map are rather randomly scaled and rotated in comparison to separate region maps and need separate transformations (game doesn't have this info as it doesn't draw region markers on the base map).
 
-**Careful with form_ids in the map popups. if it's a marker, it's a marker instance form id. i'm still figuring out how to get location id from the marker instance.**
+Navigation:
+
+* For the open world markers, you can use `player.moveto <marker formID>`, e.g. `player.moveto 0719DC17` (crashed plane).
+* For the items in the interior cells, you can use `coc <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
 
 ## Items
 
