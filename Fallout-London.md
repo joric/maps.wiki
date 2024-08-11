@@ -57,10 +57,9 @@ for i := 0 to Pred(ReferencedByCount(items)) do begin
 end;
 ```
 
-There are issues with item coordinates in the external world. Interior cells don't belong to worldspace even if you climb up the hierarchy and references. The closest thing is parent location (PNAM) that links to LCTN but that doesn't help either. Iitem coordinates
-are relative to the interior cell so you need to figure out how to get to that cell from the external world.
+I've run into some problems with item coordinates in the outside world. The tricky part is that interior cells don't really belong to the worldspace, even if you try to trace back through the hierarchy and references. The closest thing we've got is this parent location (PNAM) that links to LCTN, but that's not much help either. The item coordinates are all relative to the interior cell, so you've got to figure out how to get to that cell from the outside world. It's a bit of a puzzle.
 
-Interior cells may be intrinsically connected to the world through a door, a quest or a even a script. All door refs are always persistent, so for interior cells they are located in Persistent cell child group. Having a FormID of interior cell as an input, to find exterior door one should traverse persistent references of DOOR records of that cell and look for XTEL subrecord.
+Now, interior cells might be connected to the world in sneaky ways - through a door, a quest, or even a script. Here's a fun fact: all door references are always persistent. For interior cells, you'll find them in the Persistent cell child group. So, if you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and keep an eye out for the XTEL subrecord.
 
 ## Navigation
 
