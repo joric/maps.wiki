@@ -32,7 +32,7 @@ Regions on the base map are rather randomly scaled and rotated in comparison to 
 
 ### Navigation
 
-Open world markers don't have any info besides their own coordinates and a cell. But you can navigate between them.
+Open world markers don't have any info besides their own coordinates in a world static cell. But you can navigate between them.
 
 * For the open world markers, you can use `player.moveto <marker formID>`, e.g. `player.moveto 0719DC17` (crashed plane).
 * For the items in the interior cells, you can use `CenterOnCell <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
