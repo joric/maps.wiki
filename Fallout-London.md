@@ -23,8 +23,8 @@ They can be found by collecting references to STAT entries (form ID $00000010). 
 
 Marker coordinates don't really match the Pip-Boy map images (except the base map). Regions on the base map are also randomly scaled and rotated in comparison to separate region maps and need separate transformations (game doesn't have this info as it doesn't draw them there). TL;DR: I couldn't find proper transformations for the markers in the game data, so I adjusted the markers by hand, didn't take long.
 
-Custom exports are bad, it's much more handy to have all the data on the client. If you've managed to convert entire ESMs to JSON,
-let me know. You can easily zip a 200 MB JSON into about 10 MB, and parse it on the client, I've done that before
+Custom export is flawed, it's much more handy to have all the data on the client. If you've managed to convert entire ESMs to JSON,
+let me know. You can easily zip a 200 MB JSON into about 10 MB, and parse it on the client, I've done that before.
 
 ## Items
 
