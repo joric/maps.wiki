@@ -17,7 +17,7 @@ I export Pip-Boy markers unchanged, directly from the `LondonWorldSpace.esm` and
 The result is here: [markers.json](https://github.com/joric/maps/blob/main/fallout-london/markers.json) (I only export Pip-Boy markers and Worldspace info).
 
 Markers are "placed objects" in the worldspace cells (e.g. search for the form ID `0728B6FE` in xEdit). Object signature is `REFR`.
-They can be found by collecting `STAT` entries (form ID `00000010`) using `RecordByFormID`.
+They can be found by collecting references to `STAT` entries (form ID `00000010`) using `RecordByFormID`.
 
 Marker coordinates don't really match the Pip-Boy map images (except the base map).
 Couldn't find proper transformations for the markers, so I did it by hands, didn't take long.
