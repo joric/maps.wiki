@@ -19,7 +19,7 @@ I export Pip-Boy markers unchanged, directly from the `LondonWorldSpace.esm` and
 * Alternatively, you can just click on *.fo4pas file and it launches xEdit and runs export automatically (see [#655](https://github.com/TES5Edit/TES5Edit/issues/655))
 * While in xEdit, you can also play with a built-in [Worldspace browser](https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Build/Edit%20Scripts/Worldspace%20browser.pas) script (press Alt+F3 to see markers/locations).
 
-Example script:
+Example:
 
 ```pas
 MapMarkerStat := RecordByFormID(FileByIndex(0), $00000010, False);
