@@ -25,8 +25,8 @@ Example in internal xEdit scripting:
 MapMarkerStat := RecordByFormID(FileByIndex(0), $00000010, False);
 for i := 0 to Pred(ReferencedByCount(MapMarkerStat)) do begin
   e := ReferencedByIndex(MapMarkerStat, i);
-  form_id := IntToHex(GetLoadOrderFormID(e), 8);
-  type := GetElementEditValues(e, 'Map Marker\TNAM\Type');
+  id := IntToHex(GetLoadOrderFormID(e), 8);
+  icon := GetElementEditValues(e, 'Map Marker\TNAM\Type');
   world := LinksTo(ElementByName(LinksTo(ElementByName(e, 'Cell')), 'Worldspace'));
   x := GetElementNativeValues(e, 'DATA\Position\X');
   // ...
