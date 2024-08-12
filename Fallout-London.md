@@ -85,7 +85,7 @@ The `player.moveto` command essentially centers the player on the object (use in
 
 ## Map UI
 
-There's no save/load UI in the map, but if you mark many items and want to save tracking progress you can save local storage as text (JSON) via the browser console: `F12`, `Application`, `Local Storage`, `joric.github.io`, `joricsFalloutLondonMaps` (only visible on the site). So you can keep the copy as text and paste it back when needed.
+There's no save/load UI in the map, but if you mark many items and want to save tracking progress you can save local storage as text (JSON) via the browser console: `F12`, `Application`, `Local Storage`, `joric.github.io`, `joricsFalloutLondonMaps` (only visible on the site). So you can keep the copy as text and paste it back when needed. Delete it to reset the map.
 
 ## References
 
