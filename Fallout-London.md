@@ -76,7 +76,7 @@ Interior cells might be connected to the world in sneaky ways - through a door, 
 
 ## Console Commands
 
-Fallout 4 has console commands allowing to jump between locations. Markers only have offset and home world but that's enough.
+Fallout 4 has console commands allowing to travel. Markers only have world reference and offset, but that's enough.
 
 * For the open world markers, you can use `player.moveto <marker formID>`, e.g. `player.moveto 0719DC17` (crashed plane).
 * For the items in the interior cells, you can use `CenterOnCell <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
