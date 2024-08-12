@@ -19,6 +19,19 @@ I export Pip-Boy markers unchanged, directly from the `LondonWorldSpace.esm` and
 * Alternatively, you can just click on *.fo4pas file and it launches xEdit and runs export automatically (see [#655](https://github.com/TES5Edit/TES5Edit/issues/655))
 * While in xEdit, you can also play with a built-in [Worldspace browser](https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Build/Edit%20Scripts/Worldspace%20browser.pas) script (press Alt+F3 to see markers/locations).
 
+Example script:
+
+```pas
+MapMarkerStat := RecordByFormID(FileByIndex(0), $00000010, False);
+for i := 0 to Pred(ReferencedByCount(MapMarkerStat)) do begin
+  e := ReferencedByIndex(MapMarkerStat, i);
+  form_id := IntToHex(GetLoadOrderFormID(e), 8);
+  type := GetElementEditValues(e, 'Map Marker\TNAM\Type');
+  world := LinksTo(ElementByName(LinksTo(ElementByName(e, 'Cell')), 'Worldspace'));
+  // process data
+end;
+```
+
 The result is here: [markers.json](https://github.com/joric/maps/blob/main/fallout-london/markers.json) (I only export Pip-Boy markers and Worldspace info).
 
 The marker coordinates don't quite line up with the Pip-Boy map images, except for the base map. The regions on the base map are all over the place compared to the separate region maps - they're scaled and rotated randomly. The game doesn't help here since it doesn't draw markers in the regions. Long story short, I couldn't find any good way to transform the markers using the game data, so I just tweaked them by hand. Didn't take too long, thankfully.
