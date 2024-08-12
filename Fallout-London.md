@@ -5,7 +5,7 @@
 
 ## Images
 
-* Download BAE from https://www.nexusmods.com/fallout4/mods/78/
+* Download BAE (Bethesda Archive Extractor ) from https://www.nexusmods.com/fallout4/mods/78/
 * The map image (`WorldMap_d.DDS`) is in `textures13.ba` (searched in `*textures.ba2`, by pip-boy).
 * Run `py gentiles.py -t png -w 512 WorldMap_d.DDS 0-2 ..\tiles\LondonWorld` to make tiles.
 
