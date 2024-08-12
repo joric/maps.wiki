@@ -34,7 +34,7 @@ for i := 0 to Pred(ReferencedByCount(MapMarkerStat)) do begin
 end;
 ```
 
-The result is here: [markers.json](https://github.com/joric/maps/blob/main/fallout-london/markers.json) (I also export Worldspace transformations info).
+The result is here: [markers.json](https://github.com/joric/maps/blob/main/fallout-london/markers.json) (I also export some of the Worldspace transformations info).
 
 The marker coordinates don't quite line up with the Pip-Boy map images, except for the base map. The regions on the base map are all over the place compared to the separate region maps - they're scaled and rotated randomly. The game doesn't help here since it doesn't draw markers in the regions. Long story short, I couldn't find any good way to transform the markers using the game data, so I just tweaked them by hand. Didn't take too long, thankfully.
 
