@@ -48,7 +48,6 @@ You don't need to go through worldspaces and cells. Instead, go to an item's bas
 // just to make sure you get the idea that you'd be processing ARMO records, e.g.
 if Signature(e) <> 'ARMO' then
   exit;
-
 for i := 0 to Pred(ReferencedByCount(e)) do
 begin
   r := ReferencedByIndex(e, i);
