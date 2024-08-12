@@ -70,6 +70,11 @@ Open world markers don't have any info besides their own coordinates in a top le
 
 The `player.moveto` command essentially centers the player on the object (use instance id for the items, not the base id).
 
+## User Data
+
+There's no export/import but if you mark items as found and care about tracking progress you can save local storage as text (JSON) in the browser console: F12 - Application - Local Storage - joric.github.io - joricsFalloutLondonMaps (only visible on the site). So you can keep the copy
+and paste it back when needed.
+
 ## References
 
 * https://github.com/TES5Edit (xEdit on GitHub)
