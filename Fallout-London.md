@@ -12,7 +12,7 @@
 ## Markers
 
 I export Pip-Boy markers unchanged, directly from the `LondonWorldSpace.esm` and other esm files, using the [xEdit](https://www.nexusmods.com/fallout4/mods/2737/) tool:
-* Copy [Export Markers.fo4pas](https://github.com/joric/maps/blob/main/fallout-london/scripts/Export%20Markers.fo4pas) to xEdit scripts as `*.pas`, right click on any esm, click `Apply Script...`
+* Copy [Export Markers.fo4pas](https://github.com/joric/maps/blob/main/fallout-london/scripts/Export%20Markers.fo4pas) to xEdit scripts as *.pas, right click on any esm, click "Apply Script..."
 * Alternatively, you can just click on `*.fo4pas` file and it launches xEdit and runs export automatically (see [#655](https://github.com/TES5Edit/TES5Edit/issues/655))
 * While in xEdit, you can also play with a built-in [Worldspace browser](https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Build/Edit%20Scripts/Worldspace%20browser.pas) script (press Alt+F3 to see markers/locations).
 
