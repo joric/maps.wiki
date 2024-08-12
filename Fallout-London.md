@@ -83,7 +83,7 @@ Open world markers don't have any info besides their own coordinates in a top le
 
 The `player.moveto` command essentially centers the player on the object (use instance id for the items, not the base id).
 
-## User Data
+## Map UI
 
 There's no export/import in the map UI, but if you mark items as found and care about tracking progress you can save local storage as text (JSON) in the browser console: `F12`, `Application`, `Local Storage`, `joric.github.io`, `joricsFalloutLondonMaps` (only visible on the site). So you can keep the copy as text and paste it back when needed.
 
