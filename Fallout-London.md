@@ -28,6 +28,7 @@ for i := 0 to Pred(ReferencedByCount(MapMarkerStat)) do begin
   form_id := IntToHex(GetLoadOrderFormID(e), 8);
   type := GetElementEditValues(e, 'Map Marker\TNAM\Type');
   world := LinksTo(ElementByName(LinksTo(ElementByName(e, 'Cell')), 'Worldspace'));
+  x := GetElementNativeValues(e, 'DATA\Position\X');
   // process data
 end;
 ```
