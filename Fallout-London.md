@@ -11,10 +11,11 @@
 
 ## Markers
 
+I export Pip-Boy markers unchanged, directly from the `LondonWorldSpace.esm` and other esm files, using the [xEdit](https://www.nexusmods.com/fallout4/mods/2737/) tool.
+
 Markers are "placed objects" in the worldspace cells so their object signature is REFR.
 They can be found in by collecting references to STAT entries (form ID 00000010). You can browse markers in xEdit in the "Static" and "Map Marker" subtrees in the left panel of the file browser (it's usually the first file).
 
-I export Pip-Boy markers unchanged, directly from the `LondonWorldSpace.esm` and other esm files, using the [xEdit](https://www.nexusmods.com/fallout4/mods/2737/) tool:
 * Copy [Export Markers.fo4pas](https://github.com/joric/maps/blob/main/fallout-london/scripts/Export%20Markers.fo4pas) to xEdit scripts as *.pas, right click on any esm in the tree view, click "Apply Script..."
 * Alternatively, you can just click on *.fo4pas file and it launches xEdit and runs export automatically (see [#655](https://github.com/TES5Edit/TES5Edit/issues/655))
 * While in xEdit, you can also play with a built-in [Worldspace browser](https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Build/Edit%20Scripts/Worldspace%20browser.pas) script (press Alt+F3 to see markers/locations).
