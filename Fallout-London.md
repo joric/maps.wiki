@@ -84,7 +84,7 @@ Fallout 4 has console commands, allowing to travel. Markers only have world refe
 The `player.moveto` command essentially centers the player on the object (use instance id for the items, not the base id).
 
 * You can also add quest with `addquest <QuestID>` and complete quest with `completequest <QuestID>`.
-* Other useful commands are `tgm` for god mode, `stgm 10` to skip cutscenes, and `set gamehour to 9` for the day time.
+* Other commands are `tgm` for god mode, `stgm 10`/`sgtm 1` to skip cutscenes, `set gamehour to 9` for the day time.
 
 ## Interactive Map
 
