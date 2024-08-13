@@ -92,5 +92,5 @@ There's no save/load in the map UI, but if you mark many items and want to save 
 * https://github.com/TES5Edit (xEdit on GitHub)
 * https://www.nexusmods.com/fallout4/mods/2737/ (xEdit on Nexus)
 * https://github.com/TES5Edit/TES5Edit/issues/655 (a way to fully automate xEdit)
-* https://github.com/matortheeternal/esm.js (JSON definitions for ESM items)
-* https://github.com/matortheeternal/esper (ESM parser using esm.js)
+* https://github.com/matortheeternal/esm.json (JSON definitions for ESM items)
+* https://github.com/matortheeternal/esper (ESM parser using esm.json)
