@@ -85,6 +85,8 @@ The `player.moveto` command essentially centers the player on the object (use in
 
 Other useful commands are `tgm` for god mode, `stgm 10` to speed up cutscenes, and `set gamehour to 9` for the day time.
 
+You can also add quest with `addquest <QuestID>` and complete quest with `completequest <QuestID>`.
+
 ## Interactive Map
 
 There's no save/load in the map UI, but if you mark many items and want to save tracking progress you can save local storage as text (JSON) via the browser console: `F12`, `Application`, `Local Storage`, `joric.github.io`, `joricsFalloutLondonMaps` (only visible on the site).
