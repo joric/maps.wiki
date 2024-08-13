@@ -83,7 +83,7 @@ Fallout 4 has console commands allowing to travel. Markers only have world refer
 
 The `player.moveto` command essentially centers the player on the object (use instance id for the items, not the base id).
 
-## Map UI
+## Map
 
 There's no save/load UI in the map, but if you mark many items and want to save tracking progress you can save local storage as text (JSON) via the browser console: `F12`, `Application`, `Local Storage`, `joric.github.io`, `joricsFalloutLondonMaps` (only visible on the site). So you can keep the copy as text and paste it back when needed. Or delete it to reset the map.
 
