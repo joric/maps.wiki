@@ -87,7 +87,7 @@ Other useful commands are `tgm` for god mode, `stgm 10` to speed up cutscenes, a
 
 ## Interactive Map
 
-There's no save/load in the map UI, but if you mark many items and want to save tracking progress you can save local storage as text (JSON) via the browser console: `F12`, `Application`, `Local Storage`, `joric.github.io`, `joricsFalloutLondonMaps` (only visible on the site). So you can keep the copy as text and paste it back when needed. Or delete it to reset the map.
+There's no save/load in the map UI, but if you mark many items and want to save tracking progress you can save local storage as text (JSON) via the browser console: `F12`, `Application`, `Local Storage`, `joric.github.io`, `joricsFalloutLondonMaps` (only visible on the site). Delete it to reset the map, or copy as text, save somewhere and paste it back when needed.
 
 ## References
 
