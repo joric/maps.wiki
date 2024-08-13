@@ -4,4 +4,4 @@ Welcome to the maps wiki!
 
 ## License
 
-All maps in this repository are free and unencumbered software released into the public domain.
+All code in this repository is free and unencumbered software released into the public domain.
