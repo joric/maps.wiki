@@ -84,6 +84,7 @@ Fallout 4 has console commands, allowing to travel. Markers only have world refe
 The `player.moveto` command essentially centers the player on the object (use form id for the items, not the base id).
 
 * You can add quest with `addquest <QuestID>`, complete quest with `completequest <QuestID>`, use `tmm 1` to open markers.
+* Click on any door and type `unlock` to open. If `tcl` stops working make sure you deselected the item (click twice).
 * Other commands are `tgm` for god mode, `stgm 10` and `sgtm 1` to skip cutscenes, `set gamehour to 9` for the day time.
 
 ## Interactive Map
