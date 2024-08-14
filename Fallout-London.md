@@ -81,7 +81,7 @@ Fallout 4 has console commands, allowing to travel. Markers only have world refe
 * For the open world markers, you can use `player.moveto <marker formID>`, e.g. `player.moveto 0719DC17` (crashed plane).
 * For the items in the interior cells, you can use `CenterOnCell <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
 
-The `player.moveto` command essentially centers the player on the object (use instance id for the items, not the base id).
+The `player.moveto` command essentially centers the player on the object (use form id for the items, not the base id).
 
 * You can add quest with `addquest <QuestID>`, complete quest with `completequest <QuestID>`, use `tmm 1` to open markers.
 * Other commands are `tgm` for god mode, `stgm 10` and `sgtm 1` to skip cutscenes, `set gamehour to 9` for the day time.
