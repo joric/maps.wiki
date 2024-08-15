@@ -85,6 +85,9 @@ The `player.moveto` command centers the player on any object in the game, use th
 
 * You can add quest with `addquest <QuestID>`, complete quest with `completequest <QuestID>`, use `tmm 1` to open markers.
 * Click on any door and type `unlock` to open. If `tcl` (noclip) stops working make sure you deselected (clicked) the item.
+
+To find item by name, use `help "substring" 0`, that will show all the info available from the text search.
+
 * Other commands are `tgm` for god mode, `stgm 10` and `sgtm 1` to skip cutscenes, `set gamehour to 9` for the day time.
 
 ## Interactive Map
