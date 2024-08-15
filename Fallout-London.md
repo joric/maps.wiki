@@ -78,8 +78,8 @@ Interior cells might be connected to the world in sneaky ways - through a door, 
 
 Fallout 4 has console commands, allowing to travel. Markers have reference id and coordinates, that's enough to jump.
 
-* For the items in the interior cells, you can use `CenterOnCell <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
 * To switch location, use `player.moveto <RefrID>`, get items with `player.placeatme` or `player.additem` and `<FormID>`.
+* For the items in the interior cells, you can use `CenterOnCell <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
 
 The `player.moveto` command centers the player on any object in the game, use the marker (instance) id, not the form id.
 
