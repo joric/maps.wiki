@@ -78,13 +78,13 @@ Interior cells might be connected to the world in sneaky ways - through a door, 
 
 Fallout 4 has console commands, allowing to travel. Markers only have world reference and offset, but that's enough.
 
-* For the open world markers, you can use `player.moveto <marker formID>`, e.g. `player.moveto 0719DC17` (crashed plane).
+* Move to location with `player.moveto <RefID>`, get item `player.placeatme <FormID>` or `player.additem <FormID> <Quantity>`.
 * For the items in the interior cells, you can use `CenterOnCell <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
 
-The `player.moveto` command essentially centers the player on the object (use form id for the items, not the base id).
+The `player.moveto` command essentially centers the player on any object currently in the game (use marker id, not the form id).
 
 * You can add quest with `addquest <QuestID>`, complete quest with `completequest <QuestID>`, use `tmm 1` to open markers.
-* Click on any door and type `unlock` to open. If `tcl` stops working make sure you deselected the item (click twice).
+* Click on any door and type `unlock` to open. If `tcl` (noclip) stops working make sure you deselected (clicked) the item.
 * Other commands are `tgm` for god mode, `stgm 10` and `sgtm 1` to skip cutscenes, `set gamehour to 9` for the day time.
 
 ## Interactive Map
