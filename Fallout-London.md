@@ -75,7 +75,7 @@ I've run into some problems with mapping interior item coordinates in the outsid
 
 Interior cells might be connected to the world in sneaky ways - through a door, a quest, or even through a script. All door references are always persistent. For interior cells, you'll find them in the Persistent cell child group. So, if you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and look for the XTEL subrecord.
 
-## Interactive Map
+## User Interface
 
 There's no save/load in the map UI, but if you mark many items and want to save tracking progress you can save local storage as text (JSON) via the browser console: `F12`, `Application`, `Local Storage`, `joric.github.io`, `joricsFalloutLondonMaps` (only visible on the site).
 You can delete it to reset the markers, or copy as text, save somewhere and paste it back when needed.
