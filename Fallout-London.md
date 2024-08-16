@@ -3,6 +3,7 @@
 * Joric's Supraland 3D: https://joric.github.io/supraland/3d/
 * Reddit: https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map
 
+
 ## Images
 
 * Download BAE (Bethesda Archive Extractor) from https://www.nexusmods.com/fallout4/mods/78/
@@ -74,6 +75,13 @@ I've run into some problems with mapping interior item coordinates in the outsid
 
 Interior cells might be connected to the world in sneaky ways - through a door, a quest, or even through a script. All door references are always persistent. For interior cells, you'll find them in the Persistent cell child group. So, if you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and look for the XTEL subrecord.
 
+## Interactive Map
+
+There's no save/load in the map UI, but if you mark many items and want to save tracking progress you can save local storage as text (JSON) via the browser console: `F12`, `Application`, `Local Storage`, `joric.github.io`, `joricsFalloutLondonMaps` (only visible on the site).
+You can delete it to reset the markers, or copy as text, save somewhere and paste it back when needed.
+
+* Press `R` (or click compass) to reset rotation and toggle 2D/3D mode (map rotates with the right mouse button).
+
 ## Console Commands
 
 Fallout 4 has console commands, allowing to travel. Markers have reference id and coordinates, that's enough to jump.
@@ -90,13 +98,6 @@ To find item by name, use `help "substring" 0`, that will show all the info avai
 
 * Other commands are `tgm` for god mode, `stgm 10` and `sgtm 1` to skip cutscenes, `set gamehour to 9` for the day time.
 
-## Interactive Map
-
-There's no save/load in the map UI, but if you mark many items and want to save tracking progress you can save local storage as text (JSON) via the browser console: `F12`, `Application`, `Local Storage`, `joric.github.io`, `joricsFalloutLondonMaps` (only visible on the site).
-You can delete it to reset the markers, or copy as text, save somewhere and paste it back when needed.
-
-* Press `R` (or click compass) to reset rotation and toggle 2D/3D mode (map rotates with the right mouse button).
-
 ## Game Issues
 
 Falloud London is very glitchy. I've installed two mods and it's actually playable now.
@@ -104,7 +105,7 @@ Falloud London is very glitchy. I've installed two mods and it's actually playab
 * https://www.nexusmods.com/fallout4/mods/47359 "Buffout 4" , fixes crashes
 * https://www.nexusmods.com/fallout4/mods/73469 "Long Loading Times Fix", fixes loading time
 
-I adjusted ini file for the latter, setting everything to true and it loads in seconds instead of minutes.
+I've adjusted ini file for the latter, setting everything to true and everything loads in seconds.
 
 ## References
 
