@@ -97,6 +97,15 @@ You can delete it to reset the markers, or copy as text, save somewhere and past
 
 * Press `R` (or click compass) to reset rotation and toggle 2D/3D mode (map rotates with the right mouse button).
 
+## Game Issues
+
+Falloud London is very glitchy. I've installed two mods and it's actually playable now.
+
+* https://www.nexusmods.com/fallout4/mods/47359 "Buffout 4" , fixes crashes
+* https://www.nexusmods.com/fallout4/mods/73469 "Long Loading Times Fix", fixes loading time
+
+I adjusted ini file for the latter, setting everything to true and it loads in seconds instead of minutes.
+
 ## References
 
 * https://github.com/TES5Edit (xEdit on GitHub)
