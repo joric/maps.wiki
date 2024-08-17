@@ -77,10 +77,9 @@ Interior cells might be connected to the world in sneaky ways - through a door, 
 
 ## User Interface
 
-There's no save/load in the map UI, but if you mark many items and want to save tracking progress you can save local storage as text (JSON) via the browser console: `F12`, `Application`, `Local Storage`, `joric.github.io`, `joricsFalloutLondonMaps` (only visible on the site).
-You can delete it to reset the markers, or copy as text, save somewhere and paste it back when needed.
-
 * Press `R` (or click compass) to reset rotation and toggle 2D/3D mode (map rotates with the right mouse button).
+
+You can find local storage avia the browser console: `F12`, `Application`, `Local Storage`, `joric.github.io`, `joricsFalloutLondonMaps` (only visible on the site). You can delete it to reset the markers, or copy as text, save somewhere and paste it back when needed.
 
 ## Console Commands
 
