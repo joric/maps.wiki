@@ -26,7 +26,7 @@ Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd>). Markers
 * Use `tmm 1` to open markers. Add quest with `addquest <QuestID>`, complete quest with `completequest <QuestID>`.
 * Click on any door and type `unlock` to open. If `tcl` (noclip) stops working, deselect the item (click empty space).
 
-To find item by name, use `help "<substring>" 0`, that will show all the info available you can get from the text search.
+To find item by name, use `help "<substring>" 0`, that will show all the info available that you can get from the text search.
 
 * Other commands are `tgm` for god mode, `stgm 10` and `sgtm 1` to skip cutscenes, `set gamehour to 9` for the day time.
 
