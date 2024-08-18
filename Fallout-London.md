@@ -5,10 +5,16 @@
 
 ## The Map
 
+### Keyboard Shortcuts
+
 * Press <kbd>R</kbd> (or click compass) to reset rotation and toggle 2D/3D mode (map rotates with the right mouse button).
 * Press <kbd>C</kbd> to center, <kbd>W</kbd>, <kbd>A</kbd>, <kbd>S</kbd>, <kbd>D</kbd> to move, <kbd>Q</kbd> and <kbd>E</kbd> to rotate, <kbd>Z</kbd> and <kbd>X</kbd> to change pitch, <kbd>T</kbd> and <kbd>G</kbd> to scale.
 * Press <kbd>1</kbd>..<kbd>6</kbd> to switch between maps (you don't have to, all markers are available in London).
 * Use arrows <kbd>↑</kbd> and <kbd>↓</kbd> to navigate through the text search results.
+
+### Possible Issues
+
+The map stores settings in the local storage. You can find it the browser console: <kbd>F12</kbd>, "Application" - "Local Storage". Look for the entry with the current URL, delete it to reset the map.
 
 ## The Game
 
@@ -104,9 +110,6 @@ I've run into some problems with mapping interior item coordinates in the outsid
 
 Interior cells might be connected to the world in sneaky ways - through a door, a quest, or even through a script. All door references are always persistent. For interior cells, you'll find them in the Persistent cell child group. So, if you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and look for the XTEL subrecord.
 
-## Issues
-
-The map holds settings in the local storage. You can find it the browser console: `F12`, `Application`, `Local Storage`, look for the entry with the URL you're on, delete it to reset the map.
 
 ## Remapping
 
