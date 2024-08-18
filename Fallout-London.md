@@ -6,7 +6,7 @@
 ## The Map
 
 * Press <kbd>R</kbd> (or click compass) to reset rotation and toggle 2D/3D mode (map rotates with the right mouse button).
-* Press <kbd>C</kbd> to center, <kbd>WASD</kbd> to move, <kbd>QW</kbd> to rotate, <kbd>TG</kbd> to change pitch, <kbd>ZX</kbd> to change bearing.
+* Press <kbd>C</kbd> to center, <kbd>WASD</kbd> to move, <kbd>QE</kbd> to rotate, <kbd>ZX</kbd> to change pitch, <kbd>TG</kbd> to scale.
 * Press <kbd>1</kbd>..<kbd>6</kbd> to switch between maps (though it mostly uses only the first one).
 
 ## The Game
