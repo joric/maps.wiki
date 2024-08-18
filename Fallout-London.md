@@ -35,7 +35,7 @@ Fallout London is very glitchy. I've installed two mods and it's actually playab
 
 I've adjusted ini file for the latter, setting everything to true and everything loads in seconds.
 
-### Map Issues
+## Map Issues
 
 Map saves settings in the local storage. You can find it the browser console: `F12`, `Application`, `Local Storage`, look for URL you're on. You can delete settings to reset the map.
 
