@@ -20,9 +20,9 @@ I've adjusted ini file for the latter, setting everything to true and everything
 
 ### Console Commands
 
-Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd>). Markers have ref_id, that's enough to teleport to the marker.
+Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd>). Markers have RefID, that's enough to teleport to the marker.
 
-* To switch location, use `player.moveto <RefrID>`, get items with `<FormID>` and `player.placeatme` or `player.additem`.
+* To switch location, use `player.moveto <RefID>`, get items with `<FormID>` and `player.placeatme` or `player.additem`.
 * For the items in the interior cells, you can use `CenterOnCell <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
 
 The `player.moveto` command centers the player on any object in the game, use the marker (instance) id, not the form id.
