@@ -7,7 +7,8 @@
 ## User Interface
 
 * Press <kbd>R</kbd> (or click compass) to reset rotation and toggle 2D/3D mode (map rotates with the right mouse button).
-* Press <kbd>1</kbd>..<key>6</key> to switch between maps (though it mostly uses only the first one).
+* Press <kbd>C</kbd> to center, <kbd>WASD</kbd> to move, <kbd>QW</kbd> to rotate, <kbd>TG</kbd> to change pitch, <kbd>ZX</kbd> to change bearing.
+* Press <kbd>1</kbd>..<kbd>6</kbd> to switch between maps (though it mostly uses only the first one).
 
 You can find local storage avia the browser console: `F12`, `Application`, `Local Storage`, `joric.github.io`, `joricsFalloutLondonMaps` (only visible on the site). You can delete it to reset the markers, or copy as text, save somewhere and paste it back when needed.
 
