@@ -37,7 +37,7 @@ To find item by name, use `help "<substring>" 0`, that will show all the info av
 
 * Other commands are `tgm` for god mode, `stgm 10` and `sgtm 1` to skip cutscenes, `set gamehour to 9` for the day time.
 
-## How to Make a Map
+## Making a Map
 
 ### Images
 
