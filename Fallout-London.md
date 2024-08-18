@@ -12,9 +12,20 @@
 
 ## Issues
 
-The map saves settings in the local storage. You can find it the browser console: `F12`, `Application`, `Local Storage`, look for URL you're on. You can delete settings to reset the map.
+The map saves settings in the local storage. You can find it the browser console: `F12`, `Application`, `Local Storage`, look for URL you're on. You can 
+delete settings to reset the map.
 
-## Console Commands
+
+## Game Issues
+
+Fallout London is very glitchy. I've installed two mods and it's actually playable now.
+
+* https://www.nexusmods.com/fallout4/mods/47359 "Buffout 4" , fixes crashes
+* https://www.nexusmods.com/fallout4/mods/73469 "Long Loading Times Fix", fixes loading time
+
+I've adjusted ini file for the latter, setting everything to true and everything loads in seconds.
+
+### Console Commands
 
 Fallout 4 has console commands, allowing to travel. Markers have reference id and coordinates, that's enough to jump.
 
@@ -29,15 +40,6 @@ The `player.moveto` command centers the player on any object in the game, use th
 To find item by name, use `help "substring" 0`, that will show all the info available from the text search.
 
 * Other commands are `tgm` for god mode, `stgm 10` and `sgtm 1` to skip cutscenes, `set gamehour to 9` for the day time.
-
-## Game Issues
-
-Fallout London is very glitchy. I've installed two mods and it's actually playable now.
-
-* https://www.nexusmods.com/fallout4/mods/47359 "Buffout 4" , fixes crashes
-* https://www.nexusmods.com/fallout4/mods/73469 "Long Loading Times Fix", fixes loading time
-
-I've adjusted ini file for the latter, setting everything to true and everything loads in seconds.
 
 ## How it was made
 
