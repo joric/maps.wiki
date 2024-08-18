@@ -10,6 +10,10 @@
 * Press <kbd>C</kbd> to center, <kbd>WASD</kbd> to move, <kbd>QW</kbd> to rotate, <kbd>TG</kbd> to change pitch, <kbd>ZX</kbd> to change bearing.
 * Press <kbd>1</kbd>..<kbd>6</kbd> to switch between maps (though it mostly uses only the first one).
 
+## Issues
+
+The map saves settings in the local storage. You can find it the browser console: `F12`, `Application`, `Local Storage`, look for URL you're on. You can delete settings to reset the map.
+
 ## Console Commands
 
 Fallout 4 has console commands, allowing to travel. Markers have reference id and coordinates, that's enough to jump.
@@ -34,10 +38,6 @@ Fallout London is very glitchy. I've installed two mods and it's actually playab
 * https://www.nexusmods.com/fallout4/mods/73469 "Long Loading Times Fix", fixes loading time
 
 I've adjusted ini file for the latter, setting everything to true and everything loads in seconds.
-
-## Map Issues
-
-Map saves settings in the local storage. You can find it the browser console: `F12`, `Application`, `Local Storage`, look for URL you're on. You can delete settings to reset the map.
 
 ## How it was made
 
