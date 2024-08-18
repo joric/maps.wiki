@@ -14,7 +14,7 @@
 
 ### Possible Issues
 
-The map settings are in the local storage. You can find it the browser console: <kbd>F12</kbd>, "Application" - "Local Storage". Look for the entry with the current URL, delete it to reset the map.
+The map settings are in the local storage. You can find it the browser console: <kbd>F12</kbd> - "Application" - "Local Storage". Look for the entry with the current URL, delete it to reset the map.
 
 ## The Game
 
