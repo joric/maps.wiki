@@ -108,6 +108,16 @@ Interior cells might be connected to the world in sneaky ways - through a door, 
 
 The map holds settings in the local storage. You can find it the browser console: `F12`, `Application`, `Local Storage`, look for the entry with the URL you're on, delete it to reset the map.
 
+## Remapping
+
+It's possible to remap markers to real London pretty easily. The game map is distorted but if we match bounds and move a few markers we could build an improvised warp mesh that moves other markers so it could be pretty accurate.
+
+* Example: https://joric.github.io/maps/examples/remap/
+* Video: https://youtu.be/v26xYROaxyo
+
+[![](http://img.youtube.com/vi/v26xYROaxyo/hqdefault.jpg)](https://youtu.be/v26xYROaxyo)
+
+
 ## References
 
 * https://github.com/TES5Edit (xEdit on GitHub)
