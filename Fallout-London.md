@@ -3,18 +3,13 @@
 * Joric's Supraland 3D: https://joric.github.io/supraland/3d/
 * Reddit: https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map
 
-
-## User Interface
+## The Map
 
 * Press <kbd>R</kbd> (or click compass) to reset rotation and toggle 2D/3D mode (map rotates with the right mouse button).
 * Press <kbd>C</kbd> to center, <kbd>WASD</kbd> to move, <kbd>QW</kbd> to rotate, <kbd>TG</kbd> to change pitch, <kbd>ZX</kbd> to change bearing.
 * Press <kbd>1</kbd>..<kbd>6</kbd> to switch between maps (though it mostly uses only the first one).
 
-## Issues
-
-The map holds settings in the local storage. You can find it the browser console: `F12`, `Application`, `Local Storage`, look for the entry with the URL you're on, delete it to reset the map.
-
-## Game Issues
+## The Game
 
 Fallout London is very glitchy. I've installed two mods and it's actually playable now.
 
@@ -111,6 +106,10 @@ end;
 I've run into some problems with mapping interior item coordinates in the outside world. The tricky part is that interior cells don't really belong to the worldspace, even if you try to trace back through the hierarchy and references. The closest thing we've got is this parent location (PNAM) that links to LCTN, but that's not much help either. The item coordinates are all relative to the interior cell, so you've got to figure out how to get to that cell from the outside world. It's a bit of a puzzle.
 
 Interior cells might be connected to the world in sneaky ways - through a door, a quest, or even through a script. All door references are always persistent. For interior cells, you'll find them in the Persistent cell child group. So, if you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and look for the XTEL subrecord.
+
+## Issues
+
+The map holds settings in the local storage. You can find it the browser console: `F12`, `Application`, `Local Storage`, look for the entry with the URL you're on, delete it to reset the map.
 
 ## References
 
