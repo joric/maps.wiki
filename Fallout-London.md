@@ -23,9 +23,6 @@ I've adjusted ini file for the latter, setting everything to true and everything
 Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd>). Markers have RefID, that's enough to teleport to the marker.
 
 * Use `player.moveto <RefID>` to teleport, get items with `player.additem <FormID> <Quantity>` or `player.placeatme`.
-
-The `player.moveto` command centers the player on any object in the game, use the marker (instance) id, not the form id.
-
 * Use `tmm 1` to open markers. Add quest with `addquest <QuestID>`, complete quest with `completequest <QuestID>`.
 * Click on any door and type `unlock` to open. If `tcl` (noclip) stops working, deselect the item (click empty space).
 
