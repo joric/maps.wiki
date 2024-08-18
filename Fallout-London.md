@@ -12,7 +12,7 @@
 
 ## Issues
 
-The map saves settings in the local storage. You can find it the browser console: `F12`, `Application`, `Local Storage`, look for the entry with the URL you're on, delete it to reset the map.
+The map holds settings in the local storage. You can find it the browser console: `F12`, `Application`, `Local Storage`, look for the entry with the URL you're on, delete it to reset the map.
 
 ## Game Issues
 
