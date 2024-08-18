@@ -116,6 +116,7 @@ It's possible to remap markers to real London pretty easily. The game map is dis
 
 * Video: https://youtu.be/v26xYROaxyo
 * Playground: https://joric.github.io/maps/examples/remap/
+* Export script: [Export GeoMarkers.fo4pas](https://github.com/joric/maps/blob/main/examples/data/Export%20GeoMarkers.fo4pas)
 
 [![](http://img.youtube.com/vi/v26xYROaxyo/hqdefault.jpg)](https://youtu.be/v26xYROaxyo)
 
