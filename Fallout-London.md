@@ -3,14 +3,15 @@
 * Joric's Supraland 3D: https://joric.github.io/supraland/3d/
 * Reddit: https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map
 
+## How it was made
 
-## Images
+### Images
 
 * Download BAE (Bethesda Archive Extractor) from https://www.nexusmods.com/fallout4/mods/78/
 * Extract the map image (`WorldMap_d.DDS`), it's in the `textures13.ba` (e.g. search in `*textures.ba2` by "pip-boy").
 * Run `py gentiles.py -t png -w 512 WorldMap_d.DDS 0-2 ..\tiles\LondonWorld` to make tiles.
 
-## Markers
+### Markers
 
 I export Pip-Boy markers directly from the game ESM files, using the [xEdit](https://www.nexusmods.com/fallout4/mods/2737/) tool.
 
@@ -41,7 +42,7 @@ The marker coordinates don't quite line up with the Pip-Boy map images, except f
 
 Generally, custom export is not great. It's way handier to keep all the data on the client side. If you've managed to turn those whole ESMs into JSON, let me know. I've done this before - you can zip up a 200 MB JSON file to about 10 MB and parse it on the client. Works like a charm. Also I am not a big fan of Pascal.
 
-## Items
+### Items
 
 Items also represent "placed objects", the REFR-instanced objects with their own form ID, with an exception that NPCs are placed using ACHR, not REFR. To find an NPC's reference, click on the NPC and look at the "Referenced By" tab at the bottom. You can Ctrl-click this to go straight to that record.
 
