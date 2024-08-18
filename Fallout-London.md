@@ -110,8 +110,7 @@ I've run into some problems with mapping interior item coordinates in the outsid
 
 Interior cells might be connected to the world in sneaky ways - through a door, a quest, or even through a script. All door references are always persistent. For interior cells, you'll find them in the Persistent cell child group. So, if you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and look for the XTEL subrecord.
 
-
-## Remapping
+### Remapping
 
 It's possible to remap markers to real London pretty easily. The game map is distorted but if we match bounds and move a few markers we could build an improvised warp mesh that moves other markers so it could be pretty accurate.
 
