@@ -22,7 +22,7 @@ I've adjusted ini file for the latter, setting everything to true and everything
 
 Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd>). Markers have RefID, that's enough to teleport to the marker.
 
-* Use `player.moveto <RefID>` to switch location, get items with `player.additem <FormID> <Quantity>` or `player.placeatme`.
+* Use `player.moveto <RefID>` to teleport, get items with `player.additem <FormID> <Quantity>` or `player.placeatme`.
 * For the items in the interior cells, you can use `CenterOnCell <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
 
 The `player.moveto` command centers the player on any object in the game, use the marker (instance) id, not the form id.
