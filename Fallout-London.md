@@ -11,7 +11,7 @@
 
 ## The Game
 
-Fallout London is very glitchy. I've installed two mods and it's actually playable now.
+Fallout London is very glitchy, but I've installed just two mods and it's actually playable now.
 
 * https://www.nexusmods.com/fallout4/mods/47359 "Buffout 4" , fixes crashes
 * https://www.nexusmods.com/fallout4/mods/73469 "Long Loading Times Fix", fixes loading time
