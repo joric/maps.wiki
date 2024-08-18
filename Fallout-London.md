@@ -28,7 +28,7 @@ Fallout 4 has console commands, allowing to travel. Markers have reference id an
 The `player.moveto` command centers the player on any object in the game, use the marker (instance) id, not the form id.
 
 * Use `tmm 1` to open markers. Add quest with `addquest <QuestID>`, complete quest with `completequest <QuestID>`.
-* Click on any door and type `unlock` to open. If `tcl` (noclip) stops working make sure you deselected (clicked) the item.
+* Click on any door and type `unlock` to open. If `tcl` (noclip) stops working, deselect the item (click empty space).
 
 To find item by name, use `help "substring" 0`, that will show all the info available from the text search.
 
