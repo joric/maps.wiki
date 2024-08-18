@@ -2,7 +2,6 @@
 * GitHub repository: https://github.com/joric/maps/
 * Joric's Supraland 3D: https://joric.github.io/supraland/3d/
 * Reddit: https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map
-* Pascal code to export markers: https://github.com/joric/maps/blob/main/fallout-london/scripts/Export%20Markers.fo4pas
 
 ## The Map
 
