@@ -3,6 +3,38 @@
 * Joric's Supraland 3D: https://joric.github.io/supraland/3d/
 * Reddit: https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map
 
+
+## User Interface
+
+* Press `R` (or click compass) to reset rotation and toggle 2D/3D mode (map rotates with the right mouse button).
+
+You can find local storage avia the browser console: `F12`, `Application`, `Local Storage`, `joric.github.io`, `joricsFalloutLondonMaps` (only visible on the site). You can delete it to reset the markers, or copy as text, save somewhere and paste it back when needed.
+
+## Console Commands
+
+Fallout 4 has console commands, allowing to travel. Markers have reference id and coordinates, that's enough to jump.
+
+* To switch location, use `player.moveto <RefrID>`, get items with `<FormID>` and `player.placeatme` or `player.additem`.
+* For the items in the interior cells, you can use `CenterOnCell <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
+
+The `player.moveto` command centers the player on any object in the game, use the marker (instance) id, not the form id.
+
+* You can add quest with `addquest <QuestID>`, complete quest with `completequest <QuestID>`, use `tmm 1` to open markers.
+* Click on any door and type `unlock` to open. If `tcl` (noclip) stops working make sure you deselected (clicked) the item.
+
+To find item by name, use `help "substring" 0`, that will show all the info available from the text search.
+
+* Other commands are `tgm` for god mode, `stgm 10` and `sgtm 1` to skip cutscenes, `set gamehour to 9` for the day time.
+
+## Game Issues
+
+Fallout London is very glitchy. I've installed two mods and it's actually playable now.
+
+* https://www.nexusmods.com/fallout4/mods/47359 "Buffout 4" , fixes crashes
+* https://www.nexusmods.com/fallout4/mods/73469 "Long Loading Times Fix", fixes loading time
+
+I've adjusted ini file for the latter, setting everything to true and everything loads in seconds.
+
 ## How it was made
 
 ### Images
@@ -75,37 +107,6 @@ end;
 I've run into some problems with mapping interior item coordinates in the outside world. The tricky part is that interior cells don't really belong to the worldspace, even if you try to trace back through the hierarchy and references. The closest thing we've got is this parent location (PNAM) that links to LCTN, but that's not much help either. The item coordinates are all relative to the interior cell, so you've got to figure out how to get to that cell from the outside world. It's a bit of a puzzle.
 
 Interior cells might be connected to the world in sneaky ways - through a door, a quest, or even through a script. All door references are always persistent. For interior cells, you'll find them in the Persistent cell child group. So, if you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and look for the XTEL subrecord.
-
-## User Interface
-
-* Press `R` (or click compass) to reset rotation and toggle 2D/3D mode (map rotates with the right mouse button).
-
-You can find local storage avia the browser console: `F12`, `Application`, `Local Storage`, `joric.github.io`, `joricsFalloutLondonMaps` (only visible on the site). You can delete it to reset the markers, or copy as text, save somewhere and paste it back when needed.
-
-## Console Commands
-
-Fallout 4 has console commands, allowing to travel. Markers have reference id and coordinates, that's enough to jump.
-
-* To switch location, use `player.moveto <RefrID>`, get items with `<FormID>` and `player.placeatme` or `player.additem`.
-* For the items in the interior cells, you can use `CenterOnCell <cell editorID>`, e.g. `coc FOLINTEastminsterPilgrim`.
-
-The `player.moveto` command centers the player on any object in the game, use the marker (instance) id, not the form id.
-
-* You can add quest with `addquest <QuestID>`, complete quest with `completequest <QuestID>`, use `tmm 1` to open markers.
-* Click on any door and type `unlock` to open. If `tcl` (noclip) stops working make sure you deselected (clicked) the item.
-
-To find item by name, use `help "substring" 0`, that will show all the info available from the text search.
-
-* Other commands are `tgm` for god mode, `stgm 10` and `sgtm 1` to skip cutscenes, `set gamehour to 9` for the day time.
-
-## Game Issues
-
-Fallout London is very glitchy. I've installed two mods and it's actually playable now.
-
-* https://www.nexusmods.com/fallout4/mods/47359 "Buffout 4" , fixes crashes
-* https://www.nexusmods.com/fallout4/mods/73469 "Long Loading Times Fix", fixes loading time
-
-I've adjusted ini file for the latter, setting everything to true and everything loads in seconds.
 
 ## References
 
