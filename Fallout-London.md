@@ -125,7 +125,7 @@ Remapping is not easy. London is really warped after the nuclear war. E.g. compa
 * It's also tough to place "pindars" (British for military bunkers) on the map, most of them are secret.
 * The real "Battersea Cats and Dogs Home London" is way, way further than it is on the game map.
 
-Using markers as a warp points may be not the best idea, the map is really distorted to the point of no return.
+Using markers as a warp points with global smoothing/power parameters may be not the best idea.
 
 * Looks like at least half of the location markers have to be placed by hand.
 * Maybe use separate warp points so they can move freely.
