@@ -122,6 +122,8 @@ It's possible to remap markers to real London. The game map is distorted but if 
 
 Remapping is not easy. London is really warped after the nuclear war. E.g. compare Biggin Hill Airport and Bromley Police Station locations in the game and [on the real map](https://maps.app.goo.gl/WVdkzpDFo3jLQsTg8). Though police stations (less likely than airports) tend to move.
 
+There's also a tough decision to place "pindars" (that's London for bunkers), they are sure secret or non existent just yet.
+
 ## References
 
 * https://github.com/TES5Edit (xEdit on GitHub)
