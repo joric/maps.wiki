@@ -120,7 +120,7 @@ It's possible to remap markers to real London. The game map is distorted but if 
 
 [![](http://img.youtube.com/vi/v26xYROaxyo/hqdefault.jpg)](https://youtu.be/v26xYROaxyo)
 
-Remapping is not easy. London is really warped after the nuclear war. E.g. compare Biggin Hill Airport and Bromley Police Station locations in the game and [on the real map](https://maps.app.goo.gl/WVdkzpDFo3jLQsTg8), though police stations tend to move.
+Remapping is not easy. London is really warped after the nuclear war. E.g. compare Biggin Hill Airport and Bromley Police Station locations in the game and [on the real map](https://maps.app.goo.gl/WVdkzpDFo3jLQsTg8). Though, police stations tend to move.
 
 * It's also tough to place "pindars" (British for military bunkers) on the map, most of them are secret.
 * The real "Battersea Cats and Dogs Home London" is way, way further left than it is in the game.
