@@ -128,7 +128,7 @@ Remapping is not easy. London is really warped after the nuclear war. E.g. compa
 Using markers as a warp points with global smoothing/power parameters may be not the best idea.
 
 * Looks like at least half of the location markers have to be placed by hand.
-* Maybe use separate warp points so they can move freely.
+* The map needs individual customized warp points so they can move freely.
 
 ## References
 
