@@ -3,6 +3,8 @@
 * Joric's Supraland 3D: https://joric.github.io/supraland/3d/
 * Reddit: https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map
 
+Report issues here: https://github.com/joric/maps/issues
+
 ## The Map
 
 ### Keyboard Shortcuts
