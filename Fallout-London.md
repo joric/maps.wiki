@@ -130,7 +130,7 @@ Using markers as a warp points with global smoothing/power parameters may be not
 
 * Looks like at least half of the location markers have to be placed by hand.
 * The map needs individual customized warp points so they can move freely.
-* Maybe it needs warp "regions" to select indivdual markers.
+* Maybe it needs warp "regions" to select and transform indivdual markers.
 
 ## References
 
