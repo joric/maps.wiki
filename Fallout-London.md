@@ -120,6 +120,7 @@ It's possible to remap markers to real London pretty easily. The game map is dis
 
 [![](http://img.youtube.com/vi/v26xYROaxyo/hqdefault.jpg)](https://youtu.be/v26xYROaxyo)
 
+Remapping is not easy. London is really warped after the nuclear war. E.g. compare Biggin Hill Airport and Bromley Police Station locations in the game and on the real map: https://maps.app.goo.gl/WVdkzpDFo3jLQsTg8.
 
 ## References
 
