@@ -133,7 +133,7 @@ Using markers as a warp points with global smoothing/power parameters may be not
 * Maybe it needs warp "regions" to select and transform indivdual markers.
 * There are 470 location markers (edid 0x10) on the map.
 
-Maybe try existing tools? Apparently [QGIS](https://www.qgistutorials.com/en/docs/georeferencing_basics.html) can match images to maps.
+Maybe try existing tools? Apparently QGIS can match images to maps.
 
 ## References
 
@@ -143,4 +143,4 @@ Maybe try existing tools? Apparently [QGIS](https://www.qgistutorials.com/en/doc
 * https://github.com/matortheeternal/esm.json (JSON definitions for ESM items)
 * https://github.com/matortheeternal/esper (ESM parser using esm.json)
 * https://github.com/Eric-Canas/Homography.js
-* https://www.qgis.org
+* https://www.qgistutorials.com/en/docs/georeferencing_basics.html
