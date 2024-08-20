@@ -133,7 +133,7 @@ Using markers as a warp points with global smoothing/power parameters may be not
 * Maybe it needs warp "regions" to select and transform indivdual markers.
 * There are 470 location markers (edid 0x10) on the map.
 
-Maybe try existing tools? Heard https://www.qgis.org can match images to maps.
+Maybe try existing tools? Heard [qgis](https://www.qgistutorials.com/en/docs/georeferencing_basics.html) can match images to maps.
 
 ## References
 
