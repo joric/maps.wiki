@@ -49,6 +49,9 @@ It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations
 * Extract the map image (`WorldMap_d.DDS`), it's in the `textures13.ba` (e.g. search in `*textures.ba2` by "pip-boy").
 * Run `py gentiles.py -t png -w 512 WorldMap_d.DDS 0-2 ..\tiles\LondonWorld` to make tiles.
 
+Remember that the tile engines don't know the map resolution, they only care about base tile size and max zoom.
+So if your tile size is 512 it means the map has size 512 pixels at zoom level 0, scale everything into 512.
+
 ### Markers
 
 I export Pip-Boy markers directly from the game ESM files, using the [xEdit](https://www.nexusmods.com/fallout4/mods/2737/) tool.
