@@ -39,6 +39,8 @@ To find item by name, use `help "<substring>" 0`, that will show all the info av
 
 * Other commands are `tgm` for god mode, `stgm 10` and `sgtm 1` to skip cutscenes, `set gamehour to 9` for the day time.
 
+It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations, useful for screenshots.
+
 ## Misc
 
 ### Images
