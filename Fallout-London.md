@@ -64,7 +64,7 @@ crs.transformation = new L.Transformation(factor, dx, (flip_y ? -1 : 1) * factor
 The flip_y variable depends on the game, e.g.
 
 * In the Creation Engine (Bethesda) X grows right (from the center), Y grows up. Map size is 4096*64 units.
-* In the Unreal Engine you get system where X grows right, Y grows down (negative Y is up), so flip_y is needed.
+* In the Unreal Engine you get a system where X grows right, Y grows down (negative Y is up), so flip_y is needed.
 
 ### Markers
 
