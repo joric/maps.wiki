@@ -49,8 +49,8 @@ It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations
 * Extract the map image (`WorldMap_d.DDS`), it's in the `textures13.ba` (e.g. search in `*textures.ba2` by "pip-boy").
 * Run `py gentiles.py -t png -w 512 WorldMap_d.DDS 0-2 ..\tiles\LondonWorld` to make tiles.
 
-The tile engines don't know the map resolution, they only care about the base tile size.
-So if your tile size is 512 and you're using `L.CRS.Simple` then scale everything to fit into 512x512.
+The tile engines realy care about the base tile size. So if your tile size is 512 and you're using `L.CRS.Simple`
+then scale everything to fit into 512x512 because it's basically the whole map at zoom level 0.
 Leaflet uses tile size 256 by default, so set the `tileSize` layer option to 512 first.
 Then you can adjust crs, if needed.
 
