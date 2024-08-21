@@ -51,7 +51,7 @@ It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations
 
 The tile engines don't know the map resolution, they only care about the base tile size.
 So if your tile size is 512 and you're using `L.CRS.Simple` then scale everything to fit into 512x512.
-Leaflet uses 256 tiles by default so change the `tileSize` layer option to 512.
+Leaflet uses tile size 256 by default, so change the `tileSize` layer option to 512.
 Then you can adjust crs, if needed.
 
 ### Markers
