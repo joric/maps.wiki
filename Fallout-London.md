@@ -50,7 +50,7 @@ It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations
 * Run `py gentiles.py -t png -w 512 WorldMap_d.DDS 0-2 ..\tiles\LondonWorld` to make tiles.
 
 Remember that the tile engines don't know the map resolution, they only care about base tile size and max zoom.
-So if your tile size is 512 then scale everything into 512x512 at SimpleCRS (or change CRS settings).
+So if your tile size is 512 and you're using SimpleCRS then scale everything to fit into 512x512 (or change CRS settings).
 
 ### Markers
 
