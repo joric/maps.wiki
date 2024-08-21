@@ -50,7 +50,7 @@ It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations
 * Run `py gentiles.py -t png -w 512 WorldMap_d.DDS 0-2 ..\tiles\LondonWorld` to make tiles.
 
 Leaflet uses tile size 256 by default, so set the layer's `tileSize` option to 512 first. Then set layer's `maxNativeZoom` to your tileset.
-Basically, if your tile size is 512 and you're using `L.CRS.Simple` then your default coordinate grid is always 512x512, because it's the actual map at zoom level 0. Then you can adjust crs, if needed.
+Basically, if your tile size is 512 and you're using `L.CRS.Simple` then your default coordinate grid is always 512x512, because it's the actual map at zoom level 0. Then you can adjust crs to match the dimensions.
 
 ```js
 // w, h, x, y are map size and center
