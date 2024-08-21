@@ -57,11 +57,10 @@ Then you can adjust crs, if needed. You can change projection like this:
 ```js
 // w, h, x, y are map size and center
 let factor = 1 / tileSize;
+let dx = tileSize * (0.5 - x / w);
+let dy = tileSize * (0.5 - y / w);
 let crs = L.CRS.Simple;
-crs.transformation = new L.Transformation(
-  factor, -x * factor, 
-  (flip_y ? -1 : 1) * factor, -y * factor
-);
+crs.transformation = new L.Transformation(factor, dx, (flip_y ? -1 : 1) * factor, dy);
 ```
 
 
