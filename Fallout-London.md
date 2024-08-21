@@ -51,6 +51,7 @@ It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations
 
 Remember that the tile engines don't know the map resolution, they only care about the base tile size.
 So if your tile size is 512 and you're using SimpleCRS then scale everything to fit into 512x512 (or change CRS settings).
+Leaflet uses 256 tiles by default so change the `tileSize` layer option to 512.
 
 ### Markers
 
