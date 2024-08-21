@@ -50,7 +50,7 @@ It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations
 * Run `py gentiles.py -t png -w 512 WorldMap_d.DDS 0-2 ..\tiles\LondonWorld` to make tiles.
 
 Remember that the tile engines don't know the map resolution, they only care about base tile size and max zoom.
-So if your tile size is 512 it means the map has size 512 pixels at zoom level 0, scale everything into 512.
+So if your tile size is 512 it means the base map size is 512 pixels, so scale everything into 512x512.
 
 ### Markers
 
