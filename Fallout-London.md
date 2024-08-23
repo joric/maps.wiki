@@ -18,6 +18,31 @@ Report issues here: https://github.com/joric/maps/issues
 
 The map settings are in the local storage. You can find it the browser console: <kbd>F12</kbd> - "Application" - "Local Storage". Look for the entry with the current URL. You can delete it to reset the map.
 
+## The Game
+
+Fallout London is pretty challenging, but I've installed these two mods and it's actually playable now:
+
+* https://www.nexusmods.com/fallout4/mods/47359 "Buffout 4" , fixes crashes
+* https://www.nexusmods.com/fallout4/mods/73469 "Long Loading Times Fix", fixes loading time
+
+I've adjusted ini file for the latter, setting everything to true and everything loads in seconds.
+
+### Console Commands
+
+Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd>). Markers have RefID, that's enough to teleport to the marker.
+
+* Use `player.moveto <RefID>` to teleport, get items with `player.additem <FormID> <Quantity>` or `player.placeatme`.
+* Use `tmm 1` to open markers. Add quest with `addquest <QuestID>`, complete quest with `completequest <QuestID>`.
+* Click on any door and type `unlock` to open. If `tcl` (noclip) stops working, deselect the item (click empty space).
+
+To find item by name, use `help "<substring>" 0`, that will show all the info available that you can get from the text search.
+
+* Other commands are `tgm` for god mode, `stgm 10` and `sgtm 1` to skip cutscenes, `set gamehour to 9` for the day time.
+
+It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations, useful for screenshots.
+
+## Misc
+
 ### Images
 
 * Download BAE (Bethesda Archive Extractor) from https://www.nexusmods.com/fallout4/mods/78/
@@ -126,29 +151,6 @@ Using markers as a warp points with global smoothing/power parameters may be not
 * Maybe it needs warp "regions" to select and transform group of markers into another shape.
 * Looks like at least half of the location markers have to be placed by hand.
 * There are 470 location markers (FormID 0x10) on the map.
-
-## The Game
-
-Fallout London is quite glitchy and slow, but I've installed just two mods and it's actually playable now.
-
-* https://www.nexusmods.com/fallout4/mods/47359 "Buffout 4" , fixes crashes
-* https://www.nexusmods.com/fallout4/mods/73469 "Long Loading Times Fix", fixes loading time
-
-I've adjusted ini file for the latter, setting everything to true and everything loads in seconds.
-
-### Console Commands
-
-Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd>). Markers have RefID, that's enough to teleport to the marker.
-
-* Use `player.moveto <RefID>` to teleport, get items with `player.additem <FormID> <Quantity>` or `player.placeatme`.
-* Use `tmm 1` to open markers. Add quest with `addquest <QuestID>`, complete quest with `completequest <QuestID>`.
-* Click on any door and type `unlock` to open. If `tcl` (noclip) stops working, deselect the item (click empty space).
-
-To find item by name, use `help "<substring>" 0`, that will show all the info available that you can get from the text search.
-
-* Other commands are `tgm` for god mode, `stgm 10` and `sgtm 1` to skip cutscenes, `set gamehour to 9` for the day time.
-
-It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations, useful for screenshots.
 
 ## References
 
