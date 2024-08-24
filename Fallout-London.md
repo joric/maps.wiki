@@ -117,12 +117,11 @@ It's possible to remap markers to real London. The game map is distorted but if 
 [![](http://img.youtube.com/vi/v26xYROaxyo/hqdefault.jpg)](https://youtu.be/v26xYROaxyo)
 
 Remapping is not easy. London is really warped after the nuclear war. E.g. compare Biggin Hill Airport and Bromley Police Station locations in the game and [on the real map](https://maps.app.goo.gl/WVdkzpDFo3jLQsTg8). Though, police stations tend to move.
+Using markers as a warp points with global smoothing/power parameters may be not the best idea.
+Also it looks like at least half of the location markers have to be absolutely precisely by hand.
 
 * It's also tough to place "pindars" (British for military bunkers) on the map, most of them are secret.
 * Game distances don't really make a lot of sense, you can actually get anywhere on foot.
-
-Using markers as a warp points with global smoothing/power parameters may be not the best idea.
-
 * Maybe it needs warp "regions" to select and transform group of markers into another shape.
 * There are 470 location markers (FormID 0x10) on the map, and even more doors.
 
