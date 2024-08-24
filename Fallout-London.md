@@ -124,9 +124,7 @@ Remapping is not easy. London is really warped after the nuclear war. E.g. compa
 Using markers as a warp points with global smoothing/power parameters may be not the best idea.
 
 * Maybe it needs warp "regions" to select and transform group of markers into another shape.
-* Looks like at least half of the location markers have to be placed by hand.
 * There are 470 location markers (FormID 0x10) on the map, and even more doors.
-
 
 ## The Game
 
