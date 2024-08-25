@@ -1,0 +1,1 @@
+Currently in its own wiki, https://github.com/joric/supraland/wiki
