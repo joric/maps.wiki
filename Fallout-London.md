@@ -1,7 +1,9 @@
 * Live map: https://joric.github.io/maps/fallout-london/
 * GitHub repository: https://github.com/joric/maps/
 * Reddit: https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map
-* Report issues here: https://github.com/joric/maps/issues
+* Supraland Wiki: https://github.com/joric/supraland/wiki
+
+Report issues here: https://github.com/joric/maps/issues
 
 ## The Map
 
@@ -152,4 +154,3 @@ It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations
 
 * https://www.nexusmods.com/fallout4/mods/2737/ (xEdit on Nexus)
 * https://github.com/TES5Edit (xEdit on GitHub)
-* https://github.com/joric/supraland/wiki (Joric's Supraland wiki)
