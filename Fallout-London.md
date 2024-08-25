@@ -1,6 +1,5 @@
 * Live map: https://joric.github.io/maps/fallout-london/
 * GitHub repository: https://github.com/joric/maps/
-* Joric's Supraland wiki: https://github.com/joric/supraland/wiki
 * Reddit: https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map
 
 Report issues here: https://github.com/joric/maps/issues
@@ -158,3 +157,4 @@ It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations
 * https://github.com/matortheeternal/esm.json (JSON definitions for ESM items)
 * https://github.com/matortheeternal/esper (ESM parser using esm.json)
 * https://github.com/Eric-Canas/Homography.js
+* Joric's Supraland wiki: https://github.com/joric/supraland/wiki
