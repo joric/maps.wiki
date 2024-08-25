@@ -1,6 +1,6 @@
 * Live map: https://joric.github.io/maps/fallout-london/
 * GitHub repository: https://github.com/joric/maps/
-* Joric's Supraland 3D: https://joric.github.io/supraland/3d/
+* Joric's Supraland wiki: https://github.com/joric/supraland/wiki
 * Reddit: https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map
 
 Report issues here: https://github.com/joric/maps/issues
