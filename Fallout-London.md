@@ -109,6 +109,7 @@ Interior cells might be connected to the world in sneaky ways - through a door, 
 I haven't quite figured out how to position interior items properly. It's better to export all the doors beforehand and try.
 Many items are behind a few doors so you need to trace and save the whole path to the outer world.
 Then you have to apply door positions (and probably rotations too) to the item, starting from the local cell door, and all way up to the outer door.
+It implies BFS search so I don't recommend doing it in Pascal.
 
 ### Remapping
 
