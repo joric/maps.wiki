@@ -107,9 +107,8 @@ I've run into some problems with mapping interior item coordinates in the outsid
 Interior cells might be connected to the world in sneaky ways - through a door, a quest, or even through a script. All door references are always persistent. For interior cells, you'll find them in the Persistent cell child group. So, if you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and look for the XTEL subrecord.
 
 I haven't quite figured out how to position interior items properly. It's better to export all the doors beforehand and try.
-Many items are behind a few doors so you need to trace and save the whole path to the outer world.
 Then you have to apply door positions (and probably rotations too) to the item, starting from the local cell door, and all way up to the outer door.
-It implies BFS search so I don't recommend doing it in Pascal.
+It implies BFS search with cutoff so I don't recommend doing it in Pascal.
 
 ### Remapping
 
