@@ -68,7 +68,7 @@ The flip_y variable depends on the game, e.g.
 * In the Creation Engine (Bethesda) X grows right (from the center), Y grows up. Map size is usually 4096*64 units.
 * In the Unreal Engine you get a system where X grows right, Y grows down (negative Y is up), so flip_y is needed.
 
-#### Markers
+### Markers
 
 I export Pip-Boy markers directly from the game ESM files, using the [xEdit](https://www.nexusmods.com/fallout4/mods/2737/) tool.
 
