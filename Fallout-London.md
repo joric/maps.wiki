@@ -17,7 +17,7 @@ Report issues here: https://github.com/joric/maps/issues
 
 ### Local Storage
 
-The map settings are in the local storage. You can find it the browser console: <kbd>F12</kbd> - "Application" - "Local Storage". Look for the entry with the current URL. You can delete it to reset the map. You can save/load the data in the Progress Tracker bar.
+The map settings are in the local storage. You can find it the browser console: <kbd>F12</kbd> - "Application" - "Local Storage". Look for the entry with the current URL. You can delete it to reset the map or you can save/load the data in the Progress Tracker bar.
 
 ### Images
 
