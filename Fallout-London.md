@@ -43,7 +43,7 @@ To find item by name, use `help "<substring>" 0`, that will show all the info av
 
 It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations, useful for screenshots.
 
-## Development
+## Misc
 
 ### Images
 
