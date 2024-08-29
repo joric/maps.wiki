@@ -19,7 +19,9 @@ Report issues here: https://github.com/joric/maps/issues
 
 The map keeps settings in the local storage. You can save/load the data in the map UI or you can delete it to reset the map. You can find it the browser console: <kbd>F12</kbd> - "Application" - "Local Storage", then look for the entry with the current URL.
 
-### Images
+### Development
+
+#### Images
 
 * Download BAE (Bethesda Archive Extractor) from https://www.nexusmods.com/fallout4/mods/78/
 * Extract the map image (`WorldMap_d.DDS`), it's in the `textures13.ba` (e.g. search in `*textures.ba2` by "pip-boy").
@@ -42,7 +44,7 @@ The flip_y variable depends on the game, e.g.
 * In the Creation Engine (Bethesda) X grows right (from the center), Y grows up. Map size is usually 4096*64 units.
 * In the Unreal Engine you get a system where X grows right, Y grows down (negative Y is up), so flip_y is needed.
 
-### Markers
+#### Markers
 
 I export Pip-Boy markers directly from the game ESM files, using the [xEdit](https://www.nexusmods.com/fallout4/mods/2737/) tool.
 
@@ -73,7 +75,7 @@ The marker coordinates don't quite line up with the Pip-Boy map images, except f
 
 Generally, custom export is not great. It's way handier to keep all the data on the client side. If you've managed to turn those whole ESMs into JSON, let me know. I've done this before - you can zip up a 200 MB JSON file to about 10 MB and parse it on the client. Works like a charm. Also I am not a big fan of Pascal.
 
-### Items
+#### Items
 
 Items also represent "placed objects", the REFR-instanced objects with their own form ID, with an exception that NPCs are placed using ACHR, not REFR. To find an NPC's reference, click on the NPC and look at the "Referenced By" tab at the bottom. You can Ctrl-click this to go straight to that record.
 
@@ -113,7 +115,7 @@ I haven't quite figured out how to position interior items properly. It's better
 Then you have to apply door positions (and probably rotations too) to the item, starting from the local cell door, and all way up to the outer door.
 It implies BFS search with tracking so I don't recommend doing it in Pascal.
 
-### Remapping
+#### Remapping
 
 It's possible to remap markers to real London. The game map is distorted but if we match bounds and move a few markers we could build an improvised warp mesh that moves other markers so it could be pretty accurate.
 
