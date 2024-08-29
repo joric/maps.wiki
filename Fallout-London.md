@@ -76,6 +76,8 @@ Generally, custom export is not great. It's way handier to keep all the data on 
 
 Items also represent "placed objects", the REFR-instanced objects with their own form ID, with an exception that NPCs are placed using ACHR, not REFR. To find an NPC's reference, click on the NPC and look at the "Referenced By" tab at the bottom. You can Ctrl-click this to go straight to that record.
 
+See record names here: https://en.uesp.net/wiki/Skyrim_Mod:Mod_File_Format
+
 You don't need to go through worldspaces and cells. Instead, go to an item's base record and walk through the "Referenced By" entries. You can go through item base records and their Referenced By records, then filter for placed objects.
 ```pas
 // just to make sure you get the idea that you'd be processing ARMO records, e.g.
