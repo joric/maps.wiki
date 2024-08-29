@@ -63,10 +63,10 @@ let crs = L.CRS.Simple;
 crs.transformation = new L.Transformation(factor, dx, (flip_y ? -1 : 1) * factor, dy);
 ```
 
-The flip_y variable depends on the game, e.g.
+The flip_y variable depends on the game, CRS.Simple assumes that Y grows down from the left top corner.
 
-* In the Creation Engine (Bethesda) X grows right (from the center), Y grows up. Map size is usually 4096*64 units.
-* In the Unreal Engine you get a system where X grows right, Y grows down (negative Y is up), so flip_y is needed.
+* In the Unreal Engine you get a system where X grows right, Y grows down, so it matches Simple CRS.
+* In the Creation Engine (Bethesda) X grows right (from the center), Y grows up, so flip_y is needed.
 
 ### Markers
 
