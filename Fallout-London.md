@@ -19,7 +19,7 @@ Report issues here: https://github.com/joric/maps/issues
 
 The map keeps settings in the local storage. You can save/load the data in the map UI or you can delete it to reset the map. You can find it the browser console: <kbd>F12</kbd> - "Application" - "Local Storage", then look for the entry with the current URL.
 
-### Development
+### Technical
 
 #### Images
 
