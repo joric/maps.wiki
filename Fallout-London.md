@@ -15,7 +15,7 @@ Report issues here: https://github.com/joric/maps/issues
 * Press <kbd>1</kbd> ... <kbd>6</kbd> to switch between maps (you don't have to, all markers are available in London).
 * Use arrows <kbd>↑</kbd> and <kbd>↓</kbd> to navigate through the text search results.
 
-### Possible Issues
+### Local Storage
 
 The map settings are in the local storage. You can find it the browser console: <kbd>F12</kbd> - "Application" - "Local Storage". Look for the entry with the current URL. You can delete it to reset the map.
 
