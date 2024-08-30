@@ -99,7 +99,7 @@ The marker coordinates don't quite line up with the Pip-Boy map images, except f
 
 Generally, custom export is not great. It's way handier to keep all the data on the client side. If you've managed to turn those whole ESMs into JSON, let me know. I've done this before - you can zip up a 200 MB JSON file to about 10 MB and parse it on the client. Works like a charm. Also I am not a big fan of Pascal.
 
-* **New** It's possible to use JavaScript now, see https://github.com/z-edit/xelib/issues/25, [export_markers.js](https://gist.github.com/joric/b4d808bdbc64a11877da91295ccb9178)
+* **New** It's possible to use JavaScript now, see [export_markers.js](https://gist.github.com/joric/b4d808bdbc64a11877da91295ccb9178) (related issue https://github.com/z-edit/xelib/issues/25).
 
 It takes about 20-30 seconds to scan all the files and save all the markers.
 
