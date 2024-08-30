@@ -99,10 +99,6 @@ The marker coordinates don't quite line up with the Pip-Boy map images, except f
 
 Generally, custom export is not great. It's way handier to keep all the data on the client side. If you've managed to turn those whole ESMs into JSON, let me know. I've done this before - you can zip up a 200 MB JSON file to about 10 MB and parse it on the client. Works like a charm. Also I am not a big fan of Pascal.
 
-* **New** It's possible to use JavaScript now, see [export_markers.js](https://gist.github.com/joric/b4d808bdbc64a11877da91295ccb9178) (related issue https://github.com/z-edit/xelib/issues/25). It takes about 20-30 seconds to scan all the files and save all the markers.
-
-* **New** Stumbled upon an interesting tool. Doesn't seem to be mentioned in wiki. The author of Mutagen started Spriggit some time ago - https://mutagen-modding.github.io/Spriggit/ basically it exports EVERYTHING from esm into readable Yaml or Json files, and allows syncing to git. I got about 2 gigs of text from LondonWorldSpace.esm alone. No wonder json exporters fail.
-
 ### Items
 
 Items also represent "placed objects", the REFR-instanced objects with their own form ID, with an exception that NPCs are placed using ACHR, not REFR. To find an NPC's reference, click on the NPC and look at the "Referenced By" tab at the bottom. You can Ctrl-click this to go straight to that record.
@@ -163,6 +159,12 @@ Also it looks like at least half of the location markers have to be placed by ha
 
 * Maybe it needs warp "regions" to select and transform group of markers into another shape.
 * There are 470 location markers (FormID 0x10) on the map, and even more doors.
+
+## Tools
+
+* **New** It's possible to use JavaScript now, see [export_markers.js](https://gist.github.com/joric/b4d808bdbc64a11877da91295ccb9178) (related issue https://github.com/z-edit/xelib/issues/25). It takes about 20-30 seconds to scan all the files and save all the markers.
+
+* **New** Stumbled upon an interesting tool. Doesn't seem to be mentioned in wiki. The author of Mutagen started Spriggit some time ago - https://mutagen-modding.github.io/Spriggit/ basically it exports EVERYTHING from esm into readable Yaml or Json files, and allows syncing to git. I got about 2 gigs of text from LondonWorldSpace.esm alone. No wonder json exporters fail.
 
 ## References
 
