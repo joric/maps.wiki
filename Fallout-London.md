@@ -120,7 +120,7 @@ let output = {};
 let count = 0;
 const progress = total=>process.stdout.write(`\rprocessed ${Math.round(count*100/total)}%   `);
 
-const GetXYZ = (r, path)=> ['X','Y','Z'].map(t=>xelib.GetValue(r, path+'\\'+t));
+const GetXYZ = (r, path)=> ['X','Y','Z'].map(t=>parseFloat(xelib.GetValue(r, path+'\\'+t)));
 
 for (r of refs) {
   let e = xelib.GetLinksTo(r, 'NAME');
