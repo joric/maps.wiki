@@ -160,7 +160,7 @@ Also it looks like at least half of the location markers have to be placed by ha
 * Maybe it needs warp "regions" to select and transform group of markers into another shape.
 * There are 470 location markers (FormID 0x10) on the map, and even more doors.
 
-## Tools
+### Tools
 
 * **New** It's possible to use JavaScript now, see [export_markers.js](https://gist.github.com/joric/b4d808bdbc64a11877da91295ccb9178) (related issue https://github.com/z-edit/xelib/issues/25). It takes about 20-30 seconds to scan all the files and save all the markers.
 
