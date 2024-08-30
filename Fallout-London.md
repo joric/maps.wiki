@@ -99,6 +99,52 @@ The marker coordinates don't quite line up with the Pip-Boy map images, except f
 
 Generally, custom export is not great. It's way handier to keep all the data on the client side. If you've managed to turn those whole ESMs into JSON, let me know. I've done this before - you can zip up a 200 MB JSON file to about 10 MB and parse it on the client. Works like a charm. Also I am not a big fan of Pascal.
 
+* **New** It's also possible to export markers using JavaScript and xelib from zEdit, see https://github.com/z-edit/xelib/issues/25.
+
+```js
+console.time('total');
+
+let xelib = require('./xelib').wrapper;
+xelib.Initialize('XEditLib.dll');
+xelib.SetGameMode(xelib.gmFO4);
+let files = ['Fallout4.esm', 'LondonWorldSpace.esm'];
+
+console.time('load');
+xelib.LoadPlugins(files.join('\n')); while(xelib.GetLoaderStatus()<2);
+console.timeEnd('load');
+
+let plugin = xelib.FileByName(files[1]);
+let refs = xelib.GetRecords(plugin, 'REFR');
+let output = {};
+
+let count = 0;
+const progress = total=>process.stdout.write(`\rprocessed ${Math.round(count*100/total)}%   `);
+
+const GetXYZ = (r, path)=> ['X','Y','Z'].map(t=>xelib.GetValue(r, path+'\\'+t));
+
+for (r of refs) {
+  let e = xelib.GetLinksTo(r, 'NAME');
+  let id = xelib.GetFormID(e);
+  if (id == 0x10) {
+    let marker = {
+      name: xelib.GetValue(r, 'Map Marker\\FULL'),
+      type: xelib.GetValue(r, 'Map Marker\\TNAM\\Type'),
+      position: GetXYZ(r, 'DATA\\Position'),
+      area: xelib.EditorID(xelib.GetLinksTo(xelib.GetLinksTo(r, 'Cell'), 'Worldspace')),
+    };
+    output['markers'] = [...output['markers']||[], marker];
+    //console.log(marker);
+    progress(refs.length);
+  }
+  count += 1;
+}
+
+console.log('Writing...');
+require('fs').writeFile ("output.json", JSON.stringify(output, null, 2), ()=>{});
+
+console.timeEnd('total');
+```
+
 ### Items
 
 Items also represent "placed objects", the REFR-instanced objects with their own form ID, with an exception that NPCs are placed using ACHR, not REFR. To find an NPC's reference, click on the NPC and look at the "Referenced By" tab at the bottom. You can Ctrl-click this to go straight to that record.
