@@ -145,6 +145,8 @@ require('fs').writeFile ("output.json", JSON.stringify(output, null, 2), ()=>{})
 console.timeEnd('total');
 ```
 
+It takes about 20-30 seconds to scan all the files and save all the markers.
+
 ### Items
 
 Items also represent "placed objects", the REFR-instanced objects with their own form ID, with an exception that NPCs are placed using ACHR, not REFR. To find an NPC's reference, click on the NPC and look at the "Referenced By" tab at the bottom. You can Ctrl-click this to go straight to that record.
