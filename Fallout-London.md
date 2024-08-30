@@ -169,4 +169,4 @@ Also it looks like at least half of the location markers have to be placed by ha
 * https://www.nexusmods.com/fallout4/mods/2737/ (xEdit on Nexus)
 * https://github.com/TES5Edit (xEdit on GitHub)
 * https://github.com/z-edit/xelib (xEdit wrapper library used by zEdit, allows JavaScript scripting)
-* https://mutagen-modding.github.io/Spriggit (exports esm into readable Yaml or JSON files)
+* https://mutagen-modding.github.io/Spriggit (coin esm into readable Yaml or JSON files, syncs to Git)
