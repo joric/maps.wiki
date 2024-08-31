@@ -1,6 +1,4 @@
-This article is about modding and extraction tools for game engines.
-
-Most popular engines are Creation Engine and Unreal Engine.
+This article is about modding and extraction tools for game engines such as Creation Engine and Unreal Engine.
 
 ## Creation Engine
 
