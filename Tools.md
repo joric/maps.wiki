@@ -6,13 +6,13 @@ Tools for Unreal Engine.
 
 ### pyUE4Parse
 
-* https://github.com/MinshuG/pyUE4Parse
+* Download: https://github.com/MinshuG/pyUE4Parse
 
 Python library to parse UE files. Used in Supraland maps: https://github.com/joric/supraland/wiki
 
 ### FModel
 
-* https://github.com/4sval/FModel
+* Download: https://github.com/4sval/FModel
 
 Allows exporting entire Unreal Engine maps as JSON (pretty slow and needs a lot of RAM though).
 
@@ -22,15 +22,16 @@ Tools for Creation Engine used in Bethesda games.
 
 ### xEdit
 
-* https://github.com/TES5Edit/TES5Edit
+* Download https://github.com/TES5Edit/TES5Edit
+* Documentation: https://tes5edit.github.io/docs/
 
 An advanced graphical module editor for Bethesda Games.
 
-* Documentation: https://tes5edit.github.io/docs/
 
 ### zEdit
 
-* https://github.com/z-edit
+* Download: https://github.com/z-edit
+* Documentation: https://z-edit.github.io
 
 An integrated development environment for Bethesda Plugin Files. Uses Xelib.
 
