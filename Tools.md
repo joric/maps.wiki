@@ -18,7 +18,7 @@ An advanced graphical module editor for Bethesda Games. Uses Pascal scripting, s
 * https://z-edit.github.io (Documentation)
 * https://discord.gg/GUfRdpT (Discord)
 
-An integrated development environment for Bethesda Plugin Files. Uses Xelib.
+An integrated development environment for Bethesda Plugin Files. Uses Xelib and JavaScript scripts.
 
 #### Xelib
 
