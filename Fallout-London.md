@@ -15,11 +15,6 @@ Report issues here: https://github.com/joric/maps/issues
 * Press <kbd>1</kbd> ... <kbd>6</kbd> to switch between maps (you don't have to, all markers are available in London).
 * Use arrows <kbd>↑</kbd> and <kbd>↓</kbd> to navigate through the text search results.
 
-### Local Storage
-
-The map keeps settings in the local storage. You can save/load the data in the map UI or you can delete it to reset the map. You can find it the browser console: <kbd>F12</kbd> - "Application" - "Local Storage", then look for the entry with the current URL.
-
-
 ## The Game
 
 Fallout London is pretty challenging, but I've installed these two mods and it's actually playable now:
