@@ -52,12 +52,6 @@ A tool to facilitate converting Bethesda plugin files to a text based format tha
 
 Tools for Unreal Engine.
 
-### pyUE4Parse
-
-* https://github.com/MinshuG/pyUE4Parse
-
-Python library to parse UE files. Used in [Joric's Supraland](https://github.com/joric/supraland/wiki/Scripts) maps.
-
 ### FModel
 
 * https://github.com/4sval/FModel
@@ -65,3 +59,10 @@ Python library to parse UE files. Used in [Joric's Supraland](https://github.com
 Allows exporting entire Unreal Engine maps in JSON (takes pretty long and needs a lot of RAM though).
 A 150Mb JSON packs into 6-8Mb and can be parsed on the client (e.g. using gzip or zip library for multi-file archives).
 Used in the unpublished version of the Supraland map. There was about 3-5 second delay to unpack the archive so it was not very snappy.
+
+### pyUE4Parse
+
+* https://github.com/MinshuG/pyUE4Parse
+
+Python library to parse UE files. Used in [Joric's Supraland](https://github.com/joric/supraland/wiki/Scripts) maps.
+
