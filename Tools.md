@@ -64,5 +64,5 @@ Used in the unpublished version of the Supraland map. There was about 3-5 second
 
 * https://github.com/MinshuG/pyUE4Parse
 
-Python library to parse UE files. Used in [Joric's Supraland](https://github.com/joric/supraland/wiki/Scripts) maps.
+Python library to parse UE files. Used in released [Joric's Supraland](https://github.com/joric/supraland/wiki/Scripts) maps.
 
