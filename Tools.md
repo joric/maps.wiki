@@ -23,7 +23,7 @@ Tools for Creation Engine used in Bethesda games.
 ### xEdit
 
 * Download https://github.com/TES5Edit/TES5Edit
-* Documentation: https://tes5edit.github.io/docs/
+* Documentation: https://tes5edit.github.io
 
 An advanced graphical module editor for Bethesda Games.
 
