@@ -24,10 +24,9 @@ Tools for Creation Engine used in Bethesda games.
 
 * Download https://github.com/TES5Edit/TES5Edit
 * Documentation: https://tes5edit.github.io
+* xEdit on Nexus Mods (bundled with tools): https://www.nexusmods.com/fallout4/mods/2737/
 
 An advanced graphical module editor for Bethesda Games.
-
-* xEdit on Nexus Mods (bundled with scripts): https://www.nexusmods.com/fallout4/mods/2737/
 
 ### zEdit
 
