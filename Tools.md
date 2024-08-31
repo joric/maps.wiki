@@ -10,7 +10,7 @@ Tools for Creation Engine used in Bethesda games.
 * https://tes5edit.github.io (Documentation)
 * https://www.nexusmods.com/fallout4/mods/2737/ (xEdit on Nexus Mods, bundled with tools)
 
-An advanced graphical module editor for Bethesda Games. Uses Pascal scripting, so it's not great.
+An advanced graphical module editor for Bethesda Games. Written in Delphi and uses Pascal scripting.
 
 ### zEdit
 
