@@ -33,6 +33,7 @@ An advanced graphical module editor for Bethesda Games.
 
 * Download: https://github.com/z-edit
 * Documentation: https://z-edit.github.io
+* Discord: https://discord.gg/GUfRdpT
 
 An integrated development environment for Bethesda Plugin Files. Uses Xelib.
 
@@ -46,10 +47,10 @@ Allows writing scripts in JavaScript which is much better than generic Pascal us
 ### Mutagen
 
 * Download: https://github.com/Mutagen-Modding
+* Documentation: https://mutagen-modding.github.io/Mutagen/
+* Discord: https://discord.gg/53KMEsW
 
 A .NET library for analyzing, creating, and manipulating Bethesda mods
-
-Documentation: https://mutagen-modding.github.io/Mutagen/
 
 #### Synthesis
 
