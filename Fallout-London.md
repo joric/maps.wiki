@@ -161,7 +161,7 @@ Also it looks like at least half of the location markers have to be placed by ha
 
 * **New** Stumbled upon an interesting tool. Doesn't seem to be mentioned in wiki. The author of Mutagen started Spriggit some time ago - https://mutagen-modding.github.io/Spriggit/ basically it exports EVERYTHING from esm into readable Yaml or Json files, and allows syncing to git. I got about 2 gigs of text from LondonWorldSpace.esm alone. Still has issues https://github.com/Mutagen-Modding/Spriggit/issues/84
 
-Also see article [[Tools]].
+Also see the [[Tools]] article.
 
 ## References
 
