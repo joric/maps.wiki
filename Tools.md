@@ -37,14 +37,14 @@ An integrated development environment for Bethesda Plugin Files. Uses Xelib.
 
 #### Xelib
 
-* https://github.com/z-edit/xelib
+* Download: https://github.com/z-edit/xelib
 
 Used in zEdit. Native node addon which wraps around XEditLib.dll. Provides an API for interfacing with Bethesda Plugin files.
 Allows writing scripts in JavaScript which is much better than generic Pascal used in xEdit.
 
 ### Mutagen
 
-* https://github.com/Mutagen-Modding
+* Download: https://github.com/Mutagen-Modding
 
 A .NET library for analyzing, creating, and manipulating Bethesda mods
 
@@ -52,12 +52,12 @@ Documentation: https://mutagen-modding.github.io/Mutagen/
 
 #### Synthesis
 
-* https://github.com/Mutagen-Modding/Synthesis
+* Download: https://github.com/Mutagen-Modding/Synthesis
 
 A patcher pipeline framework and GUI for Mutagen
 
 #### Spriggit
 
-* https://github.com/Mutagen-Modding/Spriggit
+* Download: https://github.com/Mutagen-Modding/Spriggit
 
-A tool to facilitate converting Bethesda plugin files to a text based format that can be stored in Git
+A tool to facilitate converting Bethesda plugin files to a text based format that can be stored in Git.
