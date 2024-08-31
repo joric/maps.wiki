@@ -23,16 +23,16 @@ Tools for Creation Engine used in Bethesda games.
 ### xEdit
 
 * https://github.com/TES5Edit/TES5Edit
-* https://tes5edit.github.io Documentation
-* https://www.nexusmods.com/fallout4/mods/2737/ xEdit on Nexus Mods (bundled with tools)
+* https://tes5edit.github.io (Documentation)
+* https://www.nexusmods.com/fallout4/mods/2737/ (xEdit on Nexus Mods, bundled with tools)
 
 An advanced graphical module editor for Bethesda Games.
 
 ### zEdit
 
 * https://github.com/z-edit
-* https://z-edit.github.io Documentation
-* https://discord.gg/GUfRdpT Discord
+* https://z-edit.github.io (Documentation)
+* https://discord.gg/GUfRdpT (Discord)
 
 An integrated development environment for Bethesda Plugin Files. Uses Xelib.
 
@@ -46,8 +46,8 @@ Allows writing scripts in JavaScript which is much better than generic Pascal us
 ### Mutagen
 
 * https://github.com/Mutagen-Modding
-* https://mutagen-modding.github.io/Mutagen/ Documentation
-* https://discord.gg/53KMEsW Discord
+* https://mutagen-modding.github.io/Mutagen/ (Documentation)
+* https://discord.gg/53KMEsW (Discord)
 
 A .NET library for analyzing, creating, and manipulating Bethesda mods
 
