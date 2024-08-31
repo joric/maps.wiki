@@ -35,7 +35,7 @@ Easy install (just `npm i z-edit/xelib`).
 
 * https://github.com/matortheeternal/esper/
 
-Bethesda Plugin file parser written in C#. Provides JavaScript bindings similar to zEdit.
+Bethesda Plugin file parser written in C#.
 
 ### Mutagen
 
