@@ -27,8 +27,14 @@ An integrated development environment for Bethesda Plugin Files. Uses Xelib and 
 Used in zEdit. Native node addon which wraps around XEditLib.dll. Provides an API for interfacing with Bethesda Plugin files.
 Easy install (just `npm i z-edit/xelib`).
 
-* Example script that exports markers: [export_markers.js](https://gist.github.com/joric/b4d808bdbc64a11877da91295ccb9178).
+* Example script that exports markers: [export_markers.js](https://gist.github.com/joric/b4d808bdbc64a11877da91295ccb9178)
 * There's also a script that exports everything (but it crashes with OOM): [zEdit - Serialize AllRecords.js](https://gist.github.com/joric/7ebb9c72f48658d92592f3636480346e#file-zedit-serialize-allrecords-js)
+
+### Esper
+
+* https://github.com/matortheeternal/esper/
+
+Bethesda Plugin file parser written in C#. Provides JavaScript bindings similar to zEdit.
 
 ### Mutagen
 
