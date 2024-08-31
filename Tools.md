@@ -26,6 +26,8 @@ Tools for Creation Engine used in Bethesda games.
 
 An advanced graphical module editor for Bethesda Games.
 
+* Documentation: https://tes5edit.github.io/docs/
+
 ### zEdit
 
 * https://github.com/z-edit
@@ -42,6 +44,10 @@ Allows writing scripts in JavaScript which is much better than generic Pascal us
 ### Mutagen
 
 * https://github.com/Mutagen-Modding
+
+A .NET library for analyzing, creating, and manipulating Bethesda mods
+
+Documentation: https://mutagen-modding.github.io/Mutagen/
 
 #### Synthesis
 
