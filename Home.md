@@ -1,6 +1,6 @@
 Welcome to the maps wiki!
 
-* Articles: [[Fallout London]], [[Supraland]]
+* Articles: [[Fallout London]], [[Supraland]], [[Tools]].
 
 ## License
 
