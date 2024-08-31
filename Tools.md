@@ -14,7 +14,7 @@ Python library to parse UE files. Used in Supraland maps: https://github.com/jor
 
 * Download: https://github.com/4sval/FModel
 
-Allows exporting entire Unreal Engine maps as JSON (pretty slow and needs a lot of RAM though).
+Allows exporting entire Unreal Engine maps as JSON (takes pretty long and needs a lot of RAM though).
 
 ## Creation Engine
 
