@@ -56,7 +56,7 @@ Tools for Unreal Engine.
 
 * https://github.com/MinshuG/pyUE4Parse
 
-Python library to parse UE files. Used in Supraland maps (see [supraland maps wiki](https://github.com/joric/supraland/wiki/Scripts)).
+Python library to parse UE files. Used in [Joric's Supraland](https://github.com/joric/supraland/wiki/Scripts) maps.
 
 ### FModel
 
