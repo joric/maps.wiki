@@ -1,21 +1,5 @@
 This article is about modding and extraction tools for game engines.
 
-## Unreal Engine
-
-Tools for Unreal Engine.
-
-### pyUE4Parse
-
-* https://github.com/MinshuG/pyUE4Parse
-
-Python library to parse UE files. Used in Supraland maps (see [supraland maps wiki](https://github.com/joric/supraland/wiki/Scripts)).
-
-### FModel
-
-* https://github.com/4sval/FModel
-
-Allows exporting entire Unreal Engine maps in JSON (takes pretty long and needs a lot of RAM though).
-
 ## Creation Engine
 
 Tools for Creation Engine used in Bethesda games.
@@ -63,3 +47,19 @@ A patcher pipeline framework and GUI for Mutagen
 * https://github.com/Mutagen-Modding/Spriggit
 
 A tool to facilitate converting Bethesda plugin files to a text based format that can be stored in Git.
+
+## Unreal Engine
+
+Tools for Unreal Engine.
+
+### pyUE4Parse
+
+* https://github.com/MinshuG/pyUE4Parse
+
+Python library to parse UE files. Used in Supraland maps (see [supraland maps wiki](https://github.com/joric/supraland/wiki/Scripts)).
+
+### FModel
+
+* https://github.com/4sval/FModel
+
+Allows exporting entire Unreal Engine maps in JSON (takes pretty long and needs a lot of RAM though).
