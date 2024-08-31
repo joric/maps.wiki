@@ -64,3 +64,4 @@ Python library to parse UE files. Used in Supraland maps (see [supraland maps wi
 
 Allows exporting entire Unreal Engine maps in JSON (takes pretty long and needs a lot of RAM though).
 A 150Mb JSON packs into 6-8Mb and can be parsed on the client (e.g. using gzip or zip library for multi-file archives).
+Used in the unpublished version of the Supraland map.
