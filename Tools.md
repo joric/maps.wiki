@@ -42,6 +42,7 @@ An integrated development environment for Bethesda Plugin Files. Uses Xelib.
 
 Used in zEdit. Native node addon which wraps around XEditLib.dll. Provides an API for interfacing with Bethesda Plugin files.
 Easy install (just `npm i z-edit/xelib`). Allows running scripts in JavaScript which is much better than Pascal used in xEdit.
+Example script: [export_markers.js](https://gist.github.com/joric/b4d808bdbc64a11877da91295ccb9178).
 
 ### Mutagen
 
