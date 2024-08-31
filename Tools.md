@@ -1,6 +1,6 @@
 This article is about modding and extraction tools for game engines.
 
-## UE
+## Unreal Engine
 
 Tools for Unreal Engine.
 
@@ -16,7 +16,7 @@ Used in Supraland maps: https://github.com/joric/supraland/wiki
 
 Allows exporting entire Unreal Engine maps as JSON (pretty slow and needs a lot of RAM though).
 
-## Bethesda
+## Creation Engine
 
 Tools for Creation Engine used in Bethesda games.
 
