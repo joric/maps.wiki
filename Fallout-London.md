@@ -149,6 +149,7 @@ It implies BFS search with tracking so I don't recommend doing it in Pascal.
 
 The original game does not have regions, it has worlds (WestminsterWorld, etc.) and uses separate maps for worlds. If you compare those separate maps to the London map you notice that they are very distorted, not just non-uniformly scaled but also rotated. But it's just too convenient to have all items in one map rather than switch maps, so I had to remap those worlds to a London map by hand (the original game does not have this info).
 
+There are also interior cells that I didn't yet remap.
 Westminster underground cell (it's very large) may be especially problematic, see this Reddit post:
 
 * https://www.reddit.com/r/fallout4london/comments/1et1wr2/westminster_working_metro_stations_pipboy_map_and/
