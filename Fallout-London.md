@@ -107,10 +107,6 @@ for i := 0 to Pred(ReferencedByCount(MapMarkerStat)) do begin
 end;
 ```
 
-### Regions
-
-The marker coordinates don't quite line up with the Pip-Boy map images, except for the base map. The regions (like WestminsterWorld) on the base map are all over the place compared to the separate region maps - they're scaled and rotated randomly. The game doesn't help here since it doesn't draw markers in the regions. However, it's much more convenient to have everything on one map instead of switching between different maps. So, I remapped those world areas onto the London map by hand. Didn't take too long, thankfully.
-
 ### Items
 
 Items also represent "placed objects", the REFR-instanced objects with their own form ID, with an exception that NPCs are placed using ACHR, not REFR. To find an NPC's reference, click on the NPC and look at the "Referenced By" tab at the bottom. You can Ctrl-click this to go straight to that record.
@@ -142,6 +138,10 @@ for i := 0 to Pred(ReferencedByCount(items)) do begin
   // e is instance, r is base item
 end;
 ```
+
+### Regions
+
+The marker coordinates don't quite line up with the Pip-Boy map images, except for the base map. The regions (like WestminsterWorld) on the base map are all over the place compared to the separate region maps - they're scaled and rotated randomly. The game doesn't help here since it doesn't draw markers in the regions. However, it's much more convenient to have everything on one map instead of switching between different maps. So, I remapped those world areas onto the London map by hand. Didn't take too long, thankfully. This is unrelated to cells, cells are a whole another story.
 
 ### Cells
 
