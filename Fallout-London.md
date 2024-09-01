@@ -32,7 +32,7 @@ Also fixed the Rusty Faces Issue. Config from Discord: [HighFPSPhysicsFix.ini](h
 
 You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and it works.
 
-**Upd.** Decided to compare loading times:
+**Upd.** Decided to compare loading times. This test loads Westminster on a "hot" SSD:
 
 * [High FPS Physics Fix](https://www.nexusmods.com/fallout4/mods/44798) with [this](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2) config: 27 seconds
 * [Long Loading Times Fix](https://www.nexusmods.com/fallout4/mods/73469) with [this](https://gist.github.com/joric/f4a33bb0f104f53b17d99bd89363a1a8) config: 7 secons
