@@ -44,8 +44,8 @@ I've adjusted ini file for the latter, setting everything to true and everything
 
 * https://www.nexusmods.com/fallout4/mods/44798 (High FPS Physics Fix, use 1.10.163 version)
 
-It didn't work for me until I deleted all other mods I collected. It seems on par with the "Long Loading Times Fix".
-Also fixed the Rusty Faces Issue. Config from Discord: [HighFPSPhysicsFix.ini](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2). Leave Buffout 4, as it's a part of 1.01 update.
+It didn't work for me until I deleted all other mods I collected. Leave Buffout 4, as it's a part of 1.01 update.
+Also fixed the Rusty Faces Issue. Config from Discord: [HighFPSPhysicsFix.ini](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2). 
 
 **Upd.** Decided to compare loading times. This test loads Westminster on a "hot" SSD (i.e. it's last results from repeated test):
 
