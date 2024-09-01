@@ -147,7 +147,7 @@ It implies BFS search with tracking so I don't recommend doing it in Pascal.
 
 ### Regions
 
-The original game does not have regions, it has worlds (WestminsterWorld, etc.) and uses separate maps for worlds. But it's just too convenient to have all items in one map rather than switch maps, so I decided to remap those worlds to a London map by hand. If you compare those separate maps to the London map you notice that they are very distorted, not just non-uniformly scaled but also rotated. 
+The original game does not have regions, it has worlds (WestminsterWorld, etc.) and uses separate maps for worlds. But it's just too convenient to have all items in one map rather than switch maps. If you compare those separate maps to the London map you notice that they are very distorted, not just non-uniformly scaled but also rotated so I had to remap those worlds to a London map by hand.
 
 Westminster underground cell (it's very large) may be especially problematic, see this Reddit post:
 
