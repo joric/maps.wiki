@@ -145,7 +145,7 @@ I haven't quite figured out how to position interior items properly. It's better
 Then you have to apply door positions (and rotations too) to the item, starting from the local cell door, and all way up to the outer door.
 It implies BFS search with tracking so I don't recommend doing it in Pascal.
 
-### Locations
+### Regions
 
 Map regions (Westminster, etc.) are remapped to London map by hand. Game does not have this info (they are really not just non-uniformly scaled but also rotated) because it uses seaparate maps, but it's much more usable to have everything in one map rather than switch maps. Westminster underground cell (it's very large) may be problematic, see this Reddit post:
 
