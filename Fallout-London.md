@@ -37,6 +37,7 @@ Fallout London is pretty challenging, but I've installed these two mods and it's
 * https://www.nexusmods.com/fallout4/mods/47359 "Buffout 4" , fixes crashes
 * https://www.nexusmods.com/fallout4/mods/73469 "Long Loading Times Fix", fixes loading time
 
+You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and it works.
 I've adjusted ini file for the latter, setting everything to true and everything loads in seconds.
 
 **Upd.** 2024-09-01: People on Discord recommend this mod instead (check that you download correct version for 1.10.163): 
@@ -45,8 +46,6 @@ I've adjusted ini file for the latter, setting everything to true and everything
 
 It didn't work for me until I deleted all other mods I collected. It seems on par with the "Long Loading Times Fix".
 Also fixed the Rusty Faces Issue. Config from Discord: [HighFPSPhysicsFix.ini](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2). Leave Buffout 4, as it's a part of 1.01 update.
-
-You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and it works.
 
 **Upd.** Decided to compare loading times. This test loads Westminster on a "hot" SSD (i.e. it's last results from repeated test):
 
