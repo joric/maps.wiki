@@ -1,7 +1,6 @@
 * Live map: https://joric.github.io/maps/fallout-london/
 * GitHub repository: https://github.com/joric/maps/
 * Reddit: https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map
-* Supraland Wiki: https://github.com/joric/supraland/wiki
 * Fallout Wiki: https://fallout.wiki/wiki/Resource:Joric's_Fallout_London
 
 Report issues here: https://github.com/joric/maps/issues
@@ -189,3 +188,5 @@ See the [[Tools]] article.
 * https://github.com/TES5Edit (xEdit on GitHub)
 * https://github.com/z-edit/xelib (xEdit wrapper library used by zEdit, allows JavaScript scripting)
 * https://mutagen-modding.github.io/Spriggit (exports esm into readable Yaml or JSON files, syncs to Git)
+* Supraland Wiki: https://github.com/joric/supraland/wiki
+
