@@ -145,6 +145,8 @@ The marker coordinates don't quite line up with the Pip-Boy map images, except f
 
 ### Cells
 
+The cell is a separate location, usually completely isolated and totally unrelated to the outside world.
+
 There are two types of cells, exterior cells that have world reference (they just use world coordinates for items) and interior cells that are separate locations that use its own coordinate system. Interior cells have no position in the outside world, they use teleportation. The 3x3 grid is just an id lookup thing.
 
 Interior cells might be connected to the world in sneaky ways - through a door, a trigger volume, or even through a script. For interior cells, you'll find doors in the Persistent cell child group. So, if you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and look for the XTEL (teleportation) subrecord.
