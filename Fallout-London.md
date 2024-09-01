@@ -24,6 +24,13 @@ Fallout London is pretty challenging, but I've installed these two mods and it's
 
 I've adjusted ini file for the latter, setting everything to true and everything loads in seconds.
 
+**Upd.** Sep 1 2024 People recommend this mod instead (check that you download correct version for 1.10.163): 
+
+* https://www.nexusmods.com/fallout4/mods/44798 (High FPS Physics Fix)
+
+It didn't work for me until I deleted Buffout and all other mods I collected but it looks pretty on par with the "Long Loading Times Fix" now.
+Config from Discord: [HighFPSPhysicsFix.ini](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2#file-highfpsphysicsfix-ini).
+
 ### Console Commands
 
 Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd>). Markers have RefID, that's enough to teleport to the marker.
