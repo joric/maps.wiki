@@ -180,11 +180,7 @@ Also it looks like at least half of the location markers have to be placed by ha
 
 ### Tools
 
-* **New** It's possible to use JavaScript now, see [export_markers.js](https://gist.github.com/joric/b4d808bdbc64a11877da91295ccb9178) (related issue https://github.com/z-edit/xelib/issues/25). It takes about 20-30 seconds to scan all the files and save all the markers.
-
-* **New** Stumbled upon an interesting tool. Doesn't seem to be mentioned in wiki. The author of Mutagen started Spriggit some time ago - https://mutagen-modding.github.io/Spriggit/ basically it exports EVERYTHING from esm into readable Yaml or Json files, and allows syncing to git. I got about 2 gigs of text from LondonWorldSpace.esm alone. Still has issues https://github.com/Mutagen-Modding/Spriggit/issues/84
-
-Also see the [[Tools]] article.
+See the [[Tools]] article.
 
 ## References
 
