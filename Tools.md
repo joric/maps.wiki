@@ -2,7 +2,7 @@ This article is about modding and extraction tools for game engines such as Crea
 
 * **New** It's possible to use JavaScript for Creation Engine maps, see [export_markers.js](https://gist.github.com/joric/b4d808bdbc64a11877da91295ccb9178) (related issue https://github.com/z-edit/xelib/issues/25). It takes about 40 seconds to scan all the files and save all the markers.
 
-* **New** Stumbled upon an interesting tool. Doesn't seem to be mentioned in wiki. The author of Mutagen started Spriggit some time ago - https://mutagen-modding.github.io/Spriggit/ basically it exports EVERYTHING from esm into readable Yaml or Json files, and allows syncing to git. I got about 2 gigs of text from LondonWorldSpace.esm alone. Still has issues https://github.com/Mutagen-Modding/Spriggit/issues/84
+* **New** Stumbled upon an interesting tool. The author of Mutagen started Spriggit some time ago - https://mutagen-modding.github.io/Spriggit/ basically it exports EVERYTHING from esm into readable Yaml or Json files, and allows syncing to git. I got about 2 gigs of text from LondonWorldSpace.esm alone. Still has issues https://github.com/Mutagen-Modding/Spriggit/issues/84
 
 ## Creation Engine
 
