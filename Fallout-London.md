@@ -146,7 +146,7 @@ It implies BFS search with tracking so I don't recommend doing it in Pascal.
 
 ### Regions
 
-The original game has separate worlds (like WestminsterWorld) with their own maps. If you compare these separate maps to the London map, you'll see they're quite distorted - not just stretched unevenly, but also turned at odd angles. However, it's much easier to have everything on one map instead of switching between different ones. So, I remapped those world areas onto the London map by hand and called them "regions".
+The original game doesn't have region transforms, it has separate worlds (like WestminsterWorld) with their own maps. If you compare these separate maps to the London map, you'll see they're quite distorted - not just stretched unevenly, but also turned at odd angles. However, it's much easier to have everything on one map instead of switching between different ones. So, I remapped those world areas onto the London map by hand.
 
 There are also interior cells that I didn't yet remap, I just use door transforms for those.
 Westminster underground cell (it's very large) may be especially problematic, see this Reddit post:
