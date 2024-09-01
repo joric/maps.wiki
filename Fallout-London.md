@@ -32,14 +32,13 @@ It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations
 
 ### Mods
 
-Fallout London is pretty challenging, but I've installed these two mods and it's actually playable now:
+Fallout London is pretty challenging, but I've installed these two mods and it's actually playable now.
+You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and it works.
 
 * https://www.nexusmods.com/fallout4/mods/47359 "Buffout 4" , fixes crashes.
 * https://www.nexusmods.com/fallout4/mods/73469 "Long Loading Times Fix", fixes loading time.
 
 I've adjusted ini file for the latter, setting everything to true and everything loads in seconds.
-
-You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and it works.
 
 **Upd.** 2024-09-01: People on Discord recommend this mod to reduce loading times:
 
