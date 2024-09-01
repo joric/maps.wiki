@@ -32,7 +32,6 @@ It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations
 
 ### Mods
 
-
 Fallout London is pretty challenging, but I've installed these two mods and it's actually playable now:
 
 * https://www.nexusmods.com/fallout4/mods/47359 "Buffout 4" , fixes crashes
@@ -40,7 +39,7 @@ Fallout London is pretty challenging, but I've installed these two mods and it's
 
 I've adjusted ini file for the latter, setting everything to true and everything loads in seconds.
 
-**Upd.** Sep 1 2024 People recommend this mod instead (check that you download correct version for 1.10.163): 
+**Upd.** 2024-09-01: People on Discord recommend this mod instead (check that you download correct version for 1.10.163): 
 
 * https://www.nexusmods.com/fallout4/mods/44798 (High FPS Physics Fix)
 
