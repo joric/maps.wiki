@@ -27,7 +27,7 @@ I've adjusted ini file for the latter, setting everything to true and everything
 
 * https://www.nexusmods.com/fallout4/mods/44798 (High FPS Physics Fix)
 
-It didn't work for me until I deleted all other mods I collected. It looks pretty on par with the "Long Loading Times Fix" now.
+It didn't work for me until I deleted all other mods I collected. It seems on par with the "Long Loading Times Fix".
 Also fixed the Rusty Faces Issue. Config from Discord: [HighFPSPhysicsFix.ini](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2). Leave Buffout 4, as it's a part of 1.01 update.
 
 You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and it works.
