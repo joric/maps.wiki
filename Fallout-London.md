@@ -51,8 +51,8 @@ You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and 
 
 **Upd.** Decided to compare loading times. This test loads Westminster on a "hot" SSD (i.e. it's last results from repeated test):
 
-* [High FPS Physics Fix](https://www.nexusmods.com/fallout4/mods/44798) with [this](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2) config: 27 seconds
-* [Long Loading Times Fix](https://www.nexusmods.com/fallout4/mods/73469) with [this](https://gist.github.com/joric/f4a33bb0f104f53b17d99bd89363a1a8) config: 7 secons
+* [High FPS Physics Fix](https://www.nexusmods.com/fallout4/mods/44798) with [this](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2) config: 27 seconds.
+* [Long Loading Times Fix](https://www.nexusmods.com/fallout4/mods/73469) with [this](https://gist.github.com/joric/f4a33bb0f104f53b17d99bd89363a1a8) config: 7 seconds.
 
 So if you really prioritize just the loading time, "High FPS Physics Fix" is not your jam.
 
