@@ -141,7 +141,7 @@ end;
 
 ### Regions
 
-The regions, like Westminster or Camden on the base map don't quite line up with the separate region images - they're scaled and rotated randomly. The game doesn't help here since it doesn't draw markers in the regions. However, it's much more convenient to have everything on one map instead of switching between different maps. So, I remapped those world areas onto the London map by hand (each region now has its own offset, scale and rotation). Didn't take too long, thankfully. This is unrelated to cells, cells are a whole another story.
+The regions, like Westminster or Camden on the base map don't quite line up with the separate region images - they're scaled and rotated randomly. The game doesn't help here since it doesn't draw markers in the regions. However, it's much more convenient to have everything on one map instead of switching between different maps. So, I remapped those world areas onto the London map by hand (each region now has its own offset, scale and rotation). Didn't take too long, thankfully. This is unrelated to cells, the cells are a whole another story.
 
 ### Cells
 
