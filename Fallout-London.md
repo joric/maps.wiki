@@ -109,7 +109,7 @@ end;
 
 ### Regions
 
-The marker coordinates don't quite line up with the Pip-Boy map images, except for the base map. The regions on the base map are all over the place compared to the separate region maps (like WestminsterWorld) - they're scaled and rotated randomly. The game doesn't help here since it doesn't draw markers in the regions. However, it's much more convenient to have everything on one map instead of switching between different maps. So, I remapped those world areas onto the London map by hand. Didn't take too long, thankfully.
+The marker coordinates don't quite line up with the Pip-Boy map images, except for the base map. The regions (like WestminsterWorld) on the base map are all over the place compared to the separate region maps - they're scaled and rotated randomly. The game doesn't help here since it doesn't draw markers in the regions. However, it's much more convenient to have everything on one map instead of switching between different maps. So, I remapped those world areas onto the London map by hand. Didn't take too long, thankfully.
 
 ### Items
 
