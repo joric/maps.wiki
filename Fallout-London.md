@@ -127,11 +127,11 @@ begin
 end;
 ```
 
-It is also possible to query ESM root for the item form ID (file index usually matches load order + 1):
+It is possible to query a collection of references by the item form ID (file index usually matches load order):
 
 ```pas
-items := RecordByFormID(FileByIndex(8), $00023736, False); // Stimpack
-for i := 0 to Pred(ReferencedByCount(items)) do begin
+item := RecordByFormID(FileByIndex(8), $00023736, False); // Stimpack
+for i := 0 to Pred(ReferencedByCount(item)) do begin
   e := ReferencedByIndex(items, i);  
   r := LinksTo(ElementBySignature(e, 'NAME'));
   if not Assigned(r) then continue;
