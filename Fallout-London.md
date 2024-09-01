@@ -16,6 +16,23 @@ Report issues here: https://github.com/joric/maps/issues
 
 ## The Game
 
+### Console Commands
+
+Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd>). Markers have RefID, that's enough to teleport to the marker.
+
+* Use `player.moveto <RefID>` to teleport, get items with `player.additem <FormID> <Quantity>` or `player.placeatme`.
+* Use `tmm 1` to open markers. Add quest with `addquest <QuestID>`, complete quest with `completequest <QuestID>`.
+* Click on any door and type `unlock` to open. If `tcl` (noclip) stops working, deselect the item (click empty space).
+
+To find item by name, use `help "<substring>" 0`, that will show all the info available that you can get from the text search.
+
+* Other commands are `tgm` for god mode, `stgm 10` and `sgtm 1` to skip cutscenes, `set gamehour to 9` for the day time.
+
+It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations, useful for screenshots. Esc to quit.
+
+### Mods
+
+
 Fallout London is pretty challenging, but I've installed these two mods and it's actually playable now:
 
 * https://www.nexusmods.com/fallout4/mods/47359 "Buffout 4" , fixes crashes
@@ -38,20 +55,6 @@ You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and 
 * [Long Loading Times Fix](https://www.nexusmods.com/fallout4/mods/73469) with [this](https://gist.github.com/joric/f4a33bb0f104f53b17d99bd89363a1a8) config: 7 secons
 
 So if you really prioritize just the loading time, "High FPS Physics Fix" is not your jam.
-
-### Console Commands
-
-Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd>). Markers have RefID, that's enough to teleport to the marker.
-
-* Use `player.moveto <RefID>` to teleport, get items with `player.additem <FormID> <Quantity>` or `player.placeatme`.
-* Use `tmm 1` to open markers. Add quest with `addquest <QuestID>`, complete quest with `completequest <QuestID>`.
-* Click on any door and type `unlock` to open. If `tcl` (noclip) stops working, deselect the item (click empty space).
-
-To find item by name, use `help "<substring>" 0`, that will show all the info available that you can get from the text search.
-
-* Other commands are `tgm` for god mode, `stgm 10` and `sgtm 1` to skip cutscenes, `set gamehour to 9` for the day time.
-
-It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations, useful for screenshots. Esc to quit.
 
 ## Misc
 
