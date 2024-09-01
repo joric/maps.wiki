@@ -145,8 +145,7 @@ It implies BFS search with tracking so I don't recommend doing it in Pascal.
 
 ### Locations
 
-Map regions are remapped to london by hand. Game does not have this info (they are really not just non-uniformly scaled but also rotated) but it's
-much usable to have everything in one map rather than switch maps. Westminster underground area may be problematic, see this Reddit post:
+Map regions (westminster, etc.) are remapped to London map by hand. Game does not have this info (they are really not just non-uniformly scaled but also rotated) but it's much usable to have everything in one map rather than switch maps. Westminster underground area may be problematic, see this Reddit post:
 
 * https://www.reddit.com/r/fallout4london/comments/1et1wr2/westminster_working_metro_stations_pipboy_map_and/
 
