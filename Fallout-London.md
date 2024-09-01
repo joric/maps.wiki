@@ -137,8 +137,7 @@ end;
 
 ### Cells
 
-There are two types of cells. First, there's an exterior cell that has world reference.
-Interior cell is a separate location that uses its own coordinate system. It has no position. The 3x3 grid is just an id lookup thing.
+There are two types of cells, Exterior cell that has world reference and Interior cell - it is a separate location that uses its own coordinate system. It has no position. The 3x3 grid is just an id lookup thing.
 
 Interior cells might be connected to the world in sneaky ways - through a door, a quest, or even through a script. For interior cells, you'll find doors in the Persistent cell child group. So, if you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and look for the XTEL subrecord.
 
