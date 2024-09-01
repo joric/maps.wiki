@@ -107,9 +107,10 @@ for i := 0 to Pred(ReferencedByCount(MapMarkerStat)) do begin
 end;
 ```
 
-The marker coordinates don't quite line up with the Pip-Boy map images, except for the base map. The regions on the base map are all over the place compared to the separate region maps - they're scaled and rotated randomly. The game doesn't help here since it doesn't draw markers in the regions. Long story short, I couldn't find any good way to transform the markers using the game data, so I just tweaked them by hand. Didn't take too long, thankfully.
+### Regions
 
-Generally, custom export is not great. It's way handier to keep all the data on the client side. If you've managed to turn those whole ESMs into JSON, let me know. I've done this before - you can zip up a 200 MB JSON file to about 10 MB and parse it on the client. Works like a charm. Also I am not a big fan of Pascal.
+The marker coordinates don't quite line up with the Pip-Boy map images, except for the base map. The regions on the base map are all over the place compared to the separate region maps - they're scaled and rotated randomly. The game doesn't help here since it doesn't draw markers in the regions.
+It uses separate worlds (like WestminsterWorld) with their own maps. However, it's much more convenient to have everything on one map instead of switching between different maps. So, I remapped those world areas onto the London map by hand. Didn't take too long, thankfully.
 
 ### Items
 
@@ -153,11 +154,7 @@ I haven't quite figured out how to position interior items properly. It's better
 Then you have to apply door positions (and rotations too) to the item, starting from the local cell door, and all way up to the outer door.
 It implies BFS search with tracking so I don't recommend doing it in Pascal.
 
-### Regions
-
-The original game doesn't have region transforms, it uses separate worlds (like WestminsterWorld) with their own maps. If you compare these separate maps to the London map, you'll see they're quite distorted - not just stretched unevenly, but also turned at odd angles. However, it's much easier to have everything on one map instead of switching between different ones. So, I remapped those world areas onto the London map by hand.
-
-There are also interior cells that I didn't yet remap, I just use door transforms for those.
+Because interior cells are connected to the world only through teleports, they don't necesserily match physically.
 Westminster underground cell (it's very large) may be especially problematic, see this Reddit post:
 
 * https://www.reddit.com/r/fallout4london/comments/1et1wr2/westminster_working_metro_stations_pipboy_map_and/
