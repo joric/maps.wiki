@@ -78,4 +78,5 @@ Used in the unpublished version of the Supraland map. There was about 3-5 second
 * https://github.com/MinshuG/pyUE4Parse
 
 Python library to parse UE files. Used in released [Joric's Supraland](https://github.com/joric/supraland/wiki/Scripts) maps.
+It's a little bit less complete than FModel, see [#22](https://github.com/MinshuG/pyUE4Parse/issues/22).
 
