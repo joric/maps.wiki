@@ -127,7 +127,7 @@ begin
 end;
 ```
 
-It is possible to query a collection of references by the item form ID (file index usually matches load order):
+It is also possible to query a collection of references by the item form ID (file index usually matches load order):
 
 ```pas
 item := RecordByFormID(FileByIndex(8), $00023736, False); // Stimpack
