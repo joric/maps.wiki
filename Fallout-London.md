@@ -26,12 +26,9 @@ Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd>). Markers
 * Click on any door in the console mode and type `unlock` to open.
 * Use `tcl` for noclip. If it stops working, deselect the item (click empty space).
 * Use `tmm 1` to open all markers in the game.
-
-To find item by name, use `help "<substring>" 0`, that will show all the info available that you can get from the text search.
-
+* It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations, useful for screenshots. Esc to quit.
+* To find item by name, use `help "<substring>" 0`, that will show all the info that you can get from the text search.
 * Other commands are `tgm` for god mode, `stgm 10` and `sgtm 1` to skip cutscenes, `set gamehour to 9` for the day time.
-
-It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations, useful for screenshots. Esc to quit.
 
 ### Mods
 
