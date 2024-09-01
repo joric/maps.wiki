@@ -18,7 +18,7 @@ Report issues here: https://github.com/joric/maps/issues
 
 ### Console Commands
 
-Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd>). Markers have RefID, that's enough to teleport to the marker.
+Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd> in the game to open console).
 
 * Teleport to any marker (or the item) with `player.moveto <RefID>` (click crosshair icon in the popup to copy RefID).
 * Get items with `player.additem <FormID> <Quantity>` or `player.placeatme` (click # icon to copy FormID).
