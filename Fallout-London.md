@@ -143,6 +143,13 @@ I haven't quite figured out how to position interior items properly. It's better
 Then you have to apply door positions (and probably rotations too) to the item, starting from the local cell door, and all way up to the outer door.
 It implies BFS search with tracking so I don't recommend doing it in Pascal.
 
+### Locations
+
+Map regions are remapped to london by hand. Game does not have this info (they are really not just non-uniformly scaled but also rotated) but it's
+much usable to have everything in one map rather than switch maps. Westminster underground area may be problematic, see this Reddit post:
+
+* https://www.reddit.com/r/fallout4london/comments/1et1wr2/westminster_working_metro_stations_pipboy_map_and/
+
 ### Remapping
 
 It's possible to remap markers to real London. The game map is distorted but if we match bounds and move a few markers we could build an improvised warp mesh that moves other markers so it could be pretty accurate.
