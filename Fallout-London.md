@@ -162,7 +162,7 @@ Westminster underground cell (it's very large) may be especially problematic, se
 
 * https://www.reddit.com/r/fallout4london/comments/1et1wr2/westminster_working_metro_stations_pipboy_map_and/
 
-1 | 2
+Pipboy map | Actual metro cell view from top
 ---|---
 ![ehad1ubt8vid1](https://github.com/user-attachments/assets/3586014f-68b7-40a1-9d40-f6b5db742031)|![y6m4elct8vid1](https://github.com/user-attachments/assets/59cc45d9-954b-4291-8ed0-0c325c4c8647)
 
