@@ -188,5 +188,5 @@ See the [[Tools]] article.
 * https://github.com/TES5Edit (xEdit on GitHub)
 * https://github.com/z-edit/xelib (xEdit wrapper library used by zEdit, allows JavaScript scripting)
 * https://mutagen-modding.github.io/Spriggit (exports esm into readable Yaml or JSON files, syncs to Git)
-* Supraland Wiki: https://github.com/joric/supraland/wiki
+* https://github.com/joric/supraland/wiki (Supraland Wiki)
 
