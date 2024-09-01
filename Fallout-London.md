@@ -145,7 +145,7 @@ The marker coordinates don't quite line up with the Pip-Boy map images, except f
 
 ### Cells
 
-The cell is a separate location in the Creation Engine, usually completely isolated and totally unrelated to the outside world.
+The cell is a separate location in the Creation Engine, usually completely isolated from outside world.
 
 There are two types of cells, exterior cells that have world reference (they just use world coordinates for items) and interior cells that are separate locations that use its own coordinate system. Interior cells have no position in the outside world, they use teleportation. The 3x3 grid is just an id lookup thing.
 
