@@ -20,7 +20,7 @@ Report issues here: https://github.com/joric/maps/issues
 
 Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd>). Markers have RefID, that's enough to teleport to the marker.
 
-* Teleport with `player.moveto <RefID>` (click on the crosshair icon in marker popup to copy reference id).
+* Teleport with `player.moveto <RefID>` (click on the crosshair icon copy RefID). You can teleport anywhere, i.e. to the NPC too.
 * Get items with `player.additem <FormID> <Quantity>` or `player.placeatme`.
 * Use `tmm 1` to open markers.
 * Add quest with `addquest <QuestID>`, complete quest with `completequest <QuestID>`.
