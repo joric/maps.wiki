@@ -50,8 +50,8 @@ Also fixed the Rusty Faces Issue. Config from Discord: [HighFPSPhysicsFix.ini](h
 
 **Upd.** This test loads "Westminster" on a "hot" SSD (i.e. it's last result from a repeated test):
 
-* "High FPS Physics Fix" with [this](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2) config: 27 seconds.
 * "Long Loading Times Fix" with [this](https://gist.github.com/joric/f4a33bb0f104f53b17d99bd89363a1a8) config: 7 seconds.
+* "High FPS Physics Fix" with [this](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2) config: 27 seconds.
 
 So, if you really prioritize loading times, then "High FPS Physics Fix" is not your jam.
 
