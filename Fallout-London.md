@@ -48,7 +48,7 @@ I've adjusted ini file for the latter, setting everything to true and everything
 It didn't work for me until I deleted all other mods I collected. Leave Buffout 4, as it's a part of 1.01 update.
 Also fixed the Rusty Faces Issue. Config from Discord: [HighFPSPhysicsFix.ini](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2). 
 
-**Upd.** This test loads Westminster on a "hot" SSD (i.e. it's last repeated test). So if you really prioritize loading time, it is not your jam.
+**Upd.** This test loads Westminster on a "hot" SSD (i.e. it's last repeated test). I personally really prioritize loading times.
 
 * "High FPS Physics Fix" with [this](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2) config: 27 seconds.
 * "Long Loading Times Fix" with [this](https://gist.github.com/joric/f4a33bb0f104f53b17d99bd89363a1a8) config: 7 seconds.
