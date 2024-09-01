@@ -135,9 +135,13 @@ for i := 0 to Pred(ReferencedByCount(items)) do begin
 end;
 ```
 
-I've run into some problems with mapping interior item coordinates in the outside world. The tricky part is that interior cells don't really belong to the worldspace, even if you try to trace back through the hierarchy and references. The closest thing we've got is this parent location (PNAM) that links to LCTN, but that's not much help either. The item coordinates are all relative to the interior cell, so you've got to figure out how to get to that cell from the outside world. It's a bit of a puzzle.
+### Cells
 
-Interior cells might be connected to the world in sneaky ways - through a door, a quest, or even through a script. All door references are always persistent. For interior cells, you'll find them in the Persistent cell child group. So, if you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and look for the XTEL subrecord.
+Cell is a separate location that does not have any coordinates on the map. The 3x3 grid is just an id lookup thing.
+
+Cells might be connected to the world in sneaky ways - through a door, a quest, or even through a script. All door references are always persistent. For interior cells, you'll find them in the Persistent cell child group. So, if you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and look for the XTEL subrecord.
+
+I've run into some problems with mapping interior cell coordinates in the outside world. The tricky part is that interior cells don't really belong to the worldspace, even if you try to trace back through the hierarchy and references. The closest thing we've got is this parent location (PNAM) that links to LCTN, but that's not much help either. The item coordinates are all relative to the interior cell, so you've got to figure out how to get to that cell from the outside world. It's a bit of a puzzle.
 
 I haven't quite figured out how to position interior items properly. It's better to export all the doors beforehand and try.
 Then you have to apply door positions (and probably rotations too) to the item, starting from the local cell door, and all way up to the outer door.
@@ -145,7 +149,7 @@ It implies BFS search with tracking so I don't recommend doing it in Pascal.
 
 ### Locations
 
-Map regions (Westminster, etc.) are remapped to London map by hand. Game does not have this info (they are really not just non-uniformly scaled but also rotated) because it uses seaparate maps, but it's much more usable to have everything in one map rather than switch maps. Westminster underground area (it's very large) may be problematic, see this Reddit post:
+Map regions (Westminster, etc.) are remapped to London map by hand. Game does not have this info (they are really not just non-uniformly scaled but also rotated) because it uses seaparate maps, but it's much more usable to have everything in one map rather than switch maps. Westminster underground cell (it's very large) may be problematic, see this Reddit post:
 
 * https://www.reddit.com/r/fallout4london/comments/1et1wr2/westminster_working_metro_stations_pipboy_map_and/
 
