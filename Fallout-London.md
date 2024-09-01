@@ -21,7 +21,7 @@ Report issues here: https://github.com/joric/maps/issues
 Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd>). Markers have RefID, that's enough to teleport to the marker.
 
 * Teleport to any marker (or the item) with `player.moveto <RefID>` (click crosshair icon in the popup to copy RefID).
-* Get items with `player.additem <FormID> <Quantity>` or `player.placeatme` (click # icon on the map to copy FormID).
+* Get items with `player.additem <FormID> <Quantity>` or `player.placeatme` (click # icon to copy FormID).
 * Use `tmm 1` to open markers.
 * Add quest with `addquest <QuestID>`, complete quest with `completequest <QuestID>`.
 * Click on any door in the console mode and type `unlock` to open.
