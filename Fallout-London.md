@@ -145,9 +145,7 @@ The regions, like Westminster or Camden on the base map don't quite line up with
 
 ### Cells
 
-The cell is a separate location in the Creation Engine, usually completely isolated from outside world.
-
-There are two types of cells:
+The cell is a separate location in the Creation Engine, usually completely isolated from outside world. There are two types of cells:
 
 * Exterior cells, that have world reference (they just use world coordinates for items)
 * Interior cells that are separate locations that use its own coordinate system.
