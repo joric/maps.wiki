@@ -28,7 +28,7 @@ Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd> in the ga
 * Use `tmm 1` to open all markers in the game.
 * It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations, useful for screenshots. Esc to quit.
 * To find item by name, use `help "<substring>" 0`, that will show all the info that you can get from the text search.
-* Other commands are `tgm` for god mode, `stgm 10` and `sgtm 1` to skip cutscenes, `set gamehour to <Hour>` to set time.
+* Other commands are `tgm` for god mode, `stgm <Time Multiplier>` to skip cutscenes, `set gamehour to <Hour>` to set time.
 
 ### Mods
 
