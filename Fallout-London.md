@@ -158,7 +158,7 @@ I haven't quite figured out how to position interior items properly. It's better
 Then you have to apply door positions (and rotations too) to the item, starting from the local cell door, and all way up to the outer door.
 It implies BFS search with cutoff and tracking so I don't recommend doing it in Pascal.
 
-Because interior cells are connected to the world only through teleports, they don't necesserily match physically.
+Because interior cells are connected to the world only through teleports, they don't necessarily match physically.
 Westminster underground cell (it's very large) may be especially problematic, see this Reddit post:
 
 * https://www.reddit.com/r/fallout4london/comments/1et1wr2/westminster_working_metro_stations_pipboy_map_and/
