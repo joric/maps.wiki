@@ -48,7 +48,7 @@ You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and 
 It didn't work for me until I deleted all other mods I collected. Leave Buffout 4, as it's a part of 1.01 update.
 Also fixes the Rusty Faces Issue. Config from Discord: [HighFPSPhysicsFix.ini](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2). 
 
-**Upd.** Decided to compare loading times for real. This test runs on a "hot" SSD (i.e. it's last result from a repeated test):
+**Upd.** Decided to compare loading times for real. This test runs on a "hot" SSD (i.e. it's the last result from a repeated test):
 
 * Load Westminster using "Long Loading Times Fix" with [this](https://gist.github.com/joric/f4a33bb0f104f53b17d99bd89363a1a8) config: 7 seconds.
 * Load Westminster using "High FPS Physics Fix" with [this](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2) config: 27 seconds.
