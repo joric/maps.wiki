@@ -149,8 +149,8 @@ Image | ![dan rage in hackney](https://github.com/user-attachments/assets/a010b6
 RefID | [072DA509](https://joric.github.io/maps/fallout-london/#072DA509) | [072DBCF8](https://joric.github.io/maps/fallout-london/#072DBCF8)
 EditorID | PerkMagAstoundinglyAwesomeTales13 | PerkMagAstoundinglyAwesomeTales12
 PerkID | 00169698 | 00169696
-Perk Name | Dan Rage 10: Gain +5 Radiation Resistance. | Dan Rage 13: Do +5% damage against Ghouls.
-Wiki Links (auto) | [Dan_Rage_10](https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_10) | [Dan_Rage_13](https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_13)
+Perk | Dan Rage 10: Gain +5 Radiation Resistance. | Dan Rage 13: Do +5% damage against Ghouls.
+Wiki (auto) | [Dan_Rage_10](https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_10) | [Dan_Rage_13](https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_13)
 
 ### Regions
 
