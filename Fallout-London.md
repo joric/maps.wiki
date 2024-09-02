@@ -141,7 +141,12 @@ end;
 
 #### Magazines
 
-There's a discrepancy between issue numbers in fallout wiki and perk names. The only tangible thing I can operate is perk name, e.g. Dan Rage issue with RefID 072DBCF8 has perk 00169696 ("Dan Rage 13: Do +5% damage against Ghouls.") but it's was shown in wiki (https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_13) as 072DA509 one with the perk 00169698 ("Dan Rage 10: Gain +5 Radiation Resistance."). When there's a discrepancy I'm going to stick to perk names and not trying to renumber the issues.
+There's a discrepancy between issue numbers in fallout wiki and perk names. The only tangible thing I can operate is perk name.
+
+* https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_10 072DBCF8 Perk 00169696 ("Dan Rage 13: Do +5% damage against Ghouls.")
+* https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_13 072DA509 Perk 00169698 ("Dan Rage 10: Gain +5 Radiation Resistance.")
+
+When there's a discrepancy I'm going to stick to perk names and not trying to renumber the issues.
 
 ### Regions
 
