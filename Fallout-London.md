@@ -43,7 +43,7 @@ You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and 
 It's also recommended to disable weapon debris (either by mods or in the launcher settings) to avoid crashes.
 Buffout 4 is now included in the 1.01 update.
 
-**Upd.** 2024-09-01: People on Discord recommend this mod instead of "Long Loading Times Fix":
+**Upd.** 2024-09-01: People on Discord now recommend "High FPS Physics Fix" instead of "Long Loading Times Fix":
 
 * https://www.nexusmods.com/fallout4/mods/44798 (High FPS Physics Fix, use 1.10.163 version)
 
