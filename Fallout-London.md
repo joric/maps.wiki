@@ -21,6 +21,7 @@ Report issues here: https://github.com/joric/maps/issues
 Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd> in the game to open console).
 
 * Teleport to any marker (or the item) with `player.moveto <RefID>` (click crosshair icon in the popup to copy RefID).
+* If RefID doesn't work, try visiting the location, so the item gets spawned first.
 * Get items with `player.additem <FormID> <Quantity>` or `player.placeatme <FormID>` (click # icon to copy FormID).
 * Add quest with `addquest <QuestID>`, finish with `completequest <QuestID>`, set stage with `setstage <QuestID> <Index>`.
 * Click on any door in the console mode and type `unlock` to open.
@@ -29,8 +30,6 @@ Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd> in the ga
 * It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations, useful for screenshots. Esc to quit.
 * To find item by name, use `help "<substring>" 0`, that will show all the info that you can get from the text search.
 * Other commands are `tgm` for god mode, `stgm <Multiplier>` to skip cutscenes, `set gamehour to <Hour>` to set time.
-
-Note that RefID for items is created only after you visited the location, so go to location first, then use RefID.
 
 ### Mods
 
