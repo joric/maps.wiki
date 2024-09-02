@@ -143,6 +143,7 @@ end;
 
 There's a discrepancy between issue numbers in fallout wiki and perk names. The only tangible thing I can operate is perk name.
 I don't know the principle of issue numbering in wiki. When there's a discrepancy I'm going to stick to perk names and not trying to renumber the issues.
+My link to wiki actually links from the perk name.
 
 * [Wiki:Dan_Rage_10](https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_10) 072DBCF8, Perk 00169696 ("Dan Rage 13: Do +5% damage against Ghouls.")
 * [Wiki:Dan_Rage_13](https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_13) 072DA509, Perk 00169698 ("Dan Rage 10: Gain +5 Radiation Resistance.")
