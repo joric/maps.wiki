@@ -143,8 +143,14 @@ end;
 
 There may be a discrepancy between issue numbers and perk names. Issue numbers are not real, they are not showing anywhere in the inventory or the issue cover. The only tangible thing I can operate is perk name (and, sometimes, the editor id numbering but it's unreliable, as it often doesn't match the perk name). When there's a discrepancy I prioretize perk names over editor id. Wiki here is linked through perk names (click to perk in the popup).
 
-* [072DA509](https://joric.github.io/maps/fallout-london/#072DA509), Perk 00169698 ("Dan Rage 10: Gain +5 Radiation Resistance.") => [Wiki:Dan_Rage_10](https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_10)
-* [072DBCF8](https://joric.github.io/maps/fallout-london/#072DBCF8), Perk 00169696 ("Dan Rage 13: Do +5% damage against Ghouls.") => [Wiki:Dan_Rage_13](https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_13)
+Property | Dan Rage in Hackney | Dan Rage in London
+---|---|---
+Image | ![dan rage in hackney](https://github.com/user-attachments/assets/a010b6da-9903-4c30-bcff-a57643c4f9e4) | ![dan rage in london](https://github.com/user-attachments/assets/72ee19d8-79ef-43bb-812a-9bd366e6be40)
+RefID | [072DA509](https://joric.github.io/maps/fallout-london/#072DA509) | [072DBCF8](https://joric.github.io/maps/fallout-london/#072DBCF8)
+EditorID | PerkMagAstoundinglyAwesomeTales13 | PerkMagAstoundinglyAwesomeTales12
+PerkID | 00169698 | 00169696
+Perk Name | Dan Rage 10: Gain +5 Radiation Resistance. | Dan Rage 13: Do +5% damage against Ghouls.
+Wiki Links (auto) | https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_10 | https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_13
 
 ### Regions
 
