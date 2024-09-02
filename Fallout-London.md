@@ -149,7 +149,7 @@ The cell is a separate location in the Creation Engine, usually completely isola
 * Exterior cells, that have world reference (they just use world coordinates for items).
 * Interior cells, that are separate locations using their own coordinate system.
 
-Interior cells have no position on the map, they can be anywhere and nowhere at the same time and only accessible by teleportation. The 3x3 grid is supposedly just an id lookup thing.
+Interior cells have no position on the map, they can be anywhere and only accessible by teleportation. The 3x3 grid is supposedly just an id lookup thing.
 
 Interior cells might be connected to the world in sneaky ways - through a door, a trigger volume, or even through a script. For interior cells, you'll find doors in the Persistent cell child group. So, if you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and look for the XTEL (teleportation) subrecord.
 
