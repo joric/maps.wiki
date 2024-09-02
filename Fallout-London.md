@@ -46,9 +46,7 @@ It's also recommended to disable weapon debris in the launcher settings.
 
 * https://www.nexusmods.com/fallout4/mods/44798 (High FPS Physics Fix, use 1.10.163 version)
 
-It didn't work for me until I deleted all other mods I collected. Leave Buffout 4, as it's a part of 1.01 update. Config from Discord: [HighFPSPhysicsFix.ini](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2). 
-
-**Upd.** Decided to compare loading times for real. This test runs on a "hot" SSD (i.e. it's the last result from a repeated test):
+I've decided to compare loading times for real. This test runs on a "hot" SSD (i.e. it's the last result from a repeated test):
 
 * Load Westminster using "Long Loading Times Fix" with [this](https://gist.github.com/joric/f4a33bb0f104f53b17d99bd89363a1a8) config: 7 seconds.
 * Load Westminster using "High FPS Physics Fix" with [this](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2) config: 27 seconds.
