@@ -40,7 +40,7 @@ Fallout London is pretty challenging, but I've installed these two mods and it's
 I've adjusted ini file for the latter, setting everything to true and everything loads in seconds.
 
 You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and it works.
-It's also recommended to disable weapon debris (either by mods or in the launcher settings) to avoid crashes.
+It's also recommended to disable weapon debris (either by a mod or in the launcher settings) to avoid crashes.
 Buffout 4 is now included in the 1.01 update.
 
 **Upd.** 2024-09-01: People on Discord now recommend "High FPS Physics Fix" to replace "Long Loading Times Fix":
