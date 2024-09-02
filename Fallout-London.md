@@ -141,7 +141,7 @@ end;
 
 #### Magazines
 
-There may be a discrepancy between issue numbers and perk names. Issue numbers are not real, they are not showing anywhere in the inventory or the issue cover. The only tangible thing I can operate is perk name (and, sometimes, the editor id numbering but it's unreliable, as it often doesn't match the perk name). When there's a discrepancy I prioretize perk names over editor id. Wiki here is linked through perk names (click to perk in the popup).
+There may be a discrepancy between issue numbers and perk names. Issue numbers are not real, they are not showing anywhere in the inventory or the issue cover. The only tangible thing I can operate is perk name (and, sometimes, the editor id numbering but it's unreliable, as it often doesn't match the perk name). When there's a discrepancy I prioretize perk names over editor id. Wiki here is linked through perk names.
 
 Property | Dan Rage in Hackney | Dan Rage in London
 ---|---|---
