@@ -22,7 +22,7 @@ Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd> in the ga
 
 * Teleport to any marker (or the item) with `player.moveto <RefID>` (click crosshair icon in the popup to copy RefID).
 * Get items with `player.additem <FormID> <Quantity>` or `player.placeatme <FormID>` (click # icon to copy FormID).
-* Add quest with `addquest <QuestID>`, finish with `completequest <QuestID>`, set stage with `setstage <QuestID> <Stage>`.
+* Add quest with `addquest <QuestID>`, finish with `completequest <QuestID>`, set stage with `setstage <QuestID> <XX>`.
 * Click on any door in the console mode and type `unlock` to open.
 * Use `tcl` for noclip. If it stops working, deselect the item (click empty space).
 * Use `tmm 1` to open all markers in the game.
