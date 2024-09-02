@@ -41,7 +41,7 @@ I've adjusted ini file for the latter, setting everything to true and everything
 
 You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and it works.
 
-**Upd.** 2024-09-01: People on Discord recommend this mod to reduce loading times:
+**Upd.** 2024-09-01: People on Discord recommend this mod instead to reduce loading times:
 
 * https://www.nexusmods.com/fallout4/mods/44798 (High FPS Physics Fix, use 1.10.163 version)
 
