@@ -30,6 +30,8 @@ Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd> in the ga
 * To find item by name, use `help "<substring>" 0`, that will show all the info that you can get from the text search.
 * Other commands are `tgm` for god mode, `stgm <Multiplier>` to skip cutscenes, `set gamehour to <Hour>` to set time.
 
+Note that RefID for items is created only after you visited the location, so go to location first, then use RefID.
+
 ### Mods
 
 Fallout London is pretty challenging, but I've installed these two mods and it's actually playable now.
