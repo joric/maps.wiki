@@ -6,7 +6,7 @@
 Report issues here: https://github.com/joric/maps/issues
 
 ## The Map
-
+ 
 ### Keyboard Shortcuts
 
 * Press <kbd>R</kbd> (or click compass) to reset rotation and toggle 2D/3D mode (map rotates with the right mouse button).
@@ -21,7 +21,7 @@ Report issues here: https://github.com/joric/maps/issues
 Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd> in the game to open console).
 
 * Teleport to any marker (or the item) with `player.moveto <RefID>` (click crosshair icon in the popup to copy RefID).
-* Get items with `player.additem <FormID> <Quantity>` or `player.placeatme` (click # icon to copy FormID).
+* Get items with `player.additem <FormID> <Quantity>` or `player.placeatme <FormID>` (click # icon to copy FormID).
 * Add quest with `addquest <QuestID>`, complete quest with `completequest <QuestID>` (you can peek ID in a tooltip).
 * Click on any door in the console mode and type `unlock` to open.
 * Use `tcl` for noclip. If it stops working, deselect the item (click empty space).
