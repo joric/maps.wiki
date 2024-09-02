@@ -38,6 +38,7 @@ Fallout London is pretty challenging, but I've installed these two mods and it's
 * https://www.nexusmods.com/fallout4/mods/73469 "Long Loading Times Fix", fixes loading time.
 
 I've adjusted ini file for the latter, setting everything to true and everything loads in seconds.
+
 You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and it works.
 It's also recommended to disable weapon debris in the launcher settings.
 
