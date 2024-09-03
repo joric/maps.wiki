@@ -162,7 +162,7 @@ Westminster World | Westminster "Region"
 
 ### Cells
 
-The cell is a separate location in the Creation Engine, usually completely isolated from outside world. There are two types:
+The cell is a separate location in the Creation Engine, usually completely isolated from the outside world. There are two types:
 
 * Exterior cells, that have world reference (they just use world coordinates for items).
 * Interior cells, that are separate locations using their own coordinate system.
