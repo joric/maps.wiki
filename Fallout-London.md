@@ -158,7 +158,7 @@ The map regions, like Westminster or Camden on the London map, don't quite line 
 
 Westminster Map | Westminster "Region"
 ---|---
-![wmap](https://github.com/user-attachments/assets/31ef2b99-01ab-4cc7-abf6-6c464adc4de1)|![wreg](https://github.com/user-attachments/assets/1647758d-c242-4894-9d7c-d4bcbb5a1ff3)
+![wmap](https://github.com/user-attachments/assets/7a985fdf-706e-4738-a196-14ecde739064)|![wreg](https://github.com/user-attachments/assets/6dfbdf2e-5c86-4ebb-8360-b6c8c9061daf)
 
 ### Cells
 
