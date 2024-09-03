@@ -16,7 +16,7 @@ Tools for Creation Engine used in Bethesda games.
 
 An advanced graphical module editor for Bethesda Games. Written in Delphi and uses Pascal scripting.
 
-* https://github.com/matortheeternal/TES5EditScripts mator's xEdit scripts collection
+* https://github.com/matortheeternal/TES5EditScripts (mator's xEdit scripts collection)
 
 ### zEdit
 
