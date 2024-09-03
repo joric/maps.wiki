@@ -167,7 +167,7 @@ Interior cells have no position on the map, they can be anywhere and only access
 
 Interior cells might be connected to the world in sneaky ways - through a door, a trigger volume, or even through a script. For interior cells, you'll find doors in the Persistent cell child group. So, if you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and look for the XTEL (teleportation) subrecord.
 
-The trigger volumes that trigger teleports are called AutoLoadDoor (and yes, it is also a DOOR). E.g. 0715548C base has "Automatic" flag in FNAM.
+The trigger volumes that trigger teleports are called AutoLoadDoor (and yes, it is also a DOOR). Look for the "Automatic" flag in FNAM of the door base object. An example door that connects caves in Fallout London cave area would be 0715548C.
 
 I haven't quite figured out how to position interior items properly. It's better to export all the doors beforehand and try.
 Then you have to apply door positions (and rotations too) to the item, starting from the local cell door, and all way up to the outer door.
