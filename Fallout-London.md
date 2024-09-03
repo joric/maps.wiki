@@ -53,7 +53,7 @@ I've benchmarked those two mods. This test runs on a "hot" SSD (i.e. it's the la
 * Load Westminster using "Long Loading Times Fix" with [this](https://gist.github.com/joric/f4a33bb0f104f53b17d99bd89363a1a8) config (from me): 7 seconds.
 * Load Westminster using "High FPS Physics Fix" with [this](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2) config (from Discord): 27 seconds.
 
-So, if you prioritize loading times, "High FPS Physics Fix" is not your jam. It doesn't have the Rusty Faces issue though.
+So, if you prioritize loading times, "High FPS Physics Fix" is not great. It doesn't have the Rusty Faces issue though.
 
 ## Misc
 
