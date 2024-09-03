@@ -29,7 +29,7 @@ Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd> in the ga
 * Use `tcl` for noclip. If it stops working, deselect the item (click empty space).
 * It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations, useful for screenshots. Esc to quit.
 * To find item by name, use `help "<substring>" 0`, that will show all the info that you can get from the text search.
-* Use `tmm 1` to open all markers in the game.
+* Use `tmm 1` to open all markers on the game map.
 
 ### Mods
 
