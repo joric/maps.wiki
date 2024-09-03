@@ -156,7 +156,7 @@ Wiki | [Dan_Rage_10](https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_10) |
 
 The map regions, like Westminster or Camden on the London map, don't quite line up with the dedicated Westminster or Camden maps - they're unevenly stretched, clipped, and rotated at odd angles. The game doesn't help here since it doesn't draw markers in the regions. However, it's much more convenient to have everything on one map instead of switching between different maps, so I remapped those world areas onto the London map by hand (each region now has its own offset, scale and rotation). This transform is applied after the world transform that is in the worldspace data (WRLD signature).
 
-Westminster Map | Westminster "Region"
+Westminster World | Westminster "Region"
 ---|---
 ![wmap](https://github.com/user-attachments/assets/7a985fdf-706e-4738-a196-14ecde739064)|![wreg](https://github.com/user-attachments/assets/6dfbdf2e-5c86-4ebb-8360-b6c8c9061daf)
 
