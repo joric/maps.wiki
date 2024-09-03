@@ -91,7 +91,7 @@ I export Pip-Boy markers directly from the game ESM files, using the [xEdit](htt
 The result is here: [markers.json](https://github.com/joric/maps/blob/main/fallout-london/markers.json) (I also export some of the Worldspace transformations info).
 
 Markers are "placed objects" in the worldspace cells so their object signature is REFR.
-They can be found in by collecting references to "Map Marker" entries (FormID 0x10, Signature "STAT"). You can browse markers in xEdit in the "Static" and "Map Marker" subtrees in the left panel of the file browser (it's usually the first file). You can click on "References" tab below to see references.
+They can be found in by collecting references to "Map Marker" entries, they have Form ID 0x10 and "STAT" signature ("Static" subtree in xEdit, they are in the Fallout4.esm file). You can click on "References" tab to see references.
 
 An example using the internal xEdit scripting:
 
