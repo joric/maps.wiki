@@ -156,6 +156,10 @@ Wiki | [Dan_Rage_10](https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_10) |
 
 The map regions, like Westminster or Camden on the London map, don't quite line up with the dedicated Westminster or Camden maps - they're unevenly stretched and rotated at odd angles. The game doesn't help here since it doesn't draw markers in the regions. However, it's much more convenient to have everything on one map instead of switching between different maps, so I remapped those world areas onto the London map by hand (each region now has its own offset, scale and rotation). This transform is applied after the world transform that is in the worldspace data (WRLD signature).
 
+Westminster Map | Westminster "Region"
+---|---
+![wmap](https://github.com/user-attachments/assets/31ef2b99-01ab-4cc7-abf6-6c464adc4de1)|![wreg](https://github.com/user-attachments/assets/1647758d-c242-4894-9d7c-d4bcbb5a1ff3)
+
 ### Cells
 
 The cell is a separate location in the Creation Engine, usually completely isolated from outside world. There are two types:
