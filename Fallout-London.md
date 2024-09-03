@@ -169,7 +169,7 @@ The cell is a separate location in the Creation Engine, usually completely isola
 
 Interior cells have no position on the map, they can be anywhere and only accessible by teleportation. The 3x3 grid in the cell properties is supposedly just an octree id lookup thing.
 
-Interior cells might be connected to the world in sneaky ways - through a door, a trigger volume, or even through a script. For interior cells, you'll find doors in the Persistent cell child group. So, if you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and look for the XTEL (teleportation) subrecord.
+Interior cells might be connected to the world in sneaky ways - through a door, a trigger volume, or even through a script. If you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and look for the XTEL (teleportation) subrecord.
 
 The trigger volumes that trigger teleports are called AutoLoadDoor (and yes, it is also a DOOR). Look for the "Automatic" flag in FNAM of the door base object. An example door that connects caves in Fallout London cave area would be 0715548C.
 
