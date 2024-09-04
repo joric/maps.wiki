@@ -138,7 +138,7 @@ end;
 
 #### Magazines
 
-There may be a discrepancy between issue numbers and perk names. There are no issue numbers in the game, they are not showing anywhere in the inventory or on the cover. The only tangible thing is the perk name (the editor id index is unreliable, as doesn't match the perk name). It's better to prioretize perk names over editor id. Wiki here is linked through perk names.
+There may be a discrepancy between issue numbers and perk names. There are no issue numbers in the game, they are not showing anywhere in the inventory or on the cover. The only tangible thing is the perk name (the editor id index is unreliable, as doesn't match the perk name). It's better to prioretize perk names over editor id.
 
 Property | Dan Rage in Hackney | Dan Rage in London
 ---|---|---
@@ -147,7 +147,6 @@ RefID | [072DA509](https://joric.github.io/maps/fallout-london/#072DA509) | [072
 EditorID | PerkMagAstoundinglyAwesomeTales13 | PerkMagAstoundinglyAwesomeTales12
 PerkID | 00169698 | 00169696
 Perk | Dan Rage 10 (Gain +5 Radiation Resistance.) | Dan Rage 13 (Do +5% damage against Ghouls.)
-Wiki | [Dan_Rage_10](https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_10) | [Dan_Rage_13](https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_13)
 
 ### Quests
 
