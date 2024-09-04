@@ -215,4 +215,4 @@ See the [[Tools]] article.
 * https://github.com/z-edit/xelib (xEdit wrapper library used by zEdit, allows JavaScript scripting)
 * https://mutagen-modding.github.io/Spriggit (exports esm into readable Yaml or JSON files, syncs to Git)
 * https://github.com/joric/supraland/wiki (Supraland Wiki)
-* https://en.uesp.net/wiki/Skyrim_Mod:Mod_File_Format (`REFR`, `ACHR`, etc. explanation)
+* https://en.uesp.net/wiki/Skyrim_Mod:Mod_File_Format (Bethesda file format documentation)
