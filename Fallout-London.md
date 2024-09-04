@@ -151,7 +151,7 @@ Wiki | [Dan_Rage_10](https://fallout.wiki/wiki/Mod:Fallout_London/Dan_Rage_10) |
 
 #### Quests
 
-Quests have 'QUST' signature. The script filter NPCs by a number of quests assigned to them and also checks if exported items have any quests in the references. It doesn't always work, i.e. in the "Chimney Swept" quest (072BA809) we need either a Peacock Feather (072EE8BA) or any type of Oil (e.g. 001BF732). Some items don't have direct references so we need to pick them up from the quest scripts (VMAD) and add to item queue. Implementing this could be tricky.
+Quests have 'QUST' signature. The script filters NPCs by a number of quests assigned to them and also checks if exported items have any quests in the references. It doesn't always work, i.e. in the "Chimney Swept" quest (072BA809) we need either a Peacock Feather (072EE8BA) or any type of Oil (e.g. 001BF732). Some items don't have direct references so we need to pick them up from the quest scripts (VMAD) and add to item queue. Implementing this could be tricky.
 
 ### Regions
 
