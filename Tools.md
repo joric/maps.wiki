@@ -1,6 +1,6 @@
 This article is about modding and extraction tools for game engines such as Creation Engine and Unreal Engine.
 
-* **New!** It's possible to use JavaScript for Creation Engine maps, using [xelib](https://github.com/z-edit/xelib), see [export_markers.js](https://gist.github.com/joric/b4d808bdbc64a11877da91295ccb9178) (related issue [#25](https://github.com/z-edit/xelib/issues/25)). It takes about 40 seconds to scan all REFR records and save the markers. Building reference table takes longer (~2 minutes), and xelib can't yet save reference info and load it on the next start, as xEdit does.
+* **New!** It's possible to use JavaScript for Creation Engine maps, using [xelib](https://github.com/z-edit/xelib), see [export_markers.js](https://gist.github.com/joric/b4d808bdbc64a11877da91295ccb9178) (related issue [#25](https://github.com/z-edit/xelib/issues/25)). It takes about 40 seconds to scan all REFR records and save the markers. Building reference table takes longer (~2 minutes), and xelib can't yet save and cache reference info, as xEdit does.
 
 * **New!** Stumbled upon an interesting tool. The author of Mutagen started [Spriggit](https://mutagen-modding.github.io/Spriggit/) some time ago. Basically it exports EVERYTHING from esm into readable Yaml or Json files, and allows syncing to git. I got about 2 gigs of JSON from LondonWorldSpace.esm alone. There was an issue with Fallout London that is now fixed, see [#84](https://github.com/Mutagen-Modding/Spriggit/issues/84).
 
