@@ -34,13 +34,12 @@ Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd> in the ga
 ### Mods
 
 You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and it works.
+It's also recommended to disable weapon debris (either by a mod or in the launcher settings) to avoid crashes.
 
 * https://www.nexusmods.com/fallout4/mods/47359 "Buffout 4" , fixes crashes.
 * https://www.nexusmods.com/fallout4/mods/73469 "Long Loading Times Fix" (get a proper 1.10.163 version)
 
 I've adjusted ini file for the latter, setting everything to true and everything loads in seconds.
-
-It's also recommended to disable weapon debris (either by a mod or in the launcher settings) to avoid crashes.
 
 **Upd.** 2024-09-01: People on Discord now recommend "High FPS Physics Fix" to replace "Long Loading Times Fix":
 
