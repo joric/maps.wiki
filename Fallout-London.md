@@ -26,7 +26,7 @@ Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd> in the ga
 * Get items with `player.additem <FormID> <Quantity>` or `player.placeatme <FormID>` (click # icon to copy FormID).
 * Add quest with `addquest <QuestID>`, finish with `completequest <QuestID>`, set stage with `setstage <QuestID> <Index>`.
 * Click on any door in the console mode and type `unlock` to open. Use `disable` to remove items blocking the door.
-* Use `tcl` for noclip. If it stops working, deselect the item (click empty space).
+* Use `tcl` for noclip. If it stops working, deselect the item (click empty space or type `prid` to deselect target).
 * It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations, useful for screenshots. Esc to quit.
 * To find item by name, use `help "<substring>" 0`, that will show all the info that you can get from the text search.
 * Use `tmm 1` to open all markers on the game map.
