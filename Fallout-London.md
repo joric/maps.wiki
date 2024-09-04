@@ -138,7 +138,7 @@ end;
 
 #### Magazines
 
-There may be a discrepancy between the Editor ID numeration and perk names. There are no issue numbers in the game, they are not showing anywhere in the inventory or on the cover. The only tangible thing is the perk name (the Editor ID numeration is unreliable, as it doesn't match the perk name).
+There may be a discrepancy between the Editor ID numeration and perk names. There are no issue numbers in the game, they are not showing anywhere in the inventory or on the cover. The only tangible thing is the perk name (i.e. sometimes the Editor ID doesn't match the perk name).
 
 Property | Dan Rage in Hackney | Dan Rage in London
 ---|---|---
