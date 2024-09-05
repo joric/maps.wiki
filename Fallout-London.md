@@ -155,7 +155,7 @@ Quests have 'QUST' signature. The script filters NPCs by a number of quests assi
 
 #### Chimney Swept
 
-Finding item quests doesn't always work, i.e. in the "Chimney Swept" quest (072BA809) we need either a Peacock Feather (072EE8BA) that has direct reference, or a particular type of Oil. If we look in the Oil 001BF732 references, there is an INFO record 072EE89A, that has a bunch of script "IF" statements for a bunch of compatible oil items for a dialog DIAL 072EE80B that (finally) refers to our quest. Processing all those references could be tricky, even worse if search backwards the quest (there's no item queue just yet).
+Finding item quests doesn't always work, i.e. in the "Chimney Swept" quest (072BA809) we need either a Peacock Feather (072EE8BA) that has direct reference, or a particular type of Oil. If we look in the Oil 001BF732 references, there is an INFO record 072EE89A, that has a bunch of script "IF" statements for a bunch of compatible oil items for a dialog DIAL 072EE80B that (finally) refers to our quest. Processing all those references could be tricky.
 
 ### Regions
 
