@@ -155,7 +155,7 @@ Quests have 'QUST' signature. Usually an item is directly referenced by the ques
 
 #### Chimney Swept
 
-Direct references don't always work, i.e. in the "Chimney Swept" quest (072BA809) we need either a Peacock Feather (072EE8BA) that has direct reference, or a particular type of Oil. If we look in the Oil 001BF732 references, there is an INFO record 072EE89A, that has a bunch of script "IF" statements for a bunch of compatible oil items for a dialog DIAL 072EE80B that (finally) refers to our quest. Processing all those references could be tricky. A screenshot from xEdit:
+Direct references don't always work, i.e. in the "Chimney Swept" quest (072BA809) we need either a Peacock Feather (072EE8BA) that has direct reference, or a particular type of Oil. If we look in the Oil 001BF732 references, there is no QUST but an INFO record 072EE89A, that has a bunch "IF" statements for a bunch of compatible oil items for a dialog DIAL 072EE80B that (finally) refers to our quest. Processing all those references could be tricky. A screenshot from xEdit:
 
 ![image](https://github.com/user-attachments/assets/a2d16fc8-afdd-4eb7-a87f-1f4ae1ccb03e)
 
