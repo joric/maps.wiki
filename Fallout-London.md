@@ -151,7 +151,7 @@ Perk&nbsp;Description | Gain +5 Radiation Resistance. | Do +5% damage against Gh
 
 ### Quests
 
-Quests have 'QUST' signature. The script filters NPCs by a number of quests assigned to them and also checks if exported items have any quests in the references.
+Quests have 'QUST' signature. Usually an item is directly references by the quest. The script collects all NPCs that have 1 or more quests and also collects quests for all exported items.
 
 #### Chimney Swept
 
