@@ -151,7 +151,7 @@ Perk&nbsp;Description | Gain +5 Radiation Resistance. | Do +5% damage against Gh
 
 ### Quests
 
-Quests have 'QUST' signature. The script filters NPCs by a number of quests assigned to them and also checks if exported items have any quests in the references. It doesn't always work, i.e. in the "Chimney Swept" quest (072BA809) we need either a Peacock Feather (072EE8BA) or any type of Oil (e.g. 001BF732). Some items don't have direct references so we need to pick them up from the quest scripts (VMAD) and add to the item queue. Implementing this could be tricky.
+Quests have 'QUST' signature. The script filters NPCs by a number of quests assigned to them and also checks if exported items have any quests in the references. It doesn't always work, i.e. in the "Chimney Swept" quest (072BA809) we need either a Peacock Feather (072EE8BA) or any type of Oil (e.g. 001BF732). Some items don't have direct references (e.g. Oil 001BF732 is referred in INFO record 072EE89A that has dialog conditions for a bunch of compatible oil items) so we need to pick them up from the quest scripts (VMAD) and add to the item queue. Implementing this could be tricky.
 
 ### Regions
 
