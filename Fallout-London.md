@@ -222,8 +222,4 @@ See the [[Tools]] article.
 
 ## References
 
-* https://www.nexusmods.com/fallout4/mods/2737/ (xEdit on Nexus)
-* https://github.com/TES5Edit (xEdit on GitHub)
-* https://github.com/z-edit/xelib (xEdit wrapper library used by zEdit, allows JavaScript scripting)
-* https://mutagen-modding.github.io/Spriggit (exports esm into readable Yaml or JSON files, syncs to Git)
 * https://en.uesp.net/wiki/Skyrim_Mod:Mod_File_Format (Bethesda file format documentation)
