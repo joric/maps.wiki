@@ -22,7 +22,7 @@ Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd> in the ga
 
 * Use `tgm` for god mode, `sgtm <float>` to speed up time and skip cutscenes, `set gamehour to <int>` to set day time.
 * Teleport to any marker (or the item) with `player.moveto <RefID>` (click crosshair icon in the popup to copy RefID).
-* If RefID doesn't work when you're trying to jump to the item, get close to the location, so the item gets spawned first.
+* If RefID doesn't work when you're trying to jump to the item, get close to the location, so the item could spawn first.
 * Get items with `player.additem <FormID> <Quantity>` or `player.placeatme <FormID>` (click # icon to copy FormID).
 * Add quest with `addquest <QuestID>`, finish with `completequest <QuestID>`, set stage with `setstage <QuestID> <int>`.
 * Click on any door in the console mode and type `unlock` to open. Use `disable` to remove items blocking the door.
