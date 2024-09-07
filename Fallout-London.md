@@ -34,26 +34,15 @@ Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd> in the ga
 
 ### Mods
 
-You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and it works.
+I've benchmarked a bunch of mods that speed up the game. This test runs on 1.01 on a "hot" SSD (i.e. it's the best result):
 
-* https://www.nexusmods.com/fallout4/mods/47359 "Buffout 4" , fixes crashes.
-* https://www.nexusmods.com/fallout4/mods/73469 "Long Loading Times Fix" (get a proper 1.10.163 version)
+* Load Westminster using no mods ([Buffout 4](https://www.nexusmods.com/fallout4/mods/47359) only, that comes with 1.01): 54 seconds.
+* Load Westminster using [High FPS Physics Fix](https://www.nexusmods.com/fallout4/mods/44798) with [this](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2) config (from Discord): 27 seconds.
+* Load Westminster using [Long Loading Times Fix](https://www.nexusmods.com/fallout4/mods/73469) with [this](https://gist.github.com/joric/f4a33bb0f104f53b17d99bd89363a1a8) config (from me): 7 seconds.
 
-I've adjusted ini file for the latter, setting everything to true and everything loads in seconds.
+You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and it works. Make sure you download proper (1.10.163 version).
 
 It's also recommended to disable weapon debris in the graphics settings of the Fallout 4 launcher.
-
-**Upd.** 2024-09-01: People on Discord now recommend "High FPS Physics Fix" to replace "Long Loading Times Fix":
-
-* https://www.nexusmods.com/fallout4/mods/44798 (High FPS Physics Fix, use 1.10.163 version)
-
-I've benchmarked those mods. This test runs on 1.01 on a "hot" SSD (i.e. it's the best result):
-
-* Load Westminster using "Long Loading Times Fix" with [this](https://gist.github.com/joric/f4a33bb0f104f53b17d99bd89363a1a8) config (from me): 7 seconds.
-* Load Westminster using "High FPS Physics Fix" with [this](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2) config (from Discord): 27 seconds.
-* Load Westminster using no mods ("Buffout 4" only, that comes with 1.01): 54 seconds.
-
-So, if you prioritize loading times, "High FPS Physics Fix" is not great. It doesn't have the Rusty Faces issue though.
 
 ## Misc
 
