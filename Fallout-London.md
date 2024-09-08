@@ -165,7 +165,7 @@ The cell is a separate location in the Creation Engine, usually completely isola
 * Exterior cells, that have world reference (they just use world coordinates for items).
 * Interior cells, that are separate locations using their own coordinate system.
 
-Interior cells have no position on the map, they can be anywhere and only accessible by teleportation. The 3x3 grid in the cell properties has no relation to physical coordinates. The block/sub-block hierarchy is just to speed up the lookup table. The block/sub-block is decided based on the formid of the cell.
+Interior cells have no position on the map, they can be anywhere and only accessible by teleportation. The 3x3 grid in the cell properties has no relation to physical coordinates. The block/sub-block hierarchy is just to speed up the lookup table. The block/sub-block is decided based on the form id of the cell.
 
 Interior cells might be connected to the world in sneaky ways - through a door, a trigger volume, or even through a script. If you've got the FormID of an interior cell and you want to find the exterior door, you've got to dig through the persistent references of DOOR records for that cell and look for the XTEL (teleportation) subrecord.
 
