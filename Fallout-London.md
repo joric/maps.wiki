@@ -33,7 +33,7 @@ Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd> in the ga
 
 ### Mods
 
-Make sure you get 1.10.163 version. You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and it works.
+You don't need a mod manager, just copy dll/ini to Data/F4SE/plugins folder and it works.
 
 I've benchmarked a bunch of mods that speed up the game. This test runs on 1.01 on a "hot" SSD (i.e. it's the best result):
 
@@ -41,7 +41,7 @@ I've benchmarked a bunch of mods that speed up the game. This test runs on 1.01 
 * Load Westminster using [High FPS Physics Fix](https://www.nexusmods.com/fallout4/mods/44798) with [this](https://gist.github.com/joric/b8b15a5cab444a3059fd5f5ed7d7f9c2) config (from Discord): 27 seconds.
 * Load Westminster using no mods ([Buffout 4](https://www.nexusmods.com/fallout4/mods/47359) only, that comes with 1.01): 54 seconds.
 
-It's also recommended to disable weapon debris in the graphics settings of the Fallout 4 launcher.
+Make sure you get 1.10.163 mods. It's also recommended to disable weapon debris in the graphics settings of the Fallout 4 launcher.
 
 ## Misc
 
