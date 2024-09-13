@@ -33,7 +33,7 @@ Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd> in the ga
 
 ### Mods
 
-Don't need a mod manager, copy dll/ini to Data/F4SE/plugins folder and they work. Make sure you download mods for 1.10.163.
+Don't need a mod manager, copy dll/ini to Data/F4SE/plugins folder and they work. Make sure you got mods for 1.10.163.
 
 I've benchmarked a bunch of mods that speed up the game. This test runs on 1.01 on a "hot" SSD (i.e. it's the best result):
 
