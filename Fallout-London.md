@@ -172,7 +172,7 @@ The trigger volumes that trigger teleports are called AutoLoadDoor (and yes, it 
 
 I haven't quite figured out how to position interior items properly. It's better to export all the doors beforehand and try.
 Then you have to apply door positions (and rotations too) to the item, starting from the local cell door, and all way up to the outer door.
-It implies BFS search with cutoff and tracking so I don't recommend doing it in Pascal.
+It implies BFS search with cutoff and tracking so I don't recommend doing it in xEdit.
 
 Because interior cells are connected to the world only through teleports, they don't necessarily match physically.
 Westminster underground cell (it's very large) may be especially problematic, see this Reddit post:
