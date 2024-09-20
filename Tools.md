@@ -71,7 +71,7 @@ Tools for Unreal Engine.
 
 * https://github.com/4sval/FModel
 
-Allows exporting entire Unreal Engine maps in JSON (takes long time and needs a lot of RAM though).
+Allows exporting entire Unreal Engine maps in JSON (takes a long time and needs a lot of RAM though).
 A 150Mb JSON packs into 6-8Mb and can be parsed on the client (e.g. using gzip or zip library for multi-file archives).
 Used in the unpublished version of the Supraland map. There was about 3-5 second delay to unpack the archive so it was not very snappy.
 
