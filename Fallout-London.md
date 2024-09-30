@@ -140,7 +140,7 @@ Perk ID | 00169698 | 00169696
 Perk Name | Dan Rage 10 | Dan Rage 13 
 Perk&nbsp;Description | Gain +5 Radiation Resistance. | Do +5% damage against Ghouls.
 
-#### Misc
+### Activators
 
 There are a lot of ACTI (activator) items, such as call boxes, terminals, taxis, etc. Yes, there's a taxi system:
 
