@@ -152,7 +152,7 @@ Direct references don't always work, i.e. in the "Chimney Swept" quest (072BA809
 
 ### Misc
 
-There are a lot of ACTI (activator) items, such as Call Boxes, Terminals, Taxis, etc. I haven't noticed there's a taxi system till very end:
+There are a lot of ACTI (activator) items, such as call boxes, terminals, etc. There's a taxi system in Westminster:
 
 * https://www.reddit.com/r/fallout4london/comments/1f18dkv/theres_working_taxis_in_westminster/
 
