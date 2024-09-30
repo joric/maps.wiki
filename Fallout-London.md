@@ -140,6 +140,12 @@ Perk ID | 00169698 | 00169696
 Perk Name | Dan Rage 10 | Dan Rage 13 
 Perk&nbsp;Description | Gain +5 Radiation Resistance. | Do +5% damage against Ghouls.
 
+#### Misc
+
+There are a lot of ACTI (activator) items, such as call boxes, terminals, taxis, etc. Yes, there's a taxi system:
+
+* https://www.reddit.com/r/fallout4london/comments/1f18dkv/theres_working_taxis_in_westminster/
+
 ### Quests
 
 Quests have 'QUST' signature. Usually an item is directly referenced by the quest. The export script collects all NPCs that have 1 or more quests and also collects quests for all currently exported items.
@@ -149,12 +155,6 @@ Quests have 'QUST' signature. Usually an item is directly referenced by the ques
 Direct references don't always work, i.e. in the "Chimney Swept" quest (072BA809) we need either a Peacock Feather (072EE8BA) that has direct reference, or a particular type of Oil. If we look in the Oil 001BF732 references, there is no QUST but there is an INFO record 072EE89A, that has a bunch "IF" statements for oil items and a Dialog field referring to DIAL 072EE80B that (finally) refers to QUST. Processing all those references could be tricky. A screenshot of the INFO entry from xEdit:
 
 ![image](https://github.com/user-attachments/assets/a2d16fc8-afdd-4eb7-a87f-1f4ae1ccb03e)
-
-### Misc
-
-There are a lot of ACTI (activator) items, such as call boxes, terminals, taxis, etc. Yes, there's a taxi system:
-
-* https://www.reddit.com/r/fallout4london/comments/1f18dkv/theres_working_taxis_in_westminster/
 
 ### Regions
 
