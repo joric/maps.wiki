@@ -16,8 +16,6 @@ An advanced graphical module editor for Bethesda Games. Written in Delphi and us
 
 ### zEdit
 
-It's possible to use JavaScript for Creation Engine maps, using [xelib](https://github.com/z-edit/xelib), see [export_markers.js](https://gist.github.com/joric/b4d808bdbc64a11877da91295ccb9178) (related issue [#25](https://github.com/z-edit/xelib/issues/25)). It takes about 40 seconds to scan all REFR records and save the markers. Building reference table takes longer (~2 minutes), and xelib can't yet save and load reference info as xEdit.
-
 * https://github.com/z-edit
 * https://z-edit.github.io (Documentation)
 * https://discord.gg/GUfRdpT (Discord)
@@ -25,6 +23,8 @@ It's possible to use JavaScript for Creation Engine maps, using [xelib](https://
 An integrated development environment for Bethesda Plugin Files. Uses Xelib and JavaScript scripting.
 
 #### Xelib
+
+It's possible to use JavaScript for Creation Engine maps, using [xelib](https://github.com/z-edit/xelib), see [export_markers.js](https://gist.github.com/joric/b4d808bdbc64a11877da91295ccb9178) (related issue [#25](https://github.com/z-edit/xelib/issues/25)). It takes about 40 seconds to scan all REFR records and save the markers. Building reference table takes longer (~2 minutes), and xelib can't yet save and load reference info as xEdit.
 
 * https://github.com/z-edit/xelib
 
