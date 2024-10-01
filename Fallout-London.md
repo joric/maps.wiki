@@ -74,7 +74,7 @@ There are 449 static map markers (Form ID 0x10) in the game. They are under the 
 
 I export Pip-Boy markers directly from the game ESM files, using the [xEdit](https://www.nexusmods.com/fallout4/mods/2737/) tool.
 
-There are other tools for that, see the [[Tools]] article.
+There are other tools for that, see the [[Tools]] article, but xEdit is the most advanced so far.
 
 * Copy [Export Markers.fo4pas](https://github.com/joric/maps/blob/main/fallout-london/scripts/Export%20Markers.fo4pas) to xEdit scripts as *.pas, right click on any esm in the tree view, click "Apply Script..."
 * Alternatively, you can just click on *.fo4pas file and it launches xEdit and runs export automatically (see [#655](https://github.com/TES5Edit/TES5Edit/issues/655))
