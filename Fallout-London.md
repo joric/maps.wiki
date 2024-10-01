@@ -210,7 +210,7 @@ Using markers as a warp points with global smoothing/power parameters may be not
 Also it looks like at least half of the location markers have to be placed by hand.
 
 * Maybe it needs warp "regions" to select and transform group of markers into another shape.
-* There are 470 location markers (FormID 0x10) on the map, and even more doors.
+* There are about 500 location markers (FormID 0x10) on the map, and even more doors.
 
 ### Tools
 
