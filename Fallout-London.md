@@ -143,7 +143,7 @@ Perk&nbsp;Description | Gain +5 Radiation Resistance. | Do +5% damage against Gh
 
 ### Activators
 
-There are a lot of ACTI (activator) items, such as call boxes, terminals, taxis, etc. Yes, there's a taxi system in Westminster:
+There are a lot of ACTI (activator) items, such as call boxes, terminals, taxis, etc. There's a taxi system in Westminster:
 
 * https://www.reddit.com/r/fallout4london/comments/1f18dkv/theres_working_taxis_in_westminster/
 
