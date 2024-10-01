@@ -16,13 +16,13 @@ An advanced graphical module editor for Bethesda Games. Written in Delphi and us
 
 ### zEdit
 
-It's possible to use JavaScript for Creation Engine maps, using [xelib](https://github.com/z-edit/xelib), see [export_markers.js](https://gist.github.com/joric/b4d808bdbc64a11877da91295ccb9178) (related issue [#25](https://github.com/z-edit/xelib/issues/25)). It takes about 40 seconds to scan all REFR records and save the markers. Building reference table takes longer (~2 minutes), and xelib can't yet save and load reference info as xEdit.
-
 * https://github.com/z-edit
 * https://z-edit.github.io (Documentation)
 * https://discord.gg/GUfRdpT (Discord)
 
 An integrated development environment for Bethesda Plugin Files. Uses Xelib and JavaScript scripting.
+
+It's possible to use JavaScript for Creation Engine maps, using [xelib](https://github.com/z-edit/xelib), see [export_markers.js](https://gist.github.com/joric/b4d808bdbc64a11877da91295ccb9178) (related issue [#25](https://github.com/z-edit/xelib/issues/25)). It takes about 40 seconds to scan all REFR records and save the markers. Building reference table takes longer (~2 minutes), and xelib can't yet save and load reference info as xEdit.
 
 #### Xelib
 
@@ -49,6 +49,8 @@ Bethesda Plugin file parser written in C#.
 
 A .NET library for analyzing, creating, and manipulating Bethesda mods
 
+The author of Mutagen started [Spriggit](https://mutagen-modding.github.io/Spriggit/) some time ago. Basically it exports EVERYTHING from esm into readable Yaml or Json files, and allows syncing to git (it's about 2 gb or JSON or 600M of YAML). There was an issue with Fallout London that is now fixed, see [#84](https://github.com/Mutagen-Modding/Spriggit/issues/84).
+
 #### Synthesis
 
 * https://github.com/Mutagen-Modding/Synthesis
@@ -56,8 +58,6 @@ A .NET library for analyzing, creating, and manipulating Bethesda mods
 A patcher pipeline framework and GUI for Mutagen
 
 #### Spriggit
-
-The author of Mutagen started [Spriggit](https://mutagen-modding.github.io/Spriggit/) some time ago. Basically it exports EVERYTHING from esm into readable Yaml or Json files, and allows syncing to git (it's about 2 gb or JSON or 600M of YAML). There was an issue with Fallout London that is now fixed, see [#84](https://github.com/Mutagen-Modding/Spriggit/issues/84).
 
 * https://github.com/Mutagen-Modding/Spriggit
 
