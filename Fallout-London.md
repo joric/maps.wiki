@@ -70,7 +70,7 @@ The flip_y variable depends on the game, CRS.Simple assumes that Y grows down fr
 
 ### Markers
 
-There are 449 static map markers in the game. I moved them into a single "Markers" group to toggle with a single click.
+There are 449 static map markers (Form ID 10) in the game. I placed them all under the "Markers" group to toggle with a click.
 
 I export Pip-Boy markers directly from the game ESM files, using the [xEdit](https://www.nexusmods.com/fallout4/mods/2737/) tool.
 
