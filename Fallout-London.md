@@ -70,7 +70,7 @@ The flip_y variable depends on the game, CRS.Simple assumes that Y grows down fr
 
 ### Markers
 
-There are about 500 static map markers (Form ID 0x10). I placed them under the "Markers" group to toggle with a click.
+There are about 500 static map markers (Form ID 0x10). I've placed them under the "Markers" group to toggle with a click.
 
 I export Pip-Boy markers directly from the game ESM files, using the [xEdit](https://www.nexusmods.com/fallout4/mods/2737/) tool.
 There are other tools (see the [[Tools]] article), but xEdit is the most advanced so far. The downside is it uses Pascal scripting and nobody likes Pascal.
