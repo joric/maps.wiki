@@ -43,6 +43,8 @@ I've benchmarked a bunch of mods that speed up the game. This test runs on 1.01 
 
 It's also recommended to disable weapon debris (you can do it in the graphics settings of the Fallout 4 launcher).
 
+Also see Reddit: https://www.reddit.com/r/fallout4london/comments/1egx2hc/ultimate_solution_for_fast_loading_not_using_fast/
+
 ## Misc
 
 ### Images
