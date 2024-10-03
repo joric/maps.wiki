@@ -1,4 +1,4 @@
-Map author: Joric (https://github.com/joric).
+Map author: Joric (https://github.com/joric)
 
 * Live map: https://joric.github.io/maps/fallout-london/
 * GitHub repository: https://github.com/joric/maps/
