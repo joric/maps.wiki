@@ -1,4 +1,5 @@
-* Map author: Joric (https://github.com/joric)
+Map author: Joric (https://github.com/joric)
+
 * Live map: https://joric.github.io/maps/fallout-london/
 * GitHub repository: https://github.com/joric/maps/
 * Reddit: https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map
