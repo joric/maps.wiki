@@ -14,6 +14,10 @@ Report issues here: https://github.com/joric/maps/issues
 * Press <kbd>1</kbd> ... <kbd>6</kbd> to switch between maps (you don't have to, all markers are available in London).
 * Use arrows <kbd>↑</kbd> and <kbd>↓</kbd> to navigate through the text search results.
 
+### Progress Tracker
+
+The map saves progress in the local data. You can also export your progress in JSON. If the save button doesn't work for some reason (iOS?) you can open your browser console (F12) and copy the progress from there (Application - Local storage - github.io).
+
 ## The Game
 
 ### Console Commands
