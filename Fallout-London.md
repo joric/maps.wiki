@@ -16,7 +16,7 @@ Report issues here: https://github.com/joric/maps/issues
 
 ### Progress Tracker
 
-The map saves progress in the local data. You can also export your progress in JSON using the "save" link. If it doesn't work for some reason, you can open your browser console and copy the progress from there (Application - Local storage).
+The map saves your settings in the local data. You can also export your progress in JSON using the "save" link. If it doesn't work for some reason, you can open your browser console and copy the progress from there (Application - Local storage).
 
 ## The Game
 
