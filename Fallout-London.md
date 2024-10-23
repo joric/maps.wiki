@@ -225,4 +225,3 @@ See the [[Tools]] article.
 ## References
 
 * https://en.uesp.net/wiki/Skyrim_Mod:Mod_File_Format (Bethesda file format documentation)
-* Live map: https://joric.github.io/maps/fallout-london/
