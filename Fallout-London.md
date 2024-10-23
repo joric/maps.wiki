@@ -220,7 +220,7 @@ The map saves your local settings in the local data. You can also export setting
 
 ### Community
 
-* Discord user @fayewyld made a bunch of useful maps. They are kind of large for this wiki (4096x4096 pngs), so they are a bit compressed. You can get original files in discord. The server is [Team FOLON](https://discord.gg/YxX9PxVX5B). Search for @fayewyld posts for updates.
+Discord user @fayewyld made a bunch of useful maps. They are kind of large for this wiki (4096x4096 pngs), so they are a bit compressed. You can get original files in discord. The server is [Team FOLON](https://discord.gg/YxX9PxVX5B). Search for @fayewyld posts for updates.
 
 <details>
 <summary>Images (click to expand)</summary>
