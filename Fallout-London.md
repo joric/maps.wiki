@@ -237,7 +237,7 @@ Discord user @fayewyld made a bunch of useful maps. They are kind of large for t
 
 </details>
 
-Also someone updated an earlier map that has the other fallout games to include the FOLON [Google Maps](https://www.google.com/maps/d/viewer?mid=1GP3QtQFvcDiezEVWJ-VnteAULXs&ll=50.314282430363896%2C-6.951493374725468&z=8).
+Also someone updated an earlier Google map that has the other fallout games to include the FOLON [Google Maps](https://www.google.com/maps/d/viewer?mid=1GP3QtQFvcDiezEVWJ-VnteAULXs&ll=50.314282430363896%2C-6.951493374725468&z=8).
 
 ## References
 
