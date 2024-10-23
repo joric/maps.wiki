@@ -1,4 +1,4 @@
-Current Fallout London version is 1.02 (since 2024-10-18).
+Current Fallout London version is 1.02 (2024-10-18).
 
 * Live map: https://joric.github.io/maps/fallout-london/
 * GitHub repository: https://github.com/joric/maps/
