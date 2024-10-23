@@ -7,7 +7,7 @@ Report issues here: https://github.com/joric/maps/issues
 
 ## The Map
 
-Current game version is 1.02.
+Current game version is 1.02 (see [435fd48ed](https://github.com/joric/maps/commit/435fd48edbcee53f5881f598e5fab19e93b29e79)).
  
 ### Keyboard Shortcuts
 
