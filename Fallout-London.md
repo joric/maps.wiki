@@ -14,10 +14,6 @@ Report issues here: https://github.com/joric/maps/issues
 * Press <kbd>1</kbd> ... <kbd>6</kbd> to switch between maps (you don't have to, all markers are available in London).
 * Use arrows <kbd>↑</kbd> and <kbd>↓</kbd> to navigate through the text search results.
 
-### Progress Tracker
-
-The map saves your local settings in the local data. You can also export settings in JSON using the "save" link. If it doesn't work for some reason, you can open your browser console and copy the site settings from there (Application - Local storage).
-
 ## The Game
 
 ### Console Commands
@@ -215,6 +211,10 @@ Also it looks like at least half of the location markers have to be placed by ha
 
 * Maybe it needs warp "regions" to select and transform group of markers into another shape.
 * There are about 500 location markers (FormID 0x10) on the map, and even more doors.
+
+### Progress Tracker
+
+The map saves your local settings in the local data. You can also export settings in JSON using the "save" link. If it doesn't work for some reason, you can open your browser console and copy the site settings from there (Application - Local storage).
 
 ### Tools
 
