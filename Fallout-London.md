@@ -230,13 +230,13 @@ Discord user @fayewyld made a bunch of useful maps. They are kind of large for t
 <summary>Images (click to expand)</summary>
 
 ![SPOILER_Game_Map_With_Markings_v16_PNG](https://github.com/user-attachments/assets/5153bd87-b62e-4ce8-bdb9-9d9fab4214ec)
-<br>_Game map with markings v16:_ [Discord](https://discord.com/channels/471697060589207572/1234891241184038973/1298470556420804628)
+<br>_Game map with markings v16_ ([Discord](https://discord.com/channels/471697060589207572/1234891241184038973/1298470556420804628))
 
 ![Game_Map_v17_-_TRANSIT_LINES_PNG](https://github.com/user-attachments/assets/b5282c78-e3f6-4819-a74b-2b8b5cb24dce)
-<br>_Transit Lines v17:_ [Discord](https://discord.com/channels/471697060589207572/1234891241184038973/1298682662541725766)
+<br>_Transit Lines v17_ ([Discord](https://discord.com/channels/471697060589207572/1234891241184038973/1298682662541725766))
 
 ![Temp_Camden_Example_PNG_2](https://github.com/user-attachments/assets/9b2ded60-c614-499d-a4a6-47aa555b1793)
-<br>_Camden map comparison:_ [Discord](https://discord.com/channels/471697060589207572/1234891241184038973/1292498524252012716)
+<br>_Camden map comparison_ ([Discord](https://discord.com/channels/471697060589207572/1234891241184038973/1292498524252012716))
 
 </details>
 
