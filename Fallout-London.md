@@ -229,15 +229,16 @@ They are kind of large (4096x4096 pngs, so I compressed them for this wiki, sorr
 
 * [Camden transport](https://discord.com/channels/471697060589207572/1234891241184038973/1292498524252012716)
 
-![Game_Map_v17_-_TRANSIT_LINES_PNG](https://github.com/user-attachments/assets/b5282c78-e3f6-4819-a74b-2b8b5cb24dce)
+![Temp_Camden_Example_PNG_2](https://github.com/user-attachments/assets/033121c6-42de-481a-b314-435411bf6b34)
 
 * [Factions and gates](https://discord.com/channels/471697060589207572/1234891241184038973/1298470556420804628)
+
+![Game_Map_v17_-_TRANSIT_LINES_PNG](https://github.com/user-attachments/assets/b5282c78-e3f6-4819-a74b-2b8b5cb24dce)
 
 ![SPOILER_Game_Map_With_Markings_v16_PNG](https://github.com/user-attachments/assets/5153bd87-b62e-4ce8-bdb9-9d9fab4214ec)
 
 * [Subway map](https://discord.com/channels/471697060589207572/1234891241184038973/1298682662541725766)
 
-![Temp_Camden_Example_PNG_2](https://github.com/user-attachments/assets/033121c6-42de-481a-b314-435411bf6b34)
 
 </details>
 
