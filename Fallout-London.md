@@ -218,7 +218,7 @@ Also it looks like at least half of the location markers have to be placed by ha
 
 The map saves your local settings in the local data. You can also export settings in JSON using the "save" link. If it doesn't work for some reason, you can open your browser console and copy the site settings from there (Application - Local storage).
 
-### Community Maps
+## Community Maps
 
 Discord user @fayewyld made a bunch of useful maps. They are kind of large for this wiki (4096x4096 pngs), so they are a bit compressed. You can get original files in discord. The server is [Team FOLON](https://discord.gg/YxX9PxVX5B). Search for @fayewyld posts for updates.
 
