@@ -224,7 +224,7 @@ See the [[Tools]] article.
 
 ## Community Maps
 
-* Discord user @fayewyld made a bunch of useful maps. They are kind of large for this wiki (4096x4096 pngs), so they are a bit compressed. You can get original files in discord. The server is [Team FOLON](https://discord.gg/YxX9PxVX5B). Search for @fayewyld posts for updates. There's also a [Google Earth remapping project](https://earth.google.com/earth/d/1F_bsSUlEwrGgzOnrYTBRa3OITGUuyoST?usp=sharing) ([Discord](https://discord.com/channels/471697060589207572/1234891241184038973/1298705444952608819)).
+Discord user @fayewyld made a bunch of useful maps. They are kind of large for this wiki (4096x4096 pngs), so they are a bit compressed. You can get original files in discord. The server is [Team FOLON](https://discord.gg/YxX9PxVX5B). Search for @fayewyld posts for updates. There's also a [Google Earth remapping project](https://earth.google.com/earth/d/1F_bsSUlEwrGgzOnrYTBRa3OITGUuyoST?usp=sharing) ([Discord](https://discord.com/channels/471697060589207572/1234891241184038973/1298705444952608819)).
 
 <details>
 <summary>Images (click to expand)</summary>
@@ -237,7 +237,7 @@ See the [[Tools]] article.
 
 </details>
 
-* Someone updated an earlier map that has the other fallout games to include the FOLON [Google Maps](https://www.google.com/maps/d/viewer?mid=1GP3QtQFvcDiezEVWJ-VnteAULXs&ll=50.314282430363896%2C-6.951493374725468&z=8).
+Also someone updated an earlier map that has the other fallout games to include the FOLON [Google Maps](https://www.google.com/maps/d/viewer?mid=1GP3QtQFvcDiezEVWJ-VnteAULXs&ll=50.314282430363896%2C-6.951493374725468&z=8).
 
 ## References
 
