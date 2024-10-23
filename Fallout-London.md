@@ -233,7 +233,7 @@ Discord user @fayewyld made a bunch of useful maps. They are kind of large for t
 
 </details>
 
-### Tools
+## Tools
 
 See the [[Tools]] article.
 
