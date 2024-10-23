@@ -224,7 +224,7 @@ See the [[Tools]] article.
 
 ## Community Maps
 
-Discord user @fayewyld made a bunch of useful maps. They are kind of large for this wiki (4096x4096 pngs), so they are a bit compressed. You can get original files in discord. The server is [Team FOLON](https://discord.gg/YxX9PxVX5B). Search for @fayewyld posts for updates. There's also a [Google Earth remapping project](https://earth.google.com/earth/d/1F_bsSUlEwrGgzOnrYTBRa3OITGUuyoST?usp=sharing) ([Discord](https://discord.com/channels/471697060589207572/1234891241184038973/1298705444952608819)).
+Discord user @fayewyld made a bunch of useful maps. They are kind of large for this wiki (4096x4096 pngs), so they are a bit compressed. You can get original files in discord. The server is [Team FOLON](https://discord.gg/YxX9PxVX5B). Search for @fayewyld posts for updates. There's also a [Google Earth remapping project](https://earth.google.com/earth/d/1F_bsSUlEwrGgzOnrYTBRa3OITGUuyoST?usp=sharing) ([Discord](https://discord.com/channels/471697060589207572/1234891241184038973/1298705444952608819)). _Camelot's one of the ones I managed to hard confirm! It's the Royal Ballet School/White Lodge in the center of Richmond Park._
 
 <details>
 <summary>Images (click to expand)</summary>
