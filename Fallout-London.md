@@ -218,6 +218,10 @@ Also it looks like at least half of the location markers have to be placed by ha
 
 The map saves your local settings in the local data. You can also export settings in JSON using the "save" link. If it doesn't work for some reason, you can open your browser console and copy the site settings from there (Application - Local storage).
 
+### Tools
+
+See the [[Tools]] article.
+
 ## Community Maps
 
 Discord user @fayewyld made a bunch of useful maps. They are kind of large for this wiki (4096x4096 pngs), so they are a bit compressed. You can get original files in discord. The server is [Team FOLON](https://discord.gg/YxX9PxVX5B). Search for @fayewyld posts for updates.
@@ -232,10 +236,6 @@ Discord user @fayewyld made a bunch of useful maps. They are kind of large for t
 <br>_Transit Lines v17:_ [Discord](https://discord.com/channels/471697060589207572/1234891241184038973/1298682662541725766), [Original resolution](https://github.com/user-attachments/assets/b5282c78-e3f6-4819-a74b-2b8b5cb24dce)
 
 </details>
-
-## Tools
-
-See the [[Tools]] article.
 
 ## References
 
