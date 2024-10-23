@@ -1,4 +1,4 @@
-The map uses Fallout London version 1.02 (2024-10-18).
+The map currently uses Fallout London version 1.02 (2024-10-18).
 
 * Live map: https://joric.github.io/maps/fallout-london/
 * GitHub repository: https://github.com/joric/maps/
