@@ -6,6 +6,8 @@
 Report issues here: https://github.com/joric/maps/issues
 
 ## The Map
+
+Current game version is 1.02.
  
 ### Keyboard Shortcuts
 
