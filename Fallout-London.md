@@ -159,6 +159,10 @@ Direct references don't always work, i.e. in the "Chimney Swept" quest (072BA809
 
 ![image](https://github.com/user-attachments/assets/a2d16fc8-afdd-4eb7-a87f-1f4ae1ccb03e)
 
+#### Don't set the world on fire
+
+There's no marker forthe Vinyl "Don't want to set the world on fire" in Camden. It's a quest reward, you pick up the quest from Audra in Cyberfox ([Reddit](https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map/ltro62v/)). It's probably a scripted respawn for the quest (072B6591, FOLON_LQCamden104) that's started by Audra (072409E3). The Vinyl is 072B6591 and it doesn't appear in REFR items, it's only referred by the script. Adding it to map could be tricky, but possible.
+
 ### Regions
 
 The map regions, like Westminster or Camden on the London map, don't quite line up with the dedicated Westminster or Camden maps - they're unevenly stretched, clipped, and rotated at odd angles. The game doesn't help here since it doesn't draw markers in the regions. However, it's much more convenient to have everything on one map instead of switching between different maps, so I remapped those world areas onto the London map by hand (each region now has its own offset, scale and rotation). This transform is applied after the world transform that is in the worldspace data (WRLD signature).
