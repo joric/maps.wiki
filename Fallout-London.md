@@ -193,7 +193,15 @@ Pipboy map | Actual metro cell view from top
 ---|---
 ![ehad1ubt8vid1](https://github.com/user-attachments/assets/3586014f-68b7-40a1-9d40-f6b5db742031)|![y6m4elct8vid1](https://github.com/user-attachments/assets/59cc45d9-954b-4291-8ed0-0c325c4c8647)
 
-### Remapping
+### Progress Tracker
+
+The map saves your local settings in the local data. You can also export settings in JSON using the "save" link. If it doesn't work for some reason, you can open your browser console and copy the site settings from there (Application - Local storage).
+
+### Tools
+
+See the [[Tools]] article.
+
+## Remapping
 
 It's possible to remap markers to real London. The game map is distorted but if we match bounds and move a few markers we could build an improvised warp mesh that moves other markers so it could be pretty accurate.
 
@@ -213,14 +221,6 @@ Also it looks like at least half of the location markers have to be placed by ha
 
 * Maybe it needs warp "regions" to select and transform group of markers into another shape.
 * There are about 500 location markers (FormID 0x10) on the map, and even more doors.
-
-### Progress Tracker
-
-The map saves your local settings in the local data. You can also export settings in JSON using the "save" link. If it doesn't work for some reason, you can open your browser console and copy the site settings from there (Application - Local storage).
-
-### Tools
-
-See the [[Tools]] article.
 
 ## Community Maps
 
