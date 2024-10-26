@@ -197,10 +197,6 @@ Pipboy map | Actual metro cell view from top
 
 The map saves your local settings in the local data. You can also export settings in JSON using the "save" link. If it doesn't work for some reason, you can open your browser console and copy the site settings from there (Application - Local storage).
 
-### Tools
-
-See the [[Tools]] article.
-
 ## Remapping
 
 It's possible to remap markers to real London. The game map is distorted but if we match bounds and move a few markers we could build an improvised warp mesh that moves other markers so it could be pretty accurate.
@@ -241,6 +237,10 @@ Discord user @fayewyld made a bunch of useful maps. They are kind of large for t
 </details>
 
 Also someone updated an earlier Google map that has the other fallout games to include the FOLON ([Google Maps](https://www.google.com/maps/d/viewer?mid=1GP3QtQFvcDiezEVWJ-VnteAULXs&ll=50.314282430363896%2C-6.951493374725468&z=8)).
+
+### Tools
+
+See the [[Tools]] article.
 
 ## References
 
