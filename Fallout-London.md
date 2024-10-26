@@ -161,7 +161,7 @@ Direct references don't always work, i.e. in the "Chimney Swept" quest (072BA809
 
 #### Don't set the world on fire
 
-There's no marker forthe Vinyl "Don't want to set the world on fire" in Camden. It's a quest reward, you pick up the quest from Audra in Cyberfox ([Reddit](https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map/ltro62v/)). It's probably a scripted respawn for the quest (072B6591, FOLON_LQCamden104) that's started by Audra (072409E3). The Vinyl is 072B6591 and it doesn't appear in REFR items, it's only referred by the script. Adding it to the map could be tricky, but possible.
+There's no marker forthe Vinyl "Don't want to set the world on fire" in Camden. It's a quest reward, you pick up the quest from Audra in Cyberfox ([Reddit](https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map/ltro62v/)). It's probably a scripted respawn for the quest (072B6591, FOLON_LQCamden104) that's started by Audra (072409E3). The Vinyl is 072B6591 and it doesn't appear in REFR items, it's only referred by the script. Adding those items to the map could be tricky.
 
 ### Regions
 
