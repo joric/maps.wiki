@@ -11,7 +11,7 @@ Report issues here: https://github.com/joric/maps/issues
  
 ### Keyboard Shortcuts
 
-* Press <kbd>R</kbd> (or click compass) to reset rotation and toggle 2D/3D mode (map rotates with the right mouse button).
+* Press <kbd>R</kbd> (or click compass) to reset rotation and toggle 2D/3D mode (rotate the map with the right mouse button).
 * Press <kbd>C</kbd> to center, <kbd>W</kbd>, <kbd>A</kbd>, <kbd>S</kbd>, <kbd>D</kbd> to move, <kbd>Q</kbd> and <kbd>E</kbd> to rotate, <kbd>Z</kbd> and <kbd>X</kbd> to change pitch, <kbd>T</kbd> and <kbd>G</kbd> to scale.
 * Press <kbd>1</kbd> ... <kbd>6</kbd> to switch between maps (you don't have to, all markers are available in London).
 * Use arrows <kbd>↑</kbd> and <kbd>↓</kbd> to navigate through the text search results.
