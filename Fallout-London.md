@@ -149,7 +149,7 @@ It only matters for the map makers, check that you name your items accurately.
 
 Sometimes keys have the same ref_id as doors. E.g. "HMS Dredge Key" (072F0C99) and "Door" (0006FF48) have the same ref_id 07284C7A.
 They have the same coordinates, as they are referred by the same REFR entry.
-Probably this is how xEdit handles Key references. The key 072F0C99 is in the XLOC (Lock Data) of the REFR record.
+Looks like this is how xEdit handles Key references. The key 072F0C99 is in the XLOC (Lock Data) of the REFR record.
 Probably I should move keys to the door properties to deduplicate map entries.
 I cannot deduplicate search results because it would lead to unsearcheable items.
 
