@@ -147,13 +147,11 @@ It only matters for the map makers, check that you name your items accurately.
 
 #### Keys
 
-Sometimes keys have the same ref_id as doors. E.g. "HMS Dredge Key" (072F0C99) and "Door" (0006FF48) have the same ref_id 07284C7A.
-They have the same coordinates, as they are referred by the same REFR entry.
-Looks like this is how xEdit handles Key references. The key 072F0C99 is in the XLOC (Lock Data) of the REFR record.
-I cannot deduplicate search results because it would lead to unsearcheable items.
-
-There's only one "HMS Dredge Key" on the map so it's kind of weird. The other one is probably scripted as a quest item.
+Sometimes keys have the same REFR record as their doors. E.g. "HMS Dredge Key" (072F0C99) and "Door" (0006FF48) have the same ref_id 07284C7A.
+They also have the same coordinates, as they are referred by the same REFR entry.
+This is because xEdit puts keys that are referred by the XLOC (Lock Data) of the REFR record to the list of references.
 Latest map version removes XLOC records from the map and moves them to the door inventory.
+There is no spare "HMS Dredge Key" item on the map, it is scripted as quest item (072B4580, "Prison Break").
 
 ### Activators
 
