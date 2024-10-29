@@ -147,7 +147,7 @@ It only matters for the map makers, check that you name your items accurately.
 
 #### Keys
 
-Note that xEdit creates references for the keys mentioned in the XLOC (Lock Data) of the door REFR, so they may appear as a separate marker. It may cause various issues with the Ref ID duplication, E.g. "HMS Dredge Key" (072F0C99) and "Door" (0006FF48) had the same REFR (07284C7A).
+Note that xEdit creates references for the keys mentioned in the XLOC (Lock Data) of the door REFR, so they may appear as a separate marker. It may cause various issues with the Ref ID duplication, E.g. "HMS Dredge Key" (072F0C99) and "Door" (0006FF48) have the same REFR (07284C7A) and same coordinates.
 
 Current map version moves those keys to the door inventory (since [2f12d030](https://github.com/joric/maps/commit/2f12d030a26dcac1a34a028f46d01dc0e61ca6ff)). If there's a separate key item it stays on the map. If there's no key on the map, it's probably in a door inventory along with a quest that spawns it on completion. 
 
