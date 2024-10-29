@@ -145,6 +145,14 @@ Perk&nbsp;Description | Gain +5 Radiation Resistance. | Do +5% damage against Gh
 
 It only matters for the map makers, check that you name your items accurately.
 
+### Keys
+
+Sometimes keys have the same ref_id as doors. This is kind of weird, needs investigating,
+e.g. "HMS Dredge Key" (072F0C99) and "Door" (0006FF48) have the same ref_id 07284C7A.
+I deduplicated the ids in search results but they still both show on the map.
+They have the same coordinates, as they are referred by the same REFR entry.
+Probably this is how xEdit handles Key references. The key 072F0C99 is in the XLOC (Lock Data) of the REFR record.
+
 ### Activators
 
 There are a lot of ACTI (activator) items, such as call boxes, terminals, taxis, etc. There's a taxi system in Westminster:
