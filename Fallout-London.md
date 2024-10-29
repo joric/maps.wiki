@@ -201,6 +201,8 @@ Pipboy map | Actual metro cell view from top
 ---|---
 ![ehad1ubt8vid1](https://github.com/user-attachments/assets/3586014f-68b7-40a1-9d40-f6b5db742031)|![y6m4elct8vid1](https://github.com/user-attachments/assets/59cc45d9-954b-4291-8ed0-0c325c4c8647)
 
+Exported data is accurate, all transformations are done on the client. Basically I just do a bit of 2d rotation relative to the exterior door. It works well with Archie for example. It never scales up for the interior cells, I guess they are just naturally larger than the actual buildings.
+
 ### Progress Tracker
 
 The map saves your local settings in the local data. You can also export settings in JSON using the "save" link. If it doesn't work for some reason, you can open your browser console and copy the site settings from there (Application - Local storage).
