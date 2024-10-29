@@ -153,7 +153,7 @@ Looks like this is how xEdit handles Key references. The key 072F0C99 is in the 
 I cannot deduplicate search results because it would lead to unsearcheable items.
 
 There's only one "HMS Dredge Key" on the map so it's kind of weird. The other one is probably scripted as a quest item.
-I could try moving the keys to the door properties to deduplicate map entries but keys won't show up on the map as markers.
+Latest map version removes XLOC records from the map and moves them to the door inventory.
 
 ### Activators
 
