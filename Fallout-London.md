@@ -149,7 +149,7 @@ It only matters for the map makers, check that you name your items accurately.
 
 Sometimes keys have the same REFR record as their doors. E.g. "HMS Dredge Key" (072F0C99) and "Door" (0006FF48) have the same ref_id 07284C7A.
 They also have the same coordinates, as they are referred by the same REFR entry.
-This is because xEdit puts keys that are referred by the XLOC (Lock Data) of the REFR record to the list of references.
+This is because xEdit puts keys that are referred by the XLOC (Lock Data) to the list of item references.
 There is no spare "HMS Dredge Key" item on the map, it is scripted as quest item (072B4580, "Prison Break").
 Current map version removes XLOC records from the map and moves them to the door inventory (since [2f12d030](https://github.com/joric/maps/commit/2f12d030a26dcac1a34a028f46d01dc0e61ca6ff)).
 
