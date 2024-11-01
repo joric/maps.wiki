@@ -160,8 +160,7 @@ There are a lot of ACTI (activator) items, such as call boxes, terminals, taxis,
 
 ### NPCs
 
-The export script currently collects all NPCs that have 1 or more quests. If NPC is not referenced in a quest it isn't shown on the map.
-Since [7d8c290c](https://github.com/joric/maps/commit/7d8c290c4cefff423adb382b5b1c88c7d0f559e5), all NPCs without a quest use a "walking" icon.
+The export script currently collects all NPCs that have 1 or more quests and all named NPCs. If NPC is not referenced in a quest, it is displayed as a "walking" icon (since [7d8c290c](https://github.com/joric/maps/commit/7d8c290c4cefff423adb382b5b1c88c7d0f559e5)).
 
 ### Quests
 
