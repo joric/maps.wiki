@@ -173,7 +173,7 @@ Direct references don't always work, i.e. in the "Chimney Swept" quest (072BA809
 
 ![image](https://github.com/user-attachments/assets/a2d16fc8-afdd-4eb7-a87f-1f4ae1ccb03e)
 
-You can actually punch the nearest peacock (Mr. Wobbles) to get a feather (works since 1.02).
+You can unequip your weapon in a Pip-Boy and punch the nearest peacock (Mr. Wobbles) to get a feather (works since 1.02).
 
 #### Don't set the world on fire
 
