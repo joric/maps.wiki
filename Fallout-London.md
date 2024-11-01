@@ -180,6 +180,8 @@ There's no marker for Vinyl 0711DD97 ("Don't want to set the world on fire") in 
 * Aliases, Alias #0 - ALUA(Unique actor) - Audra (Form ID 072409E3)
 * VMAD - Script Fragments - Script - Script Data - Properties - MISC:0711DD97 (Vinyl Record)
 
+Currently there is no way to search for those items or find them on the map.
+
 ### Regions
 
 The map regions, like Westminster or Camden on the London map, don't quite line up with the dedicated Westminster or Camden maps - they're unevenly stretched, clipped, and rotated at odd angles. The game doesn't help here since it doesn't draw markers in the regions. However, it's much more convenient to have everything on one map instead of switching between different maps, so I remapped those world areas onto the London map by hand (each region now has its own offset, scale and rotation). This transform is applied after the world transform that is in the worldspace data (WRLD signature).
