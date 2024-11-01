@@ -160,7 +160,7 @@ There are a lot of ACTI (activator) items, such as call boxes, terminals, taxis,
 
 ### NPCs
 
-The export script currently collects all NPCs that have 1 or more quests. If NPC doesn't have a quest it isn't shown on the map.
+The export script currently collects all NPCs that have 1 or more quests. If NPC is not referenced in a quest it isn't shown on the map.
 
 ### Quests
 
