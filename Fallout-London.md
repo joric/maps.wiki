@@ -158,9 +158,13 @@ There are a lot of ACTI (activator) items, such as call boxes, terminals, taxis,
 
 * https://www.reddit.com/r/fallout4london/comments/1f18dkv/theres_working_taxis_in_westminster/
 
+### NPCs
+
+The export script currently collects all NPCs that have 1 or more quests. If NPC doesn't have a quest it isn't shown on the map.
+
 ### Quests
 
-Quests have 'QUST' signature. Usually an item is directly referenced by the quest. The export script collects all NPCs that have 1 or more quests and also collects quests for all currently exported items.
+Quests have 'QUST' signature. Usually an item is directly referenced by the quest. The export script collects all NPCs that have quests and also collects quests for all currently exported items.
 
 #### Chimney Swept
 
