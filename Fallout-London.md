@@ -251,7 +251,7 @@ Also it looks like at least half of the location markers have to be placed by ha
 
 ### Community Maps
 
-Discord user @fayewyld made a bunch of useful maps. They are kind of large for this wiki (4096x4096 pngs), so they are a bit compressed (use context menu to open images in a new tab). You can get original files in Discord (server is [Team FOLON](https://discord.gg/YxX9PxVX5B)). Search for @fayewyld posts for updates. 
+Discord user @fayewyld made a bunch of useful maps. They are kind of large for this wiki (4096x4096 pngs), so they are a bit compressed (use context menu to open images in a new tab). You can get original files in Discord (server is [Team FOLON](https://discord.gg/YxX9PxVX5B)).
 
 <details>
 <summary>Large images (click to expand)</summary>
