@@ -230,7 +230,7 @@ The map saves your local settings in the local data. You can also export setting
 
 ## Remapping
 
-It's possible to remap markers to the real London. The game map is distorted but if we match bounds and move a few markers we could build an improvised warp mesh that moves other markers so it could be pretty accurate.
+It's possible to remap markers to the real London. The game map is distorted but if we match bounds and move a few markers we could build an improvised warp mesh that moves other markers.
 
 * Video: https://youtu.be/v26xYROaxyo
 * Playground: https://joric.github.io/maps/examples/remap/
