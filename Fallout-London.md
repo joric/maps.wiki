@@ -251,7 +251,7 @@ Also it looks like at least half of the location markers have to be placed by ha
 
 ### Community Maps
 
-Discord user @fayewyld made a bunch of useful maps. They are kind of large for this wiki (4096x4096 pngs), so they are a bit compressed (use context menu to open images in a new tab). You can get original files in Discord (server is [Team FOLON](https://discord.gg/YxX9PxVX5B)). Search for @fayewyld posts for updates. There's also a [Google Earth remapping project](https://earth.google.com/earth/d/1F_bsSUlEwrGgzOnrYTBRa3OITGUuyoST?usp=sharing) ([Discord](https://discord.com/channels/471697060589207572/1234891241184038973/1298705444952608819)).
+Discord user @fayewyld made a bunch of useful maps. They are kind of large for this wiki (4096x4096 pngs), so they are a bit compressed (use context menu to open images in a new tab). You can get original files in Discord (server is [Team FOLON](https://discord.gg/YxX9PxVX5B)). Search for @fayewyld posts for updates. 
 
 ![2024-10-23_14_00_09-Google_Earth_Mozilla_Firefox](https://github.com/user-attachments/assets/99715ccb-5298-4021-b0d1-c2ce904d8b16)
 <br>_Camelot's one of the ones I managed to hard confirm! It's the Royal Ballet School/White Lodge in the center of Richmond Park._
@@ -269,6 +269,8 @@ Discord user @fayewyld made a bunch of useful maps. They are kind of large for t
 <br>_Camden map comparison_ ([Discord](https://discord.com/channels/471697060589207572/1234891241184038973/1292498524252012716))
 
 </details>
+
+There's also a [Google Earth remapping project](https://earth.google.com/earth/d/1F_bsSUlEwrGgzOnrYTBRa3OITGUuyoST?usp=sharing) ([Discord](https://discord.com/channels/471697060589207572/1234891241184038973/1298705444952608819)).
 
 Also someone updated an earlier Google map that has the other fallout games to include the FOLON ([Google Maps](https://www.google.com/maps/d/viewer?mid=1GP3QtQFvcDiezEVWJ-VnteAULXs&ll=50.314282430363896%2C-6.951493374725468&z=8)).
 
