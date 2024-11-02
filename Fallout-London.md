@@ -151,7 +151,7 @@ Note that xEdit creates references for the keys mentioned in the XLOC (Lock Data
 The map scans game items and collects all REFR records for the items, so the door and the key may appear as two separate markers at the same coordinates.
 It may cause various issues with the Ref ID duplication, E.g. "HMS Dredge Key" (072F0C99) and "Door" (0006FF48) have the same REFR (07284C7A).
 
-The export script moves those keys to the door inventory (since [2f12d030](https://github.com/joric/maps/commit/2f12d030a26dcac1a34a028f46d01dc0e61ca6ff)). If there's a separate key item (not an XLOC one), it stays on the map. If there's no key on the map, it's probably in a door inventory along with a quest that spawns a key. 
+To resolve that, the export script moves referenced keys to the door inventory (since [2f12d030](https://github.com/joric/maps/commit/2f12d030a26dcac1a34a028f46d01dc0e61ca6ff)). If there's a separate key item (not an XLOC one), it stays on the map. If there's no key on the map, it's probably in a door inventory along with a quest that spawns a key. 
 
 #### Vinyls
 
