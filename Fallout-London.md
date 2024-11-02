@@ -267,7 +267,7 @@ Discord user @fayewyld made a bunch of useful maps. They are kind of large for t
 
 </details>
 
-There's also a [Google Earth remapping project](https://earth.google.com/earth/d/1F_bsSUlEwrGgzOnrYTBRa3OITGUuyoST?usp=sharing) ([Discord](https://discord.com/channels/471697060589207572/1234891241184038973/1298705444952608819)).
+There's also a Google Earth remapping project ([Google Maps](https://earth.google.com/earth/d/1F_bsSUlEwrGgzOnrYTBRa3OITGUuyoST?usp=sharing)) ([Discord](https://discord.com/channels/471697060589207572/1234891241184038973/1298705444952608819)).
 
 ![2024-10-23_14_00_09-Google_Earth_Mozilla_Firefox](https://github.com/user-attachments/assets/99715ccb-5298-4021-b0d1-c2ce904d8b16)
 <br>_Camelot's one of the ones I managed to hard confirm! It's the Royal Ballet School/White Lodge in the center of Richmond Park._
