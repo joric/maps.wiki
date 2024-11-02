@@ -154,8 +154,6 @@ The export script moves those keys to the door inventory (since [2f12d030](https
 
 #### Vinyls
 
-#### Don't set the world on fire
-
 There's no marker for Vinyl 0711DD97 ("Don't want to set the world on fire") in Camden. It's a quest reward, you pick up the quest from Audra (072409E3) in Cyberfox ([Reddit](https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map/ltro62v/)). It doesn't appear in REFR items, looks like its respawn is completely scripted. Tracing from QUST 072B6591 in xEdit:
 
 * Objective #3 - Check on Audra - QSTA (Target) - Alias 000 (Audra)
