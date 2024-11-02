@@ -254,7 +254,7 @@ Discord user @fayewyld made a bunch of useful maps. They are kind of large for t
 <br>_Camelot's one of the ones I managed to hard confirm! It's the Royal Ballet School/White Lodge in the center of Richmond Park._
 
 <details>
-<summary>More images (click to expand)</summary>
+<summary>Large images (click to expand)</summary>
 
 ![SPOILER_Game_Map_With_Markings_v16_PNG](https://github.com/user-attachments/assets/5153bd87-b62e-4ce8-bdb9-9d9fab4214ec)
 <br>_Game map with markings v16_ ([Discord](https://discord.com/channels/471697060589207572/1234891241184038973/1298470556420804628))
