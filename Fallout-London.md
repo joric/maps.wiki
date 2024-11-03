@@ -185,9 +185,7 @@ If we look in the Oil (001BF732) references, there is no QUST but there is an IN
 
 ![image](https://github.com/user-attachments/assets/a2d16fc8-afdd-4eb7-a87f-1f4ae1ccb03e)
 
-
-
-Note in quest popups on the map you can middle-click to go to its [fallout wiki](https://fallout.wiki) page (same for inventory items).
+Note in item popups on the map you can middle-click on a quest to go to its [fallout wiki](https://fallout.wiki) page (same for inventory items).
 
 ### Regions
 
