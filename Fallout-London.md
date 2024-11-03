@@ -16,7 +16,7 @@ Report issues here: https://github.com/joric/maps/issues
 * Press <kbd>1</kbd> ... <kbd>6</kbd> to switch between maps (you don't have to, all markers are available in London).
 * Use arrows <kbd>↑</kbd> and <kbd>↓</kbd> to navigate through the text search results.
 
-Note in item popups on the map you can middle-click on a quest to go to its wiki page (same for inventory items).
+Note in marker popups you can middle-click on a quest or an inventory item to go to its wiki page.
 
 ## The Game
 
