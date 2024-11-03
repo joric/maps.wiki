@@ -188,7 +188,7 @@ If we look in the Oil (001BF732) references, there is no QUST but there is an IN
 
 You can unequip your weapon in a Pip-Boy and punch the nearest peacock (Mr. Wobbles) to get a feather.
 
-Note in quest popups on the map you can middle-click to go to [fallout wiki](https://fallout.wiki) page (same for inventory items).
+Note in quest popups on the map you can middle-click to go to its [fallout wiki](https://fallout.wiki) page (same for inventory items).
 
 ### Regions
 
