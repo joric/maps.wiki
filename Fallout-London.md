@@ -10,7 +10,8 @@ Report issues here: https://github.com/joric/maps/issues
 ## The Map
 
 * In marker popups you can middle click directly on a quest or on an inventory item to go to its [Fallout Wiki](https://fallout.wiki) page.
-* You can backlink to items using a name or any property, e.g. https://joric.github.io/maps/fallout-london/#2DA509.
+* You can backlink to items using a name or any property, e.g. https://joric.github.io/maps/fallout-london/#2DA509 (click chain icon).
+* You can backlink to search results as: https://joric.github.io/maps/fallout-london/#search/dan%20rage (click on "XX search results").
  
 ### Keyboard Shortcuts
 
