@@ -9,7 +9,7 @@ Report issues here: https://github.com/joric/maps/issues
 
 ## The Map
 
-* Note in marker popups you can middle click on a quest or an inventory item to go to its [Fallout Wiki](https://fallout.wiki) page.
+* Note in marker popups you can middle click on a quest or on an inventory item to go to its [Fallout Wiki](https://fallout.wiki) page.
  
 ### Keyboard Shortcuts
 
