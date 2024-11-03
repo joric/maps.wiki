@@ -16,6 +16,8 @@ Report issues here: https://github.com/joric/maps/issues
 * Press <kbd>1</kbd> ... <kbd>6</kbd> to switch between maps (you don't have to, all markers are available in London).
 * Use arrows <kbd>↑</kbd> and <kbd>↓</kbd> to navigate through the text search results.
 
+Note in item popups on the map you can middle-click on a quest to go to its wiki page (same for inventory items).
+
 ## The Game
 
 ### Console Commands
@@ -186,8 +188,6 @@ If we look in the Oil (001BF732) references, there is no QUST but there is an IN
 ![image](https://github.com/user-attachments/assets/a2d16fc8-afdd-4eb7-a87f-1f4ae1ccb03e)
 
 Processing all those references could be tricky and the map doesn't currently handle or display these relations.
-
-Note in item popups on the map you can middle-click on a quest to go to its wiki page (same for inventory items).
 
 ### Regions
 
