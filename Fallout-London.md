@@ -10,7 +10,7 @@ Report issues here: https://github.com/joric/maps/issues
 ## The Map
 
 * In marker popups you can middle click directly on a quest or on an inventory item to go to its [Fallout Wiki](https://fallout.wiki) page.
-* All items have their own unique URL, e.g. https://joric.github.io/maps/fallout-london/#2DA509 (also try item name or full id).
+* All items have their own unique URL, e.g. https://joric.github.io/maps/fallout-london/#2DA509.
  
 ### Keyboard Shortcuts
 
