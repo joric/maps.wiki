@@ -159,8 +159,8 @@ To resolve that, the export script moves referenced keys to the door inventory (
 
 There's no marker for Vinyl 0711DD97 ("Don't want to set the world on fire") in Camden. It's a quest reward, you pick up the quest from Audra (072409E3) in Cyberfox ([Reddit](https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map/ltro62v/)). It doesn't appear in REFR items, looks like its respawn is completely scripted:
 
-* QUST 072B6591 - Objective #3 - Check on Audra - QSTA (Target) - Alias 000 (Audra)
-* Aliases, Alias #0 - ALUA(Unique actor) - Audra (Form ID 072409E3)
+* QUST:072B6591 - Objective #3 (Check on Audra) - QSTA (Target) - Alias 000 (Audra)
+* Aliases - Alias #0 - ALUA (Unique actor) - Audra (072409E3)
 * VMAD - Script Fragments - Script - Script Data - Properties - MISC:0711DD97 (Vinyl Record)
 
 Currently there is no way to place scripted items on the map. They are not in the NPCs inventory either.
