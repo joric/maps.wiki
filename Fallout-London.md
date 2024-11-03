@@ -147,7 +147,7 @@ Perk&nbsp;Description | Gain +5 Radiation Resistance. | Do +5% damage against Gh
 
 It only matters for the map makers, check that you name your items accurately.
 
-You can build your own magazine rack and fill it with magazines ([Reddit](https://www.reddit.com/r/Fallout/comments/3sno4q/you_can_build_your_own_magazine_rack_and_fill_it/)).
+You can build your own magazine rack (Furniture - Shelves - Magazine Rack) and fill it with magazines ([Reddit](https://www.reddit.com/r/Fallout/comments/3sno4q/you_can_build_your_own_magazine_rack_and_fill_it/)).
 
 #### Keys
 
