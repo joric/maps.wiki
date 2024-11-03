@@ -163,7 +163,7 @@ There's no marker for Vinyl 0711DD97 ("Don't want to set the world on fire") in 
 * Aliases, Alias #0 - ALUA(Unique actor) - Audra (Form ID 072409E3)
 * VMAD - Script Fragments - Script - Script Data - Properties - MISC:0711DD97 (Vinyl Record)
 
-Currently there is no way to find scripted items on the map. They are not in the NPCs inventory either.
+Currently there is no way to place scripted items on the map. They are not in the NPCs inventory either.
 
 ### Activators
 
