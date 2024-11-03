@@ -181,9 +181,11 @@ it is displayed as a "walking" icon (since [7d8c290c](https://github.com/joric/m
 Quests have 'QUST' signature. Usually an item is directly referenced by the quest. The export script collects all NPCs that have quests and also collects quests for all currently exported items, using references provided by xEdit.
 
 Direct references don't always work, i.e. in the "Chimney Swept" quest (072BA809) we need either a Peacock Feather (072EE8BA) that has direct reference, or a particular type of Oil. You can unequip your weapon in a Pip-Boy and punch the nearest peacock (Mr. Wobbles) to get a feather.
-If we look in the Oil (001BF732) references, there is no QUST but there is an INFO record (072EE89A), that has a bunch "IF" statements for oil items and a Dialog field referring to DIAL (072EE80B) that finally refers to QUST. Processing all those references could be tricky. A screenshot of the INFO entry (072EE89A) from xEdit:
+If we look in the Oil (001BF732) references, there is no QUST but there is an INFO record (072EE89A), that has a bunch "IF" statements for oil items and a Dialog field referring to DIAL (072EE80B) that finally refers to QUST. A screenshot of the INFO entry (072EE89A) from xEdit:
 
 ![image](https://github.com/user-attachments/assets/a2d16fc8-afdd-4eb7-a87f-1f4ae1ccb03e)
+
+Processing all those references could be tricky and the map doesn't currently handle or display these relations.
 
 Note in item popups on the map you can middle-click on a quest to go to its wiki page (same for inventory items).
 
