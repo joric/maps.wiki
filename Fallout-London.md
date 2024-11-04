@@ -14,7 +14,7 @@ Report issues here: https://github.com/joric/maps/issues
 * You can link by search term with underscores/spaces: https://joric.github.io/maps/fallout-london/#Arthur_Mountbatten
 * Alternatively, you can use any part of the ID (072C1EDC, 2C1EDC): https://joric.github.io/maps/fallout-london/#2C1EDC
 * You can link to search results (click "search results" to copy): https://joric.github.io/maps/fallout-london/#search/Arthur
-* In marker popups you can middle click directly on a quest or on an inventory item to go to its [Fallout Wiki](https://fallout.wiki) page
+* In marker popups you can middle click directly on a quest or on an inventory item to go to its [Fallout Wiki](https://fallout.wiki) page.
  
 ### Keyboard Shortcuts
 
