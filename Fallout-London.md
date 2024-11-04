@@ -9,7 +9,7 @@ Report issues here: https://github.com/joric/maps/issues
 
 ## The Map
 
-### Links
+### Linking
 
 * Item backlink: https://joric.github.io/maps/fallout-london/#Arthur or https://joric.github.io/maps/fallout-london/#1C0AF5
 * Search backlink: (click on "search results" to copy URL): https://joric.github.io/maps/fallout-london/#search/Arthur
