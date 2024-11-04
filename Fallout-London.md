@@ -153,7 +153,7 @@ It only matters for the map makers, check that you name your items accurately.
 
 You can build your own magazine rack (Furniture - Shelves - Magazine Rack) and fill it with magazines ([Reddit](https://www.reddit.com/r/Fallout/comments/3sno4q/you_can_build_your_own_magazine_rack_and_fill_it/)).
 
-**Upd.** Apparently there's a mod that shows editor id numbering (PerkMagAstoundinglyAwesomeTales10) on hover instead of a perk name (Dan Rage 5, Gain +5 Poison Resistance) ([Reddit](https://www.reddit.com/r/fallout4london/comments/1eu40xb/another_day_another_search_for_magazines/lvbo0bu/)). The magazine form id is 0016969E.
+**Upd.** Apparently there's a mod that shows editor id numbering (PerkMagAstoundinglyAwesomeTales10) on hover instead of a perk name (Dan Rage 5, Gain +5 Poison Resistance) ([Reddit](https://www.reddit.com/r/fallout4london/comments/1eu40xb/another_day_another_search_for_magazines/lvbo0bu/)). 
 
 Modded | Vanilla
 ---|---
@@ -161,6 +161,7 @@ Modded | Vanilla
 
 
 This is obviously wrong. Editor ID (PerkMagAstoundinglyAwesomeTales10) cannot be used as an issue number (even in the original Fallout 4).
+(The magazine Form ID is 0016969E.)
 
 ![image](https://github.com/user-attachments/assets/cf5665a9-df48-4055-b090-db53f5f6924f)
 
