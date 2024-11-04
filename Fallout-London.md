@@ -155,7 +155,7 @@ You can build your own magazine rack (Furniture - Shelves - Magazine Rack) and f
 
 **Upd.** Apparently there's a mod that shows editor id numbering (PerkMagAstoundinglyAwesomeTales10) on hover instead of a perk name (Dan Rage 5, Gain +5 Poison Resistance) ([Reddit](https://www.reddit.com/r/fallout4london/comments/1eu40xb/another_day_another_search_for_magazines/lvbo0bu/)). The magazine Form ID is 0016969E. 
 
-Modded | Vanilla
+Modded Game | Vanilla Game (1.02)
 ---|---
 ![PerkMagAwesomeTales10](https://github.com/user-attachments/assets/28ebe7f0-70cd-45e0-9315-7ba39fd84e0f)|![vanilla](https://github.com/user-attachments/assets/6090711a-c700-4260-bb2b-b96436722180)
 
