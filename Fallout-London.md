@@ -255,7 +255,7 @@ Also it looks like at least half of the location markers have to be placed by ha
 * Maybe it needs warp "regions" to select and transform group of markers into another shape.
 * There are about 500 location markers (FormID 0x10) on the map, and even more doors.
 
-### Community Maps
+## Community Maps
 
 Discord user @fayewyld made a bunch of useful maps. They are kind of large for this wiki (4096x4096 pngs), so they are a bit compressed (use context menu to open images in a new tab). You can get original files in Discord (server is [Team FOLON](https://discord.gg/YxX9PxVX5B)).
 
