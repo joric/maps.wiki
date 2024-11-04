@@ -160,7 +160,7 @@ Modded | Vanilla
 ![PerkMagAwesomeTales10](https://github.com/user-attachments/assets/28ebe7f0-70cd-45e0-9315-7ba39fd84e0f)|![vanilla](https://github.com/user-attachments/assets/6090711a-c700-4260-bb2b-b96436722180)
 
 
-This is obviously wrong. Editor ID numbering cannot be used as an issue number (even in the original Fallout 4).
+This is obviously wrong. Editor ID cannot be used as an issue number (even in the original Fallout 4).
 
 ![image](https://github.com/user-attachments/assets/cf5665a9-df48-4055-b090-db53f5f6924f)
 
