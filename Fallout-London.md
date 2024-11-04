@@ -155,7 +155,10 @@ You can build your own magazine rack (Furniture - Shelves - Magazine Rack) and f
 
 **Upd.** Apparently there's a mod that shows editor id numbering on hover (0016969E, PerkMagAstoundinglyAwesomeTales10) instead of a perk name (Dan Rage 5, Gain +5 Poison Resistance) ([Reddit](https://www.reddit.com/r/fallout4london/comments/1eu40xb/another_day_another_search_for_magazines/lvbo0bu/)). 
 
+Modded | Vanilla
+---|---
 ![PerkMagAwesomeTales10](https://github.com/user-attachments/assets/28ebe7f0-70cd-45e0-9315-7ba39fd84e0f)
+|![image](https://github.com/user-attachments/assets/c3ef762e-9188-4719-a94f-4df99294789b)
 
 This is obviously wrong. Editor ID numbering cannot be used as an issue number (even in the original Fallout 4).
 
