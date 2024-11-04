@@ -36,6 +36,7 @@ Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd> in the ga
 * Use `tcl` for noclip. If it stops working, deselect the item (click empty space or type `prid` to reset target).
 * It's possible to fly with `tfc`, and `tfc 1` additionally freezes all animations, useful for screenshots. Esc to quit.
 * To find item by name, use `help "<substring>" 0`, that will show all the info that you can get from the text search.
+* To advance in the game use `player.setlevel <number>`. Then you can add perks (e.g. Hacker) in the Pip-Boy menu.
 * Use `tmm 1` to open all markers on the game map.
 
 ### Mods
