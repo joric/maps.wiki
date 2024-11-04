@@ -8,13 +8,6 @@ The map was updated to Fallout London 1.02 (2024-10-18).
 Report issues here: https://github.com/joric/maps/issues
 
 ## The Map
-
-### Linking
-
-* You can link by search term with underscores/spaces: https://joric.github.io/maps/fallout-london/#Arthur_Mountbatten
-* Alternatively, you can use any part of the ID (072C1EDC, 2C1EDC): https://joric.github.io/maps/fallout-london/#2C1EDC
-* You can link to search results (click "search results" to copy): https://joric.github.io/maps/fallout-london/#search/Arthur
-* In marker popups you can middle click directly on a quest or on an inventory item to go to its [Fallout Wiki](https://fallout.wiki) page.
  
 ### Keyboard Shortcuts
 
@@ -22,6 +15,13 @@ Report issues here: https://github.com/joric/maps/issues
 * Press <kbd>C</kbd> to center, <kbd>W</kbd>, <kbd>A</kbd>, <kbd>S</kbd>, <kbd>D</kbd> to move, <kbd>Q</kbd> and <kbd>E</kbd> to rotate, <kbd>Z</kbd> and <kbd>X</kbd> to change pitch, <kbd>T</kbd> and <kbd>G</kbd> to scale.
 * Press <kbd>1</kbd> ... <kbd>6</kbd> to switch between maps (you don't have to, all markers are available in London).
 * Use arrows <kbd>↑</kbd> and <kbd>↓</kbd> to navigate through the text search results.
+
+### Linking
+
+* You can link by search term with underscores/spaces: https://joric.github.io/maps/fallout-london/#Arthur_Mountbatten
+* Alternatively, you can use any part of the ID (072C1EDC, 2C1EDC): https://joric.github.io/maps/fallout-london/#2C1EDC
+* You can link to search results (click "search results" to copy): https://joric.github.io/maps/fallout-london/#search/Arthur
+* In marker popups you can middle click directly on a quest or on an inventory item to go to its [Fallout Wiki](https://fallout.wiki) page.
 
 ## The Game
 
