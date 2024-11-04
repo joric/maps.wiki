@@ -9,7 +9,7 @@ Report issues here: https://github.com/joric/maps/issues
 
 ## The Map
 
-* You can backlink by title (both underscores and spaces): https://joric.github.io/maps/fallout-london/#Arthur_Mountbatten
+* You can backlink by title (with underscores or spaces): https://joric.github.io/maps/fallout-london/#Arthur_Mountbatten
 * You can also use reference or form ID (load order prefix is optional): https://joric.github.io/maps/fallout-london/#2C1EDC
 * You can link to search results (click "search results" to copy): https://joric.github.io/maps/fallout-london/#search/Arthur
 * In the marker popups you can middle click directly on a quest or on the inventory item to go to its [Fallout Wiki](https://fallout.wiki) page.
