@@ -1,4 +1,4 @@
-The map was updated to Fallout London 1.02 (2024-10-18). There are currently 6626 markers on the map.
+The map was updated to Fallout London 1.02 (2024-10-18).
 
 * Live map: https://joric.github.io/maps/fallout-london/
 * GitHub repository: https://github.com/joric/maps/
