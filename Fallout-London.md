@@ -147,9 +147,7 @@ Perk ID | 00169698 | 00169696
 Perk Name | Dan Rage 10 | Dan Rage 13 
 Perk&nbsp;Description | Gain +5 Radiation Resistance. | Do +5% damage against Ghouls.
 
-You can build your own magazine rack (Furniture - Shelves - Magazine Rack) and fill it with magazines ([Reddit](https://www.reddit.com/r/Fallout/comments/3sno4q/you_can_build_your_own_magazine_rack_and_fill_it/)).
-
-**Upd.** Apparently there's an UI mod (such as [DEF_UI](https://www.nexusmods.com/fallout4/mods/10654)) that shows Editor ID numeration (PerkMagAstoundinglyAwesomeTales10) on hover instead of a perk name (Dan Rage 5, Gain +5 Poison Resistance) ([Reddit](https://www.reddit.com/r/fallout4london/comments/1eu40xb/another_day_another_search_for_magazines/lvbo0bu/)).
+Apparently there's an UI mod (such as [DEF_UI](https://www.nexusmods.com/fallout4/mods/10654)) that shows Editor ID numeration (PerkMagAstoundinglyAwesomeTales10) on hover instead of a perk name (Dan Rage 5, Gain +5 Poison Resistance) ([Reddit](https://www.reddit.com/r/fallout4london/comments/1eu40xb/another_day_another_search_for_magazines/lvbo0bu/)).
 
 Vanilla Game (1.02) | Modded Game (UI Mod)
 ---|---
@@ -159,6 +157,8 @@ Vanilla Game (1.02) | Modded Game (UI Mod)
 Editor ID cannot be used as an issue number (even in the original Fallout 4), this is obviously wrong (the Form ID is 0016969E):
 
 ![image](https://github.com/user-attachments/assets/cf5665a9-df48-4055-b090-db53f5f6924f)
+
+You can build your own magazine rack (Furniture - Shelves - Magazine Rack) and fill it with magazines ([Reddit](https://www.reddit.com/r/Fallout/comments/3sno4q/you_can_build_your_own_magazine_rack_and_fill_it/)).
 
 #### Keys
 
