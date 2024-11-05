@@ -149,7 +149,7 @@ Perk&nbsp;Description | Gain +5 Radiation Resistance. | Do +5% damage against Gh
 
 You can build your own magazine rack (Furniture - Shelves - Magazine Rack) and fill it with magazines ([Reddit](https://www.reddit.com/r/Fallout/comments/3sno4q/you_can_build_your_own_magazine_rack_and_fill_it/)).
 
-**Upd.** Apparently there's an UI mod (such as HUD++, DEF_HUD, MyHUD, PleasantUI, Better Mod Descriptions) that shows Editor ID numeration (PerkMagAstoundinglyAwesomeTales10) on hover instead of a perk name (Dan Rage 5, Gain +5 Poison Resistance) ([Reddit](https://www.reddit.com/r/fallout4london/comments/1eu40xb/another_day_another_search_for_magazines/lvbo0bu/)).
+**Upd.** Apparently there's an UI mod (such as HUD++, DEF_HUD, MyHUD, Better Mod Descriptions) that shows Editor ID numeration (PerkMagAstoundinglyAwesomeTales10) on hover instead of a perk name (Dan Rage 5, Gain +5 Poison Resistance) ([Reddit](https://www.reddit.com/r/fallout4london/comments/1eu40xb/another_day_another_search_for_magazines/lvbo0bu/)).
 
 Modded Game (UI Mod) | Vanilla Game (1.02)
 ---|---
