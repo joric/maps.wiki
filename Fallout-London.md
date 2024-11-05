@@ -158,7 +158,7 @@ Editor ID cannot be used as an issue number (even in the original Fallout 4), it
 
 ![image](https://github.com/user-attachments/assets/cf5665a9-df48-4055-b090-db53f5f6924f)
 
-You can build your own magazine rack (Furniture - Shelves - Magazine Rack) and fill it with magazines ([Reddit](https://www.reddit.com/r/Fallout/comments/3sno4q/you_can_build_your_own_magazine_rack_and_fill_it/)).
+You can build your own magazine rack (Furniture - Shelves - Magazine Rack) to try ([Reddit](https://www.reddit.com/r/Fallout/comments/3sno4q/you_can_build_your_own_magazine_rack_and_fill_it/)).
 
 #### Keys
 
