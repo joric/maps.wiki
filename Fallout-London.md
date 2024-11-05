@@ -10,7 +10,7 @@ The map was updated to Fallout London 1.02 (2024-10-18).
 * Link by name (you can use underscores and/or spaces): https://joric.github.io/maps/fallout-london/#Arthur_Mountbatten
 * You can also use reference or form ID (load order prefix is optional): https://joric.github.io/maps/fallout-london/#2C1EDC
 * You can link to search results (click "search results" to copy): https://joric.github.io/maps/fallout-london/#search/Arthur
-* Note that in the marker popup you can middle-click on a quest or on the inventory item to go to its [Fallout Wiki](https://fallout.wiki) page.
+* In the marker popup you can middle-click on a quest or on the inventory item to go directly to its [Fallout Wiki](https://fallout.wiki) page.
  
 ### Keyboard Shortcuts
 
