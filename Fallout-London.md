@@ -7,7 +7,7 @@ The map was updated to Fallout London 1.02 (2024-10-18). There are currently 640
 
 ## The Map
 
-* Link back by name (both underscores and spaces are okay): https://joric.github.io/maps/fallout-london/#Arthur_Mountbatten
+* Link back by name (underscores and/or spaces are fine): https://joric.github.io/maps/fallout-london/#Arthur_Mountbatten
 * You can also use reference or form ID (load order prefix is optional): https://joric.github.io/maps/fallout-london/#2C1EDC
 * You can link to search results (click "search results" to copy): https://joric.github.io/maps/fallout-london/#search/Arthur
 * In the marker popup you can middle-click directly on a quest or on the inventory item to go to its [Fallout Wiki](https://fallout.wiki) page.
