@@ -299,4 +299,5 @@ See the [[Tools]] article.
 ## References
 
 * https://en.uesp.net/wiki/Skyrim_Mod:Mod_File_Format (Bethesda file format documentation)
-* Joric's Supraland Wiki: https://github.com/joric/supraland/wiki
+* https://tes5edit.github.io/docs/13-Scripting-Functions.html (xEdit scripting documentation)
+* https://github.com/joric/supraland/wiki (Joric's Supraland Wiki)
