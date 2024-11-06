@@ -170,6 +170,8 @@ E.g. "HMS Dredge Key" (072F0C99) and "Door" (0006FF48) have the same REFR (07284
 
 To resolve that, the export script moves referenced keys to the door inventory (since [2f12d030](https://github.com/joric/maps/commit/2f12d030a26dcac1a34a028f46d01dc0e61ca6ff)). If there's a separate key item (not an XLOC one), it stays on the map. If there's no key on the map, it's probably in a door inventory and spawned in a quest. 
 
+Latest version also adds locked doors that require keys but have no teleport properties, basically gates (since [1358f1d1](https://github.com/joric/maps/commit/1358f1d1428a323f610da5d75beae66f318daf10)).
+
 #### Vinyls
 
 There's no marker for Vinyl 0711DD97 ("Don't want to set the world on fire") in Camden. It's a quest reward, you pick up the quest from Audra (072409E3) in Cyberfox ([Reddit](https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map/ltro62v/)). It doesn't appear in REFR items, looks like its respawn is completely scripted:
