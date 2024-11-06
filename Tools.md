@@ -57,7 +57,7 @@ A patcher pipeline framework and GUI for Mutagen
 
 #### Spriggit
 
-The author of Mutagen started [Spriggit](https://mutagen-modding.github.io/Spriggit/) some time ago. Basically it exports EVERYTHING from esm into readable Yaml or Json files, and allows syncing to git (it's about 2 gb or JSON or 600M of YAML). There was an issue with Fallout London that is now fixed, see [#84](https://github.com/Mutagen-Modding/Spriggit/issues/84).
+The author of Mutagen started [Spriggit](https://mutagen-modding.github.io/Spriggit/) some time ago. Basically it exports EVERYTHING from esm into readable Yaml or Json files, and allows syncing to git (it's about 2 gb or JSON files or 600M of YAML files). There was an issue with Fallout London that is now fixed, see [#84](https://github.com/Mutagen-Modding/Spriggit/issues/84).
 
 * https://github.com/Mutagen-Modding/Spriggit
 
