@@ -154,7 +154,7 @@ Vanilla Game (1.02) | Modded Game (UI Mod)
 ![vanilla](https://github.com/user-attachments/assets/6090711a-c700-4260-bb2b-b96436722180)|![PerkMagAwesomeTales10](https://github.com/user-attachments/assets/28ebe7f0-70cd-45e0-9315-7ba39fd84e0f)
 
 
-Editor ID cannot be used as an issue number (even in the original Fallout 4), it's wrong (see perk 00169695 in xEdit):
+Editor ID cannot be used as an issue number (even in the original Fallout 4), it's internal (see perk 00169695 in xEdit):
 
 ![image](https://github.com/user-attachments/assets/cf5665a9-df48-4055-b090-db53f5f6924f)
 
