@@ -168,7 +168,7 @@ E.g. "HMS Dredge Key" (072F0C99) and "Door" (0006FF48) have the same REFR (07284
 
 To resolve that, the export script moves referenced keys to the door inventory (since [2f12d030](https://github.com/joric/maps/commit/2f12d030a26dcac1a34a028f46d01dc0e61ca6ff)). If there's a separate key item (not an XLOC one), it stays on the map. If there's no key on the map, it's probably in a door inventory and spawned in a quest. 
 
-Latest version also adds locked doors that require keys but have no teleport properties, basically gates (since [1358f1d1](https://github.com/joric/maps/commit/1358f1d1428a323f610da5d75beae66f318daf10)).
+Latest version also adds locked doors that require keys but have no teleport (XTEL) properties, basically gates (since [1358f1d1](https://github.com/joric/maps/commit/1358f1d1428a323f610da5d75beae66f318daf10)).
 
 #### Vinyls
 
