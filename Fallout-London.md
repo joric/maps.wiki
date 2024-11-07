@@ -200,9 +200,8 @@ If we look in the Oil (001BF732) references, there is no QUST but there is an IN
 
 ![image](https://github.com/user-attachments/assets/a2d16fc8-afdd-4eb7-a87f-1f4ae1ccb03e)
 
-Processing all those references could be tricky.
-
-The map adds related quests to the item popup, e.g. "Jail Key" is a fragment of "L'appel du Vide" quest (since [8b3c5d2e](https://github.com/joric/maps/commit/8b3c5d2eb8265dd857bb1c5a3eae2b3a254656e7)).
+Processing all those references could be tricky. The map collects script "fragments" that refer to quest items
+and adds related quests to the item popup, e.g. "Jail Key" is a fragment of "L'appel du Vide" quest (since [8b3c5d2e](https://github.com/joric/maps/commit/8b3c5d2eb8265dd857bb1c5a3eae2b3a254656e7)).
 
 ### Regions
 
