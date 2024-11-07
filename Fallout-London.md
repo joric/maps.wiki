@@ -2,7 +2,6 @@ The map was updated to Fallout London 1.02 (2024-10-18).
 
 * Live map: https://joric.github.io/maps/fallout-london/
 * GitHub repository: https://github.com/joric/maps/
-* Reddit: https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map
 * Report issues here: https://github.com/joric/maps/issues
 
 ## The Map
@@ -298,6 +297,7 @@ See the [[Tools]] article.
 
 ## References
 
+* Reddit: https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map
 * https://en.uesp.net/wiki/Skyrim_Mod:Mod_File_Format (Bethesda file format documentation)
 * https://tes5edit.github.io/docs/13-Scripting-Functions.html (xEdit scripting documentation)
 * https://github.com/joric/supraland/wiki (Joric's Supraland Wiki)
