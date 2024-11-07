@@ -179,6 +179,7 @@ There's no marker for Vinyl 0711DD97 ("Don't want to set the world on fire") in 
 * VMAD - Script Fragments - Script - Script Data - Properties - MISC:0711DD97 (Vinyl Record)
 
 Currently there is no way to place scripted items on the map. They are not in the NPCs inventory either.
+The latest update shows scripted items as "fragments" in the end of the quest objectives list.
 
 ### Activators
 
