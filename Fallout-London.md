@@ -253,7 +253,7 @@ It's very hard to remap markers to the real London. The game map is distorted bu
 
 [![](http://img.youtube.com/vi/v26xYROaxyo/hqdefault.jpg)](https://youtu.be/v26xYROaxyo)
 
-Remapping is not easy. London is really warped after the nuclear war. E.g. compare Biggin Hill Airport and Bromley Police Station locations in the game and [on the real map](https://maps.app.goo.gl/WVdkzpDFo3jLQsTg8). Though, police stations tend to move.
+London is really warped after the nuclear war. E.g. compare Biggin Hill Airport and Bromley Police Station locations in the game and [on the real map](https://maps.app.goo.gl/WVdkzpDFo3jLQsTg8). Though, police stations tend to move.
 
 * It's also tough to place "pindars" (British for military bunkers) on the map, most of them are secret.
 * Game distances don't really make a lot of sense, you can actually get anywhere on foot.
