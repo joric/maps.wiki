@@ -2,7 +2,7 @@ This article is about modding and extraction tools for game engines such as Crea
 
 ## Creation Engine
 
-Tools for Creation Engine used in Bethesda games.
+Tools for Creation Engine used in Bethesda games (Skyrim, Fallout 4, Fallout London).
 
 ### xEdit
 
