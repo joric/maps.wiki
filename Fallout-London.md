@@ -204,8 +204,9 @@ If we look in the Oil (001BF732) references, there is no QUST but there is an IN
 Processing all those references could be tricky. The map collects script "fragments" that refer to quest items
 and adds related quests to the item popup, e.g. "Jail Key" is a fragment of "L'appel du Vide" quest (since [8b3c5d2e](https://github.com/joric/maps/commit/8b3c5d2eb8265dd857bb1c5a3eae2b3a254656e7)).
 
-In "Lay of the land" (QUST 0729B7E4) the main issue is that quest depends on Smythe's Calling Card ([0729B95C](https://joric.github.io/maps/fallout-london/#0729B95C)) that falls through the grating
-die to physics glitch. Looking for the quest name in search reveals the card and helps to figure out what we need to continue the quest ([Reddit](https://www.reddit.com/r/fallout4london/comments/1eczz5e/lay_of_the_land_quest_how_do_i_explore_the_crash/)).
+In "Lay of the land" (QUST 0729B7E4) the main issue is that quest depends on Smythe's Calling Card ([0729B95C](https://joric.github.io/maps/fallout-london/#0729B95C)) that falls through the grating die to physics glitch.
+Reading the card sets quest stage to 40 (see the card properties in xEdit).
+Looking for the quest name in search reveals the card and helps to figure out what we need to continue the quest ([Reddit](https://www.reddit.com/r/fallout4london/comments/1eczz5e/lay_of_the_land_quest_how_do_i_explore_the_crash/)).
 
 ### Regions
 
