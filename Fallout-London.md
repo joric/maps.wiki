@@ -300,6 +300,7 @@ See the [[Tools]] article.
 
 ## References
 
+* Live map: https://joric.github.io/maps/fallout-london
 * https://www.reddit.com/r/fallout4london/comments/1en7zm3/jorics_fallout_london_interactive_map (Reddit)
 * https://en.uesp.net/wiki/Skyrim_Mod:Mod_File_Format (Bethesda file format documentation)
 * https://tes5edit.github.io/docs/13-Scripting-Functions.html (xEdit scripting documentation)
