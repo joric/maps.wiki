@@ -305,3 +305,4 @@ See the [[Tools]] article.
 * https://en.uesp.net/wiki/Skyrim_Mod:Mod_File_Format (Bethesda file format documentation)
 * https://tes5edit.github.io/docs/13-Scripting-Functions.html (xEdit scripting documentation)
 * https://github.com/joric/supraland/wiki (Joric's Supraland Wiki)
+* https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
