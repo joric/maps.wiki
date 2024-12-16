@@ -6,6 +6,7 @@ Welcome to the maps wiki!
 
 * Fallout London: https://joric.github.io/maps/fallout-london
 * Supraland 3D: https://joric.github.io/supraland/3d
+* Stalker 2: https://github.com/joric/stalker
 
 ## License
 
