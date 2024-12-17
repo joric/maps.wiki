@@ -49,7 +49,7 @@ I don't remember exactly, but I think XShowUnitAndSquadUIDs RADIUS might show SI
 
 #### Beds
 
-CA_lie_bed contextual action determines a usable bed. Those actions have preconditions, e.g.
+CA_lie_bed contextual action determines a usable bed. These actions have preconditions, e.g.
 
 1) Usable bed in Zalissya, 6542E7984A2F86D2E97F6A8488D2A6D7:
 ```json
