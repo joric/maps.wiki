@@ -21,7 +21,12 @@ The bitmaps for each region for high/low/medium mips are in one of the paks, it 
 
 _@LongerWarrior - that world map is from T_WorldMap_UDIM.uasset it's virtual texture and all mips data are in ubulk i did modify fmodel source to extract tiles, cause otherwise it can't handle that texture_
 
-* `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM`
+Related issues:
+
+* https://github.com/FabianFG/CUE4Parse/issues/95
+* https://github.com/FabianFG/CUE4Parse/pull/127
+
+I tried to rollback and rebuild FModel with patch #127 it opens T_WorldMap_UDIM.uasset now but still says Value cannot be null. (Parameter 'sourceArray'). Still needs fixing.
 
 ### Regions
 
