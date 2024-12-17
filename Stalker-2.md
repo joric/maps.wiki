@@ -15,8 +15,8 @@ Note that .cfg files are stalker2-specific format, made by GSC (uses its own pro
 
 ### Regions
 
-See Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset it's a texture that marks regions.
-Every region is different color.
+See `Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset` it's a texture that marks regions.
+Every region is different color. It's not very web friendly because it needs pixel manipulation. The [file](https://github.com/user-attachments/assets/27cf3f77-83f9-4fa8-96b4-757309eaae28) is just 20 kb though.
 
 ### Weapon
 
