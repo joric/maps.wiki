@@ -99,7 +99,7 @@ It is cross-referenced in a quest (the quest is not on the map because there's n
         "EventType": "EQuestEventType::OnTriggerExit",
         "TrackBeforeActive": "false",
         "TargetQuestGuid": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-        "TriggerQuestGuid": "CD0767DC4762AD400AE9C695678C180C", // here, the only xref
+        "TriggerQuestGuid": "CD0767DC4762AD400AE9C695678C180C",
         "bTriggersByAnybody": "false",
         "TriggerAction": 1,
         "RequiredSquadMembers": "ERequiredSquadMembers::AnyMember",
