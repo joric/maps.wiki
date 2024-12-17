@@ -39,18 +39,6 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 There are a few markers in MarkerPrototypes.cfg and probably SpawnActorPrototypes but the vast majority is probably still in umap as blueprints.
 It's just easier to use built in UE map layout rather than something else.
 
-_Fiddlenator: items on the ground are split into ~80k cfg files, not all of them are items tho, but its still thousands or tens of thousands of individual cfgs that contain the loose items pakchunk0-Windows\Stalker2\Content\GameLite\GameData\SpawnActorPrototypes\WorldMap_WP_
-
-Markers have SpawnType = ESpawnType::Marker, see 44DE8E9A4E838F5C0051AAB546F5A247.cfg
-
-_lemossus — Today at 6:08 PM I don't remember exactly, but I think XShowUnitAndSquadUIDs RADIUS might show SIDs of items ingame, including stashes_
-
-XShowUnitAndSquadUIDs does not work.
-
-_KaZekai - the active WP landscape size is 816000x816000 ue units, UI view scaled size is 32512x32512 the map texture projected on a plane which 32.512x32.512 units and then rendered in sections to UI_
-
-I actually map 812900 to 65536x65536. If I map at 816000 everything will be off (pot/non-pot textures?). The 812900 is apparently largest landscape allowed in UE5 (8129x8129) with 100x scaling, see https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-technical-guide-in-unreal-engine
-
 #### Personal Items
 
 Still figuring out. E.g. CA_lie_bed contextual action determines a usable bed, e.g.:
@@ -159,6 +147,21 @@ There's a trigger volume 48716F37408178733ECBE58FB6F4613B in the basement that h
 The "RestrictorVolume" doesn't appear in .cfg files, it's probably in .umap.
 
 All the small random stuff spawns are there, but no personal bed/stash markers, which is weird. They are not in the destructable items either.
+
+## Misc
+
+* _items on the ground are split into ~80k cfg files, not all of them are items tho, but its still thousands or tens of thousands of individual cfgs that contain the loose items pakchunk0-Windows\Stalker2\Content\GameLite\GameData\SpawnActorPrototypes\WorldMap_WP_
+
+Markers have SpawnType = ESpawnType::Marker, see 44DE8E9A4E838F5C0051AAB546F5A247.cfg
+
+* _I don't remember exactly, but I think XShowUnitAndSquadUIDs RADIUS might show SIDs of items ingame, including stashes_
+
+XShowUnitAndSquadUIDs does not work.
+
+* _the active WP landscape size is 816000x816000 ue units, UI view scaled size is 32512x32512 the map texture projected on a plane which 32.512x32.512 units and then rendered in sections to UI_
+
+I actually map 812900 to 65536x65536. If I map at 816000 everything will be off (pot/non-pot textures?). The 812900 is apparently largest landscape allowed in UE5 (8129x8129) with 100x scaling, see https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-technical-guide-in-unreal-engine
+
 
 ## References
 
