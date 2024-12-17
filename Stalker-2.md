@@ -31,7 +31,7 @@ I tried to rollback and rebuild FModel with patch #127 it opens T_WorldMap_UDIM.
         public static bool AllowLargeFiles = true;
 ```
 
-With this it reads `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset` like this, but still fails at image saving ([ERR] System.NullReferenceException: Object reference not set to an instance of an object. at FModel.ViewModels.TabItem.SaveImage(TabImage image, String path))
+With this it reads `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset` like this, but still fails at image saving (`[ERR] System.NullReferenceException: Object reference not set to an instance of an object. at FModel.ViewModels.TabItem.SaveImage(TabImage image, String path)`)
 
 ```json
 [
