@@ -138,7 +138,7 @@ It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes
 
 #### Rookie Village
 
-Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. Sidorovich is not marked as trader, there is only CA_Quest_Hub_Survey_PDA (DD0AE5FB49F0CD9DC8807DA8B35783A6) in his place. No small random stuff spawns either. This seems important:
+Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. Sidorovich is not marked as trader, there is only CA_Quest_Hub_Survey_PDA (DD0AE5FB49F0CD9DC8807DA8B35783A6) in his place. This seems important:
 
 * Content/GameLite/GameData/ContextualActionBlueprintPrototypes/CA_Quest_Hub_Survey_PDA.cfg
 * Content/GameLite/GameData/ContextualActionNodePrototypes/CA_Quest_Hub_Survey_PDA.cfg
@@ -158,6 +158,7 @@ There's a trigger volume 48716F37408178733ECBE58FB6F4613B in the basement that h
 
 The "RestrictorVolume" doesn't appear in .cfg files, it's probably in .umap.
 
+All the small random stuff spawns are there, but no personal bed/stash markers, which is weird.
 
 ## References
 
