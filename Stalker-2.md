@@ -13,11 +13,7 @@ Note that .cfg files are stalker2-specific format, made by GSC (uses its own pro
 
 ### Tileset
 
-The bitmaps for each region for high/low/medium mips are in one of the paks. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format See https://github.com/joric/stalker2_tileset/wiki for details.
-
-* https://github.com/LongerWarrior/ZenTools/releases
-
-`ZenTools.exe ExtractPackages "E:\Games\S.T.A.L.K.E.R. 2.Heart.of.Chornobyl.Ultimate.Editon\Stalker2\Content\Paks" "C:\\Temp\\zentools\\Output" -AES=0x33A604DF49A07FFD4A4C919962161F5C35A134D37EFA98DB37A34F6450D7D386 -ZenPackageVersion=Initial`
+The bitmaps for each region for high/low/medium mips are in one of the paks. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format.
 
 _@LongerWarrior - that world map is from T_WorldMap_UDIM.uasset it's virtual texture and all mips data are in ubulk i did modify fmodel source to extract tiles, cause otherwise it can't handle that texture ... i think i deleted everything, i was just a challenge to get that mip0 texture_
 
