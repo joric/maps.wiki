@@ -13,6 +13,10 @@ Note that .cfg files are stalker2-specific format, made by GSC (uses its own pro
 
 ### Regions
 
+The region markers are in `/Stalker2/Content/GameLite/GameData/MarkerPrototypes.cfg`.
+
+#### Tiles
+
 The bitmaps for each region for high/low/medium mips are in one of the paks, it is a SRLE asset. Search for SRLE in FModel. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format See https://github.com/joric/stalker2_tileset/wiki
 
 See `Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset` it's a texture that marks regions.
