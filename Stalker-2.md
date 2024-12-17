@@ -54,7 +54,7 @@ Still figuring out. E.g. CA_lie_bed contextual action determines a usable bed, e
 1) Usable bed in Zalissya, 6542E7984A2F86D2E97F6A8488D2A6D7
 2) NPC-only bed next to it, E873DBF94CF4F0BE91893D819020D912
 
-Configurations look totally identical so the usability is somewhere else but there are no cross references.
+Configurations look totally identical so the player flag is somewhere else but there are no cross references.
 
 ```beds.diff
 --- WorldMap_WP/E873DBF94CF4F0BE91893D819020D912.cfg
