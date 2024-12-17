@@ -13,7 +13,7 @@ Note that .cfg files are stalker2-specific format, made by GSC (uses its own pro
 
 ### Tileset
 
-The bitmaps for each region for high/low/medium mips are in one of the paks, it is a SRLE asset. Search for SRLE in FModel, ask for help. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format See https://github.com/joric/stalker2_tileset/wiki
+The bitmaps for each region for high/low/medium mips are in one of the paks, it is a SRLE asset. Search for SRLE in FModel. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format See https://github.com/joric/stalker2_tileset/wiki
 
 See `Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset` it's a texture that marks regions.
 Every region is different color. It's not very web friendly because it needs pixel manipulation. The [png file](https://github.com/user-attachments/assets/27cf3f77-83f9-4fa8-96b4-757309eaae28) is just 20 kb though.
