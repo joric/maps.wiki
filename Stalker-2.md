@@ -20,7 +20,7 @@ Every region is different color.
 
 Use file search (Packages - Search) to find files by name. Most object properties are in the GameLite/GameData directory.
 
-* Item descriptions use `*Prototypes.cfg`, akin to YAML but nested, parse it line by line.
+* Item descriptions use `*Prototypes.cfg`, akin to YAML but nested, parse it line by line ([scripts](https://github.com/joric/stalker/tree/main/scripts)).
 * Base weapon descriptions are in `Content/GameLite/GameData/ItemPrototypes/WeaponPrototypes.cfg`.
 * LocalizationDB.uasset needs [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON.
 * Weapon shooting patterns use ordinary JSON files, search for ShootingPatterns. Shotgun uses 8 bullet patterns (apparently randomly selected).
