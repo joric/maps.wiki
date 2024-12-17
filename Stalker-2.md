@@ -108,7 +108,7 @@ Looks like it's not a chest, but rather a door. The chest marker coordinates app
 
 It is cross-referenced in a quest (the quest is not on the map because there's no coordinates).
 
-The quest appear to open the door.
+The quest appears to open the door.
 
 See `Content\GameLite\GameData\QuestNodePrototypes\Zalesie_Hub.cfg`:
 
