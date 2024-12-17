@@ -13,6 +13,8 @@ Note that .cfg files are stalker2-specific format, made by GSC (uses its own pro
 
 ### Tileset
 
+See https://github.com/joric/stalker2_tileset/wiki for more details.
+
 The bitmaps for each region for high/low/medium mips are in one of the paks. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format.
 
 _@LongerWarrior - that world map is from T_WorldMap_UDIM.uasset it's virtual texture and all mips data are in ubulk i did modify fmodel source to extract tiles, cause otherwise it can't handle that texture ... i think i deleted everything, i was just a challenge to get that mip0 texture_
