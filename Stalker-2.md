@@ -19,8 +19,6 @@ The bitmaps for each region for high/low/medium mips are in one of the paks, it 
 
 `ZenTools.exe ExtractPackages "E:\Games\S.T.A.L.K.E.R. 2.Heart.of.Chornobyl.Ultimate.Editon\Stalker2\Content\Paks" "C:\\Temp\\zentools\\Output" -AES=0x33A604DF49A07FFD4A4C919962161F5C35A134D37EFA98DB37A34F6450D7D386 -ZenPackageVersion=Initial`
 
-Tile pack appear to be pakchunk14-Windows* it's about 860M of bitmaps. Looks like it's foliage/grass/bioms layered on top of each other to make a game map. SRLE plugin (Smart RLE, by Sergey Suzdalskiy) is proprietary to GSC. It doesn't look very compressed, looks like it's just basic texture data. LongerWarriror knows for sure how to extract from it.
-
 _@LongerWarrior - that world map is from T_WorldMap_UDIM.uasset it's virtual texture and all mips data are in ubulk i did modify fmodel source to extract tiles, cause otherwise it can't handle that texture_
 
 * `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM`
