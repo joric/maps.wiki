@@ -32,8 +32,7 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 * Weapon shooting patterns use ordinary JSON files, search for ShootingPatterns. Shotgun uses 8 bullet patterns (apparently randomly selected).
 * There is csv about weapon properties `Exports\Stalker2\Content\GameLite\GameData\xls\WeaponPrototypes.csv`
 * Also a csv about faction relations: `Exports\Stalker2\Content\GameLite\GameData\Relations.csv`
-
-Caliber upgrade, see ChangeCaliber045Effect in UpgradePrototypes.cfg
+* Caliber upgrade, see ChangeCaliber045Effect in UpgradePrototypes.cfg
 
 ### Items
 
