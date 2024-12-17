@@ -21,6 +21,8 @@ The bitmaps for each region for high/low/medium mips are in one of the paks, it 
 
 Tile pack appear to be pakchunk14-Windows* it's about 860M of bitmaps. Looks like it's foliage/grass/bioms layered on top of each other to make a game map. SRLE plugin (Smart RLE, by Sergey Suzdalskiy) is proprietary to GSC. It doesn't look very compressed, looks like it's just basic texture data. LongerWarriror knows for sure how to extract from it.
 
+_@LongerWarrior - that world map is from T_WorldMap_UDIM.uasset it's virtual texture and all mips data are in ubulk i did modify fmodel source to extract tiles, cause otherwise it can't handle that texture_
+
 ### Regions
 
 The region markers are in `/Stalker2/Content/GameLite/GameData/MarkerPrototypes.cfg`.
