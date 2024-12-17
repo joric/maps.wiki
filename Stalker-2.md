@@ -11,7 +11,7 @@ Note that .cfg files are stalker2-specific format, made by GSC (uses its own pro
 * For binary resources in the object root (e.g. cfg files) select object in the tree, press packages.
 * Use "export Raw Data" to save. Exported resources appear in the "Exports" directory by default.
 
-### Tileset
+### Regions
 
 The bitmaps for each region for high/low/medium mips are in one of the paks, it is a SRLE asset. Search for SRLE in FModel. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format See https://github.com/joric/stalker2_tileset/wiki
 
