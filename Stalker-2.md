@@ -11,7 +11,7 @@ Note that .cfg files are stalker2-specific format, made by GSC (uses its own pro
 * For binary resources in the object root (e.g. cfg files) select object in the tree, press packages.
 * Use "export Raw Data" to save. Exported resources appear in the "Exports" directory by default.
 
-### Map
+### Tileset
 
 See https://github.com/joric/stalker2_tileset/wiki
 
