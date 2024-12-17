@@ -85,9 +85,39 @@ Configurations look totally identical and there are no cross references. Maybe s
 #### Triggers
 
 The trigger next to the player's bed in Zalissya (CD0767DC4762AD400AE9C695678C180C) appears to be a door trigger.
-It is cross-referenced in a quest (the quest is not on the map because there's no coordinates):
 
-```json
+```js
+  "/Stalker2/Content/GameLite/GameData/SpawnActorPrototypes/WorldMap_WP/Zalesie_Hub_LogicLevel_WP/CD0767DC4762AD400AE9C695678C180C.cfg": {
+    "CD0767DC4762AD400AE9C695678C180C": {
+      "comment": "BP_TriggerPlaceholder_C_UAID_F02F748759C804E201_1557333093",
+      "data": {
+        "SID": "CD0767DC4762AD400AE9C695678C180C",
+        "NodePrototypeVersion": 10,
+        "SpawnOnStart": "false",
+        "PositionX": 404310.0,
+        "PositionY": 546680.0,
+        "PositionZ": 590.0,
+        "RotatorAngleYaw": 0.0,
+        "RotatorAnglePitch": 0.0,
+        "RotatorAngleRoll": 0.0,
+        "ScaleX": 200.0,
+        "ScaleY": 200.0,
+        "ScaleZ": 50.0,
+        "LevelName": "WorldMap_WP/Zalesie_Hub_LogicLevel_WP",
+        "PlaceholderActorGuid": "AG76FBPJFAK1U6BDF139727E2",
+        "PlaceholderMapPath": "/Game/_Stalker_2/maps/_Stalker2_WorldMap/QuestLevels/Zalesie_Hub_LogicLevel_WP",
+        "SpawnType": "ESpawnType::Trigger",
+        "TriggerShape": "ETriggerShape::Cylinder"
+      }
+    }
+  },
+```
+
+It is cross-referenced in a quest (the quest is not on the map because there's no coordinates).
+
+See `Content\GameLite\GameData\QuestNodePrototypes\Zalesie_Hub.cfg`:
+
+```js
     "Zalesie_Hub_OnTriggerExitEvent_5": {
       "data": {
         "SID": "Zalesie_Hub_OnTriggerExitEvent_5",
