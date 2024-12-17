@@ -47,3 +47,38 @@ Markers have SpawnType = ESpawnType::Marker, see 44DE8E9A4E838F5C0051AAB546F5A24
 lemossus — Today at 6:08 PM
 I don't remember exactly, but I think XShowUnitAndSquadUIDs RADIUS might show SIDs of items ingame, including stashes
 
+#### Beds
+
+CA_lie_bed contextual action determines a usable bed. Those actions have preconditions, e.g.
+
+1) Usable bed in Zalissya, 6542E7984A2F86D2E97F6A8488D2A6D7:
+```json
+        "ContextualActionPreconditions": {
+          "data": {
+            "[0]": {
+              "data": {
+                "Type": "EContextualActionPreconditionType::GlobalVariable",
+                "GlobalVariableName": "CA_Disable_E07_MQ01",
+                "ShouldBeTrue": "false"
+              }
+            }
+          }
+        },
+```
+2) NPC-only bed next to it, E873DBF94CF4F0BE91893D819020D912
+
+```json
+        "ContextualActionPreconditions": {
+          "data": {
+            "[0]": {
+              "data": {
+                "Type": "EContextualActionPreconditionType::GlobalVariable",
+                "GlobalVariableName": "CA_Disable_E07_MQ01",
+                "ShouldBeTrue": "false"
+              }
+            }
+          }
+        },
+```
+
+
