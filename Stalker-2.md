@@ -87,7 +87,7 @@ Configurations look totally identical and there are no cross references. Maybe s
 The trigger next to the player's bed in Zalissya (CD0767DC4762AD400AE9C695678C180C) appears to be a door trigger.
 
 ```js
-  "/Stalker2/Content/GameLite/GameData/SpawnActorPrototypes/WorldMap_WP/Zalesie_Hub_LogicLevel_WP/CD0767DC4762AD400AE9C695678C180C.cfg": {
+  "SpawnActorPrototypes/WorldMap_WP/Zalesie_Hub_LogicLevel_WP/CD0767DC4762AD400AE9C695678C180C.cfg": {
     "CD0767DC4762AD400AE9C695678C180C": {
       "comment": "BP_TriggerPlaceholder_C_UAID_F02F748759C804E201_1557333093",
       "data": {
