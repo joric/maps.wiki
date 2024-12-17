@@ -108,6 +108,8 @@ Looks like it's not a chest. The chest marker coordinates appear to be elsewhere
 
 It is cross-referenced in a quest (the quest is not on the map because there's no coordinates).
 
+The quest appear to open the door.
+
 See `Content\GameLite\GameData\QuestNodePrototypes\Zalesie_Hub.cfg`:
 
 ```js
