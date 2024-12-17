@@ -19,7 +19,7 @@ The bitmaps for each region for high/low/medium mips are in one of the paks, it 
 
 The region markers are in `/Stalker2/Content/GameLite/GameData/MarkerPrototypes.cfg`.
 
-See `Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset` it's a texture that marks regions.
+Also see `Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset` it's a texture that marks regions.
 Every region is different color. It's not very web friendly because it needs pixel manipulation. The [png file](https://github.com/user-attachments/assets/27cf3f77-83f9-4fa8-96b4-757309eaae28) is just 20 kb though.
 
 ### Weapon
