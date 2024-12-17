@@ -13,7 +13,7 @@ Note that .cfg files are stalker2-specific format, made by GSC (uses its own pro
 
 ### Tileset
 
-See https://github.com/joric/stalker2_tileset/wiki for more details.
+See https://github.com/joric/stalker2_tileset/wiki for download links.
 
 The bitmaps for each region for high/low/medium mips are in one of the paks. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format.
 
