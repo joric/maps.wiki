@@ -28,6 +28,38 @@ Related issues:
 
 I tried to rollback and rebuild FModel with patch #127 it opens T_WorldMap_UDIM.uasset now but still says Value cannot be null. (Parameter 'sourceArray'). Still needs fixing.
 
+```cs
+        public static bool AlwaysUseChunkedReader = true;
+        public static bool AllowLargeFiles = true;
+```
+
+With this it reads `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset` like this, but still fails at image saving ([ERR] System.NullReferenceException: Object reference not set to an instance of an object. at FModel.ViewModels.TabItem.SaveImage(TabImage image, String path))
+
+```json
+[
+  {
+    "Type": "Texture2D",
+    "Name": "T_WorldMap_UDIM",
+    "Class": "UScriptClass'Texture2D'",
+    "Properties": {
+      "ImportedSize": {
+        "X": 65536,
+        "Y": 65536
+      },
+      "LightingGuid": "278B7F09-47408D2E-D7D028A8-5AD49DE4",
+      "LODGroup": "TextureGroup::TEXTUREGROUP_UI",
+      "VirtualTextureStreaming": true
+    },
+    "SizeX": 0,
+    "SizeY": 0,
+    "PackedData": 0,
+    "PixelFormat": "PF_Unknown",
+    "FirstMipToSerialize": -1
+  }
+]
+```
+
+
 ### Regions
 
 The region markers are in `/Stalker2/Content/GameLite/GameData/MarkerPrototypes.cfg`.
