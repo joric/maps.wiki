@@ -158,7 +158,7 @@ There's a trigger volume 48716F37408178733ECBE58FB6F4613B in the basement that h
 
 The "RestrictorVolume" doesn't appear in .cfg files, it's probably in .umap.
 
-All the small random stuff spawns are there, but no personal bed/stash markers, which is weird.
+All the small random stuff spawns are there, but no personal bed/stash markers, which is weird. They are not in the destructable items either.
 
 ## References
 
