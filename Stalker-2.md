@@ -86,6 +86,8 @@ Configurations look totally identical and there are no cross references. Maybe s
 
 The trigger next to the player's bed in Zalissya (CD0767DC4762AD400AE9C695678C180C) appears to be a door trigger.
 
+Looks like it's not a chest. The chest marker coordinates appear to be elsewhere, not in cfg files but in blueprints?
+
 ```js
   "SpawnActorPrototypes/WorldMap_WP/Zalesie_Hub_LogicLevel_WP/CD0767DC4762AD400AE9C695678C180C.cfg": {
     "CD0767DC4762AD400AE9C695678C180C": {
