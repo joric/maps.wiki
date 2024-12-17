@@ -1,5 +1,3 @@
-See https://github.com/joric/stalker2_tileset/wiki for starters.
-
 * Live demo: https://joric.github.io/stalker
 
 ## Resources
@@ -12,6 +10,10 @@ Note that .cfg files are stalker2-specific format, made by GSC (uses its own pro
 * Select all packages (pack, utoc, etc), press "Load". The game directory tree appears in "Folders".
 * For binary resources in the object root (e.g. cfg files) select object in the tree, press packages.
 * Use "export Raw Data" to save. Exported resources appear in the "Exports" directory by default.
+
+### Map
+
+See https://github.com/joric/stalker2_tileset/wiki
 
 ### Regions
 
