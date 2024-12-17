@@ -23,6 +23,8 @@ Tile pack appear to be pakchunk14-Windows* it's about 860M of bitmaps. Looks lik
 
 _@LongerWarrior - that world map is from T_WorldMap_UDIM.uasset it's virtual texture and all mips data are in ubulk i did modify fmodel source to extract tiles, cause otherwise it can't handle that texture_
 
+* `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM`
+
 ### Regions
 
 The region markers are in `/Stalker2/Content/GameLite/GameData/MarkerPrototypes.cfg`.
