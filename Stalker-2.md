@@ -51,8 +51,32 @@ I don't remember exactly, but I think XShowUnitAndSquadUIDs RADIUS might show SI
 
 Still figuring out. E.g. CA_lie_bed contextual action determines a usable bed, e.g.:
 
-1) Usable bed in Zalissya, 6542E7984A2F86D2E97F6A8488D2A6D7:
+1) Usable bed in Zalissya, 6542E7984A2F86D2E97F6A8488D2A6D7
 2) NPC-only bed next to it, E873DBF94CF4F0BE91893D819020D912
 
 Configurations look totally identical so the usability is somewhere else but there are no cross references.
-Beds and personal stash is still an issue.
+
+```beds.diff
+--- WorldMap_WP/E873DBF94CF4F0BE91893D819020D912.cfg
++++ WorldMap_WP/6542E7984A2F86D2E97F6A8488D2A6D7.cfg
+@@ -1,10 +1,10 @@
+-﻿// ContextualActionPlaceholder_UAID_D8BBC11C280DDCF501_2002654309
+-E873DBF94CF4F0BE91893D819020D912 : struct.begin
+-   SID = E873DBF94CF4F0BE91893D819020D912
++﻿// ContextualActionPlaceholder_UAID_F43BD864B6C0C21902_1898539597
++6542E7984A2F86D2E97F6A8488D2A6D7 : struct.begin
++   SID = 6542E7984A2F86D2E97F6A8488D2A6D7
+    SpawnOnStart = true
+    RotatorAngleYaw = 95.000002
+    RotatorAnglePitch = 0.0
+    RotatorAngleRoll = 0.0
+@@ -14,7 +14,7 @@
+    TextAboveActor =
+    DLC = None
+    LevelName = WorldMap_WP
+-   PlaceholderActorGuid = F41XBKQINTQ23K56GKAYJ6EFQ
++   PlaceholderActorGuid = A65CG0953EQ02GA2BCGWHVGZ8
+    PlaceholderMapPath = /Game/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP
+    SpawnType = ESpawnType::ContextualAction
+    ContextualActionSID = CA_lie_bed
+```
