@@ -9,7 +9,7 @@ I have a lot of maps to support already some lack search etc. I need a common AP
 ## Maps
 
 * Fallout London: https://joric.github.io/maps/fallout-london
-* Supraland 3D: https://joric.github.io/supraland/3d
+* Supraland: https://joric.github.io/supraland/3d
 * Stalker 2: https://joric.github.io/stalker
 
 ## License
