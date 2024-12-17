@@ -55,6 +55,8 @@ Still figuring out. E.g. CA_lie_bed contextual action determines a usable bed, e
 
 Configurations look totally identical and there are no cross references. Maybe scripted?
 
+(I use cfg files in json format, see "scripts" above. I just linked them all together in a 400Mb file to browse.)
+
 ```beds.diff
 --- WorldMap_WP/E873DBF94CF4F0BE91893D819020D912.cfg
 +++ WorldMap_WP/6542E7984A2F86D2E97F6A8488D2A6D7.cfg
@@ -79,6 +81,33 @@ Configurations look totally identical and there are no cross references. Maybe s
     SpawnType = ESpawnType::ContextualAction
     ContextualActionSID = CA_lie_bed
 ```
+
+#### Triggers
+
+The trigger next to the player's bed in Zalissya (CD0767DC4762AD400AE9C695678C180C) appears to be a door trigger.
+It is cross-referenced in a quest (the quest is not on the map because there's no coordinates):
+
+```json
+    "Zalesie_Hub_OnTriggerExitEvent_5": {
+      "data": {
+        "SID": "Zalesie_Hub_OnTriggerExitEvent_5",
+        "NodePrototypeVersion": 1,
+        "Repeatable": "true",
+        "QuestSID": "Zalesie_Hub",
+        "NodeType": "EQuestNodeType::Trigger",
+        "LaunchOnQuestStart": "true",
+        "EventType": "EQuestEventType::OnTriggerExit",
+        "TrackBeforeActive": "false",
+        "TargetQuestGuid": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "TriggerQuestGuid": "CD0767DC4762AD400AE9C695678C180C", // <--- here, the only xref
+        "bTriggersByAnybody": "false",
+        "TriggerAction": 1,
+        "RequiredSquadMembers": "ERequiredSquadMembers::AnyMember",
+        "ReactType": "ETriggerReact::ReactOnAlive"
+      }
+    },
+```
+
 
 ## References
 
