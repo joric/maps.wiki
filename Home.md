@@ -1,6 +1,6 @@
 Welcome to the maps wiki!
 
-* Articles: [[Fallout London]], [[Supraland]], [[Tools]].
+* Articles: [[Fallout London]], [[Supraland]], [[Stalker 2]], [[Tools]].
 
 ## Maps
 
