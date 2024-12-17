@@ -136,7 +136,7 @@ It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes
 
 ### Locations
 
-### Rookie Village
+#### Rookie Village
 
 Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. Sidorovich is not marked as trader, there is only CA_Quest_Hub_Survey_PDA (DD0AE5FB49F0CD9DC8807DA8B35783A6) in his place. No small random stuff spawns either. This seems important:
 
