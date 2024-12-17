@@ -19,6 +19,8 @@ The bitmaps for each region for high/low/medium mips are in one of the paks. You
 
 _that world map is from T_WorldMap_UDIM.uasset it's virtual texture and all mips data are in ubulk i did modify fmodel source to extract tiles, cause otherwise it can't handle that texture ... i think i deleted everything, i was just a challenge to get that mip0 texture_
 
+Asset in question: `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset`
+
 Stock FModel says: `[ERR] System.OverflowException: Array dimensions exceeded supported range. at CUE4Parse.UE4.IO.IoStoreReader.Read(Int64 offset, Int64 length)`
 
 Related issues:
@@ -33,7 +35,7 @@ I tried to rollback and rebuild FModel with patch #127 it opens T_WorldMap_UDIM.
         public static bool AllowLargeFiles = true;
 ```
 
-With this it reads `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset` like this, but still fails at image saving (`[ERR] System.NullReferenceException: Object reference not set to an instance of an object. at FModel.ViewModels.TabItem.SaveImage(TabImage image, String path)`)
+With this it reads like this, but still fails at image saving (`[ERR] System.NullReferenceException: Object reference not set to an instance of an object. at FModel.ViewModels.TabItem.SaveImage(TabImage image, String path)`)
 
 ```json
 [
