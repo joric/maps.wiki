@@ -2,7 +2,7 @@ Welcome to the maps wiki!
 
 This project is supposed to unify API for all game maps and make it easier to add a new map.
 
-I have a lot of maps to support already some lack search etc. I need a common API and some refactoring to make it work. Also I wanted to hotswap engines so maps could switch to leaflet/maptalks/maplibre/whatever.
+I have plenty of maps to support already, some lack search, etc. I need a common API and some refactoring to make it work. Also I wanted to hotswap engines so maps could switch to leaflet/maptalks/maplibre/whatever.
 
 * Articles: [[Fallout London]], [[Supraland]], [[Stalker 2]], [[Tools]].
 
