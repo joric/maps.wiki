@@ -156,6 +156,8 @@ There's a trigger volume 48716F37408178733ECBE58FB6F4613B in the basement that h
             }
 ```
 
+The "RestrictorVolume" doesn't appear in .cfg files, it's probably in .umap.
+
 
 ## References
 
