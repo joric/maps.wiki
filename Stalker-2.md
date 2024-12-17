@@ -77,3 +77,10 @@ Configurations look totally identical and there are no cross references. Maybe s
     SpawnType = ESpawnType::ContextualAction
     ContextualActionSID = CA_lie_bed
 ```
+
+## References
+
+* https://github.com/joric/stalker2_tileset/wiki
+* https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
+* https://github.com/joric/maps/wiki/Fallout-London/
+* https://joric.github.io/supraland/3d/
