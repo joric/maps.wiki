@@ -1,5 +1,7 @@
 See https://github.com/joric/stalker2_tileset/wiki for starters.
 
+* Live demo: https://joric.github.io/stalker
+
 ## Resources
 
 Note that .cfg files are stalker2-specific format, made by GSC (uses its own proprietary plugin).
