@@ -1,11 +1,11 @@
-* Live demo: https://joric.github.io/stalker
-
 Stalker 2 uses a proprietary plugin that stores all the metainfo in .cfg files. You don't have to read .umap, most of the data is in the .cfg files that are in the "Stalker2/Content/GameLite/GameData/SpawnActorPrototypes" folder.
 
 For the markers you'd have to scan all .cfg files in GameData and extract spawn coordinates and other properties. I personally just use FModel to export all .cfg files as raw data, then read them from the disk.
 
 To identify the markers, draw them all in the square CRS (about 812900 units wide) and compare them to the existing maps.
 Drawing 100k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster).
+
+* Live demo: https://joric.github.io/stalker
 
 Though using Leaflet is not the best choice, probably, because 3D elevation really helps, I used maptalks for 3D.
 
