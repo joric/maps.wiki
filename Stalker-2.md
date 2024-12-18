@@ -14,6 +14,8 @@ Drawing 100k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](htt
 
 Though using Leaflet is not the best choice, probably, because 3D elevation really helps, I used maptalks for 3D.
 
+The 60k marker set does not include small desctuctible objects (pots), too much visual noise.
+
 ## Resources
 
 * Download FModel, add undetected game, UE5_1 (you need 5.1!), press plus.
