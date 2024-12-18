@@ -1,6 +1,6 @@
 The map was updated to the game version 1.0.3.
 
-* Live demo with 60k markers: https://joric.github.io/stalker
+* Live demo (60k markers): https://joric.github.io/stalker
 * Source code: https://github.com/joric/stalker
 
 ## Markers
