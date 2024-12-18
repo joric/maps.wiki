@@ -23,7 +23,7 @@ Drawing 50k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](http
 * For binary resources in the object root (e.g. cfg files) select object in the tree, press packages.
 * Use "export Raw Data" to save. Exported resources appear in the "Exports" directory by default.
 
-### Tileset
+## Tileset
 
 See https://github.com/joric/stalker2_tileset/wiki for download links.
 
@@ -74,12 +74,17 @@ With this it reads like this, but still fails at image saving (`[ERR] System.Nul
 ```
 
 
-### Regions
+## Regions
 
 The region markers are in `/Stalker2/Content/GameLite/GameData/MarkerPrototypes.cfg`.
 
 Also see `Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset` it's a texture that marks regions.
 Every region is different color. It's not very web friendly because it needs pixel manipulation. The [png file](https://github.com/user-attachments/assets/27cf3f77-83f9-4fa8-96b4-757309eaae28) is just 20 kb though.
+
+## Items
+
+There are a few markers in MarkerPrototypes.cfg and probably SpawnActorPrototypes but the vast majority is probably still in umap as blueprints.
+It's just easier to use built in UE map layout rather than something else.
 
 ### Weapon
 
@@ -93,12 +98,7 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 * Also a csv about faction relations: `Exports\Stalker2\Content\GameLite\GameData\Relations.csv`
 * Caliber upgrade, see ChangeCaliber045Effect in UpgradePrototypes.cfg
 
-### Items
-
-There are a few markers in MarkerPrototypes.cfg and probably SpawnActorPrototypes but the vast majority is probably still in umap as blueprints.
-It's just easier to use built in UE map layout rather than something else.
-
-#### Personal Items
+### Personal Items
 
 Still figuring out. E.g. CA_lie_bed contextual action determines a usable bed, e.g.:
 
@@ -134,7 +134,7 @@ Configurations look totally identical and there are no cross references. Maybe s
     ContextualActionSID = CA_lie_bed
 ```
 
-#### Triggers
+### Triggers
 
 The trigger next to the player's bed in Zalissya (CD0767DC4762AD400AE9C695678C180C) appears to be a door trigger.
 
