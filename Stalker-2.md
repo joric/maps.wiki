@@ -104,8 +104,8 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 
 Still figuring out. E.g. CA_lie_bed contextual action determines a usable bed, e.g.:
 
-1) Usable bed in Zalissya, 6542E7984A2F86D2E97F6A8488D2A6D7, PlaceholderActorGuid = F41XBKQINTQ23K56GKAYJ6EFQ
-2) NPC-only bed next to it, E873DBF94CF4F0BE91893D819020D912, PlaceholderActorGuid = A65CG0953EQ02GA2BCGWHVGZ8
+1) Bed in Zalissya, 6542E7984A2F86D2E97F6A8488D2A6D7, PlaceholderActorGuid F41XBKQINTQ23K56GKAYJ6EFQ
+2) NPC-only bed nearby, E873DBF94CF4F0BE91893D819020D912, PlaceholderActorGuid A65CG0953EQ02GA2BCGWHVGZ8
 
 Configurations look totally identical and there are no cross references. Maybe scripted?
 
