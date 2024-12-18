@@ -86,6 +86,8 @@ Every region is different color. It's not very web friendly because it needs pix
 There are a few markers in MarkerPrototypes.cfg and probably SpawnActorPrototypes but the vast majority is probably still in umap as blueprints.
 It's just easier to use built in UE map layout rather than something else.
 
+I use cfg files in json format, see [scripts](https://github.com/joric/stalker/tree/main/scripts) directory. I just linked them all together in a 400Mb file to browse.
+
 ### Weapon
 
 Use file search (Packages - Search) to find files by name. Most object properties are in the GameLite/GameData directory.
@@ -102,37 +104,10 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 
 Still figuring out. E.g. CA_lie_bed contextual action determines a usable bed, e.g.:
 
-1) Usable bed in Zalissya, 6542E7984A2F86D2E97F6A8488D2A6D7
-2) NPC-only bed next to it, E873DBF94CF4F0BE91893D819020D912
+1) Usable bed in Zalissya, 6542E7984A2F86D2E97F6A8488D2A6D7, PlaceholderActorGuid = F41XBKQINTQ23K56GKAYJ6EFQ
+2) NPC-only bed next to it, E873DBF94CF4F0BE91893D819020D912, PlaceholderActorGuid = A65CG0953EQ02GA2BCGWHVGZ8
 
 Configurations look totally identical and there are no cross references. Maybe scripted?
-
-(I use cfg files in json format, see "scripts" above. I just linked them all together in a 400Mb file to browse.)
-
-```beds.diff
---- WorldMap_WP/E873DBF94CF4F0BE91893D819020D912.cfg
-+++ WorldMap_WP/6542E7984A2F86D2E97F6A8488D2A6D7.cfg
-@@ -1,10 +1,10 @@
--﻿// ContextualActionPlaceholder_UAID_D8BBC11C280DDCF501_2002654309
--E873DBF94CF4F0BE91893D819020D912 : struct.begin
--   SID = E873DBF94CF4F0BE91893D819020D912
-+﻿// ContextualActionPlaceholder_UAID_F43BD864B6C0C21902_1898539597
-+6542E7984A2F86D2E97F6A8488D2A6D7 : struct.begin
-+   SID = 6542E7984A2F86D2E97F6A8488D2A6D7
-    SpawnOnStart = true
-    RotatorAngleYaw = 95.000002
-    RotatorAnglePitch = 0.0
-    RotatorAngleRoll = 0.0
-@@ -14,7 +14,7 @@
-    TextAboveActor =
-    DLC = None
-    LevelName = WorldMap_WP
--   PlaceholderActorGuid = F41XBKQINTQ23K56GKAYJ6EFQ
-+   PlaceholderActorGuid = A65CG0953EQ02GA2BCGWHVGZ8
-    PlaceholderMapPath = /Game/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP
-    SpawnType = ESpawnType::ContextualAction
-    ContextualActionSID = CA_lie_bed
-```
 
 ## Triggers
 
