@@ -1,8 +1,17 @@
 * Live demo: https://joric.github.io/stalker
 
-## Resources
+## Basics
 
-Note that .cfg files are stalker2-specific format, made by GSC (uses its own proprietary plugin).
+Stalker 2 uses a proprietary plugin that stores all the metainfo in .cfg files. You don't have to read .umap, most of the data is in the .cfg files that are in the "Stalker2/Content/GameLite/GameData/SpawnActorPrototypes" folder.
+
+For the markers you'd have to scan all .cfg files in GameData and extract spawn coordinates and other properties. I personally just use FModel to export all .cfg files as raw data, then read them from the disk.
+
+To identify the markers, draw them all in the square CRS (about 812900 units wide) and compare them to the existing maps.
+Drawing 100k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster).
+
+Though using Leaflet is not the best choice, probably, because 3D elevation really helps, I used maptalks for 3D.
+
+## Resources
 
 * Download FModel, add undetected game, UE5_1 (you need 5.1!), press plus.
 * Add AES key (Directory - AES): `0x33A604DF49A07FFD4A4C919962161F5C35A134D37EFA98DB37A34F6450D7D386`
@@ -209,6 +218,7 @@ XShowUnitAndSquadUIDs does not work.
 
 I actually map 812900 to 65536x65536. If I map at 816000 everything will be off (pot/non-pot textures?). The 812900 is apparently largest landscape allowed in UE5 (8129x8129) with 100x scaling, see https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-technical-guide-in-unreal-engine
 
+![Untitled](https://github.com/user-attachments/assets/d1db638f-ffd7-4a10-a328-39774f7ab720)
 
 ## References
 
