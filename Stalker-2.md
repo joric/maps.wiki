@@ -12,7 +12,7 @@ For the markers you'd have to scan all .cfg files in GameData and extract spawn 
 To identify the markers, draw them all in the square CRS (about 812900 units wide) and compare them to the existing maps.
 Drawing 50k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster). Though using Leaflet is not the best choice, probably, because 3D elevation really helps, I used maptalks for 3D.
 
-The gzipped marker set includes 60k markers. It does not include desctuctible objects (ESpawnType::DestructibleObject, e.g. pots), too much noise (it would be 120k+ markers). Still lacks reference info such as quests and container spawns.
+I made a gzipped marker set that has 60k markers. It does not include desctuctible objects (ESpawnType::DestructibleObject, e.g. pots), too much noise (it would be 120k+ markers). Still lacks reference info such as quests and container spawns.
 
 ## Resources
 
