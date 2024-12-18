@@ -1,7 +1,7 @@
 The map was updated to the game version 1.0.3.
 
+* Source code: https://github.com/joric/stalker
 * Live demo: https://joric.github.io/stalker
-* Code: https://github.com/joric/stalker
 
 ## The Map
 
