@@ -43,8 +43,8 @@ Related issues:
 I tried to rollback and rebuild FModel with patch #127 it opens T_WorldMap_UDIM.uasset now but still says Value cannot be null. (Parameter 'sourceArray'). Still needs fixing.
 
 ```cs
-        public static bool AlwaysUseChunkedReader = true;
-        public static bool AllowLargeFiles = true;
+public static bool AlwaysUseChunkedReader = true;
+public static bool AllowLargeFiles = true;
 ```
 
 With this it reads like this, but still fails at image saving (`[ERR] System.NullReferenceException: Object reference not set to an instance of an object. at FModel.ViewModels.TabItem.SaveImage(TabImage image, String path)`)
