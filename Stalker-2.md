@@ -1,4 +1,4 @@
-Current game version is 1.0.3
+The map was updated to the game version 1.0.3.
 
 * Live demo: https://joric.github.io/stalker
 
