@@ -216,8 +216,6 @@ XShowUnitAndSquadUIDs does not work.
 
 I actually map 812900 to 65536x65536. If I map at 816000 everything will be off (pot/non-pot textures?). The 812900 is apparently largest landscape allowed in UE5 (8129x8129) with 100x scaling, see https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-technical-guide-in-unreal-engine
 
-![Untitled](https://github.com/user-attachments/assets/d1db638f-ffd7-4a10-a328-39774f7ab720)
-
 ## References
 
 * https://github.com/joric/stalker2_tileset/wiki
