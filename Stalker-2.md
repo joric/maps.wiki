@@ -9,10 +9,10 @@ Stalker 2 uses UE5 blueprints with a proprietary plugin that stores all the meta
 
 For the markers you'd have to scan all .cfg files in GameData and extract spawn coordinates and other properties. I personally just use FModel to export all .cfg files as raw data, then read them from the disk.
 
-To identify the markers, draw them all in the square CRS (about 812900 units wide) and compare them to the existing maps.
-Drawing 50k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster). Though using Leaflet is not the best choice, probably, because 3D elevation really helps, I used maptalks for 3D.
-
 I've made a gzipped marker set with 60k markers. It does not include desctuctible objects (ESpawnType::DestructibleObject, e.g. pots), too much information (it would be 120k+ markers). Still lacks reference info such as quests and container spawns.
+
+To identify the markers, draw them all in the square CRS (about 812900 units wide) and compare them to the existing maps.
+Drawing 50k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster). Though using Leaflet is not the best choice, probably, because 3D elevation really helps, I usually use maptalks for 3D.
 
 ## Resources
 
