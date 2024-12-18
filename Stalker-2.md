@@ -190,7 +190,7 @@ Note markers have SpawnType = ESpawnType::Marker, see 44DE8E9A4E838F5C0051AAB546
 
 * _I don't remember exactly, but I think XShowUnitAndSquadUIDs RADIUS might show SIDs of items ingame, including stashes_
 
-XShowUnitAndSquadUIDs does not work. But it's an interesting idea to utilize UE4SS lua scripts to find items.
+XShowUnitAndSquadUIDs does not work. But it's an interesting idea to utilize UE4SS lua scripts to find items with raycasting.
 
 * _the active WP landscape size is 816000x816000 ue units, UI view scaled size is 32512x32512 the map texture projected on a plane which 32.512x32.512 units and then rendered in sections to UI. I simply measured it with live coordinates. This scale is what my teleport-anywhere-on-the-map-by-click mod uses._
 
