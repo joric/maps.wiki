@@ -3,7 +3,7 @@ The map was updated to the game version 1.0.3.
 * Live demo with 60k markers: https://joric.github.io/stalker
 * Source code: https://github.com/joric/stalker
 
-## Trivia
+## The Map
 
 Stalker 2 uses UE5 blueprints with a proprietary plugin that stores all the metainfo in .cfg files. You don't have to read .umap, most of the data is in the .cfg files that are in the "Stalker2/Content/GameLite/GameData/SpawnActorPrototypes" folder.
 
