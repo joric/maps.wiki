@@ -194,7 +194,7 @@ XShowUnitAndSquadUIDs does not work. But it's an interesting idea to use UE4SS l
 
 * _the active WP landscape size is 816000x816000 ue units, UI view scaled size is 32512x32512 the map texture projected on a plane which 32.512x32.512 units and then rendered in sections to UI. I simply measured it with live coordinates. This scale is what my teleport-anywhere-on-the-map-by-click mod uses._
 
-I actually map 812900 to 65536x65536. If I map at 816000 everything will be off (pot/non-pot textures?). The 812900 is the largest landscape allowed in UE5 (8129x8129, NOT 8192) with 100x scaling, see [Unreal Engine Techincal Guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-technical-guide-in-unreal-engine).
+I actually use 812900 and 65536x65536. At 816000 everything will be off (pot/non-pot textures?). The 812900 is the largest landscape allowed in UE5 (8129x8129, NOT 8192) with 100x scaling, see [Unreal Engine Techincal Guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-technical-guide-in-unreal-engine).
 
 ## References
 
