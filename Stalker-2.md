@@ -116,7 +116,7 @@ Still figuring out. E.g. CA_lie_bed contextual action determines a usable bed, e
 
 Configurations look totally identical and there are no cross references. Maybe scripted?
 
-## Triggers
+### Triggers
 
 The trigger next to the player's bed in Zalissya (CD0767DC4762AD400AE9C695678C180C) appears to be a door trigger.
 
