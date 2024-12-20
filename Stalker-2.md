@@ -75,6 +75,9 @@ Every region is different color. It's not very web friendly because it needs pix
 
 Regions were autotraced from T_Regions_Map.uasset to svg https://joric.github.io/stalker/scripts/T_Regions_Map.svg, edited to match T_GLOBAL_MAP_BASE.uasset and exported to geojson https://joric.github.io/stalker/regions.json with [svg2geojson](https://github.com/Phrogz/svg2geojson).
 
+To calculate polygon centroid it has to be added to the map, so you have to add/remove it on loading.
+To calculate if mouse is in polygon bounds you can use either mouse events, or a plugin (because leaflet doesn't have a function to do that): https://github.com/hayeswise/Leaflet.PointInPolygon
+
 ## Markers
 
 Stalker 2 uses UE5 blueprints with a proprietary plugin that stores all the metainfo in .cfg files. You don't have to read .umap, most of the data is in the .cfg files that are in the "Stalker2/Content/GameLite/GameData/SpawnActorPrototypes" folder.
