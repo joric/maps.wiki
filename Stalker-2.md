@@ -2,6 +2,7 @@ The PDA tileset is from 1.0.3. Markers are from 1.0.3 (pending update to 1.1.1).
 
 * Live demo: https://joric.github.io/stalker
 * Source: https://github.com/joric/stalker
+* Tiles: https://github.com/joric/stalker2_tileset/wiki
 
 ## Markers
 
@@ -74,6 +75,8 @@ With this it reads like this, but still fails at image saving (`[ERR] System.Nul
   }
 ]
 ```
+
+There are some extra layers also, see: https://github.com/joric/stalker2_tileset/wiki#extras
 
 ## Regions
 
