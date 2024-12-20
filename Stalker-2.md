@@ -15,7 +15,7 @@ I've made a gzipped marker set with 60k markers. It does not include desctuctibl
 To identify the markers, draw them all in the square CRS (about 812900 units wide) and compare them to the existing maps.
 Drawing 50k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster).
 
-The 812900 is the largest landscape allowed in UE5 (8129x8129, NOT 8192) with 100x scaling, see [Unreal Engine Techincal Guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-technical-guide-in-unreal-engine).
+The 812900 is the largest landscape allowed in UE5 (8129x8129, NOT 8192) with 100x scaling, see [Techincal Guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-technical-guide-in-unreal-engine).
 
 ## Resources
 
