@@ -32,6 +32,8 @@ See https://github.com/joric/stalker2_tileset/wiki for download links.
 
 You can look for high quality lossless source on [S.T.A.L.K.E.R. 2 Moding Community Discord](https://discord.gg/WNrwkbkqZv). LongerWarrior managed to export Stalker 2 (1.0.3) PDA map in full resolution (64k x 64k) map in 8 horizontal chunks.
 
+There are some extra layers also, see: https://github.com/joric/stalker2_tileset/wiki#extras
+
 The bitmaps for each region for high/low/medium mips are in one of the paks. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format.
 
 * _that world map is from T_WorldMap_UDIM.uasset it's virtual texture and all mips data are in ubulk i did modify fmodel source to extract tiles, cause otherwise it can't handle that texture ... i think i deleted everything, i was just a challenge to get that mip0 texture_
@@ -77,8 +79,6 @@ With this it reads like this, but still fails at image saving (`[ERR] System.Nul
   }
 ]
 ```
-
-There are some extra layers also, see: https://github.com/joric/stalker2_tileset/wiki#extras
 
 ## Regions
 
