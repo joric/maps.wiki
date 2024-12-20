@@ -26,7 +26,7 @@ The 812900 is the largest landscape allowed in UE5 (8129x8129, NOT 8192) with 10
 * For binary resources in the object root (e.g. cfg files) select object in the tree, press packages.
 * Use "export Raw Data" to save. Exported resources appear in the "Exports" directory by default.
 
-## Tileset
+## Tiles
 
 See https://github.com/joric/stalker2_tileset/wiki for download links.
 
