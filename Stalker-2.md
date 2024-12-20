@@ -6,14 +6,14 @@ The PDA tileset is from 1.0.3. Markers were updated to game version 1.1.1 (2024-
 
 ## Resources
 
-See https://rentry.org/TravesS2moddingBible
-
 * Download FModel, add undetected game, UE5_1 (you need 5.1!), press plus.
 * Add AES key (Directory - AES): `0x33..googleit..86`
 * Add mapping (Settings - General - Local Mapping File): [.usmap Mappings file](https://www.nexusmods.com/stalker2heartofchornobyl/mods/116).
 * Select all packages (pack, utoc, etc), press "Load". The game directory tree appears in "Folders".
 * For binary resources in the object root (e.g. cfg files) select object in the tree, press packages.
 * Use "export Raw Data" to save. Exported resources appear in the "Exports" directory by default.
+
+See https://rentry.org/TravesS2moddingBible for details.
 
 ## Tiles
 
