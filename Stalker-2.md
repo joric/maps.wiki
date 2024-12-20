@@ -211,3 +211,4 @@ I actually use 812900 and 65536x65536. At 816000 everything will be off (pot/non
 * https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
 * https://github.com/joric/maps/wiki/Fallout-London/
 * https://joric.github.io/supraland/3d/
+* https://rentry.org/TravesS2moddingBible
