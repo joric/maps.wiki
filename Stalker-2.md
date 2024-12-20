@@ -126,8 +126,7 @@ Map:
 
 Game:
 
-![image](https://github.com/user-attachments/assets/467ae086-4987-425c-ac1a-8589e50f03cd)
-
+![397786935-467ae086-4987-425c-ac1a-8589e50f03cd](https://github.com/user-attachments/assets/90236b39-7919-41b9-aec0-a83299d82208)
 
 All the small random stuff spawns are there, but no personal bed/stash markers, which is weird. They are not in the destructable items either.
 
