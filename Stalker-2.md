@@ -7,7 +7,7 @@ The PDA tileset is from 1.0.3. Markers were updated to game version 1.1.1 (2024-
 ## Resources
 
 * Download FModel, add undetected game, UE5_1 (you need 5.1!), press plus.
-* Add AES key (Directory - AES): `0x33A604DF49A07FFD4A4C919962161F5C35A134D37EFA98DB37A34F6450D7D386`
+* Add AES key (Directory - AES): `0x33googleit86`
 * Add mapping (Settings - General - Local Mapping File): [.usmap Mappings file](https://www.nexusmods.com/stalker2heartofchornobyl/mods/116).
 * Select all packages (pack, utoc, etc), press "Load". The game directory tree appears in "Folders".
 * For binary resources in the object root (e.g. cfg files) select object in the tree, press packages.
