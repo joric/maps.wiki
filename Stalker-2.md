@@ -18,7 +18,6 @@ The PDA tileset is from 1.0.3. Markers were updated to game version 1.1.1 (2024-
 LongerWarrior from [S.T.A.L.K.E.R. 2 Moding Community Discord](https://discord.gg/WNrwkbkqZv) managed to export Stalker 2 (1.0.3 at the time) PDA map in full resolution (64k x 64k) map in 8 horizontal chunks.
 
 * See https://github.com/joric/stalker2_tileset/wiki for download links.
-* There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
 
 The bitmaps for each region for high/low/medium mips are in one of the paks. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format.
 
@@ -65,6 +64,15 @@ With this it reads like this, but still fails at image saving (`[ERR] System.Nul
   }
 ]
 ```
+### Extras
+
+There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
+
+* extras/wb: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_GLOBAL_MAP_BASE.uasset` (12951x12951 -> 16384x16384, jpg)
+* extras/ld: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_WorldMap_LDScheme.uasset` (4096x4096, png)
+* extras/s1: https://www.nexusmods.com/stalker2heartofchornobyl/images/212 (8599x7452 -> 8192x8192, png)
+
+"LD" in T_WorldMap_LDScheme.uasset possibly means "Low Detail".
 
 ## Regions
 
