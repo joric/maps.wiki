@@ -120,6 +120,28 @@ Configurations look totally identical and there are no cross references. Maybe s
 
 In Rookie Village (search for sid 8F127B07488EDA6B91F2559277D5E7C2, it's a pack of items nearby) bed and chest markers seems to be missing. Either they are in nested structs (I only scan top level) or in .umap.
 
+All the small random stuff spawns are there, but no personal bed/stash markers, which is weird. They are not in the destructable items either.
+
+Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. Sidorovich is not marked as trader, there is only CA_Quest_Hub_Survey_PDA (DD0AE5FB49F0CD9DC8807DA8B35783A6) in his place. This seems important:
+
+* Content/GameLite/GameData/ContextualActionBlueprintPrototypes/CA_Quest_Hub_Survey_PDA.cfg
+* Content/GameLite/GameData/ContextualActionNodePrototypes/CA_Quest_Hub_Survey_PDA.cfg
+
+There's a trigger volume 48716F37408178733ECBE58FB6F4613B in the basement that has references from other files, e.g. Content/GameLite/GameData/SpawnActorPrototypes/WorldMap_WP/46E399AC4C52E90CC5AA0CA869E16653.cfg (ESpawnType::Shelter) it's referred as one of 5 "volumes" that are probably a list of shelters, scattered around the village:
+
+```js
+            "[5]": {
+              "data": {
+                "Volume": "48716F37408178733ECBE58FB6F4613B",
+                "ShowMarker": "true",
+                "NumOfContextualActions": 0,
+                "RestrictorVolume": "0E1EBF084B4DC5EF59FC55A3366ED8D1"
+              }
+            }
+```
+
+The "RestrictorVolume" doesn't appear in .cfg files either.
+
 ### Triggers
 
 The trigger next to the player's bed in Zalissya (CD0767DC4762AD400AE9C695678C180C) appears to be a door trigger.
@@ -166,32 +188,6 @@ It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes
       }
     },
 ```
-
-## Locations
-
-### Rookie Village
-
-Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. Sidorovich is not marked as trader, there is only CA_Quest_Hub_Survey_PDA (DD0AE5FB49F0CD9DC8807DA8B35783A6) in his place. This seems important:
-
-* Content/GameLite/GameData/ContextualActionBlueprintPrototypes/CA_Quest_Hub_Survey_PDA.cfg
-* Content/GameLite/GameData/ContextualActionNodePrototypes/CA_Quest_Hub_Survey_PDA.cfg
-
-There's a trigger volume 48716F37408178733ECBE58FB6F4613B in the basement that has references from other files, e.g. Content/GameLite/GameData/SpawnActorPrototypes/WorldMap_WP/46E399AC4C52E90CC5AA0CA869E16653.cfg (ESpawnType::Shelter) it's referred as one of 5 "volumes" that are probably a list of shelters, scattered around the village:
-
-```js
-            "[5]": {
-              "data": {
-                "Volume": "48716F37408178733ECBE58FB6F4613B",
-                "ShowMarker": "true",
-                "NumOfContextualActions": 0,
-                "RestrictorVolume": "0E1EBF084B4DC5EF59FC55A3366ED8D1"
-              }
-            }
-```
-
-The "RestrictorVolume" doesn't appear in .cfg files, it's probably in .umap.
-
-All the small random stuff spawns are there, but no personal bed/stash markers, which is weird. They are not in the destructable items either.
 
 ## Misc
 
