@@ -118,6 +118,10 @@ Still figuring out. E.g. CA_lie_bed contextual action determines a usable bed, e
 
 Configurations look totally identical and there are no cross references. Maybe scripted?
 
+In cordon (rookie village) bed and chest markers seems to be missing. Either they are in nested structs (I only scan top level) or in .umap.
+
+![image](https://github.com/user-attachments/assets/e1fdea3f-b707-4488-8b57-6c8eaeb57151)
+
 ### Triggers
 
 The trigger next to the player's bed in Zalissya (CD0767DC4762AD400AE9C695678C180C) appears to be a door trigger.
