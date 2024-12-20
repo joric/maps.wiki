@@ -81,7 +81,7 @@ The region markers are in `/Stalker2/Content/GameLite/GameData/MarkerPrototypes.
 Also see `Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset` it's a texture that marks regions.
 Every region is different color. It's not very web friendly because it needs pixel manipulation. The [png file](https://github.com/user-attachments/assets/27cf3f77-83f9-4fa8-96b4-757309eaae28) is just 20 kb though.
 
-Regions were autotraced from Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset to svg here https://joric.github.io/stalker/scripts/T_Regions_Map.svg, fixed a bit and then exported to geojson here https://joric.github.io/stalker/regions.json
+Regions were autotraced from Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset to svg here [T_Regions_Map.svg](https://joric.github.io/stalker/scripts/T_Regions_Map.svg), fixed a bit and then exported to geojson here https://joric.github.io/stalker/regions.json
 
 ## Items
 
