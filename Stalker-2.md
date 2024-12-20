@@ -4,19 +4,6 @@ The PDA tileset is from 1.0.3. Markers are from 1.0.3 (pending update to 1.1.1).
 * Source: https://github.com/joric/stalker
 * Tiles: https://github.com/joric/stalker2_tileset/wiki
 
-## Markers
-
-Stalker 2 uses UE5 blueprints with a proprietary plugin that stores all the metainfo in .cfg files. You don't have to read .umap, most of the data is in the .cfg files that are in the "Stalker2/Content/GameLite/GameData/SpawnActorPrototypes" folder.
-
-For the markers you'd have to scan all .cfg files in GameData and extract spawn coordinates and other properties. I personally just use FModel to export all .cfg files as raw data, then read them from the disk.
-
-I've made a gzipped marker set with 60k markers. It does not include desctuctible objects (ESpawnType::DestructibleObject, e.g. pots), because it would be 120k+ markers. Still lacks reference info such as quests and container spawns.
-
-To identify the markers, draw them all in the square CRS (about 812900 units wide) and compare them to the existing maps.
-Drawing 50k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster).
-
-The 812900 is the largest landscape allowed in UE5 (8129x8129, NOT 8192) with 100x scaling, see [UE5 Techincal Guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-technical-guide-in-unreal-engine).
-
 ## Resources
 
 * Download FModel, add undetected game, UE5_1 (you need 5.1!), press plus.
@@ -88,14 +75,27 @@ Every region is different color. It's not very web friendly because it needs pix
 
 Regions were autotraced from T_Regions_Map.uasset to svg https://joric.github.io/stalker/scripts/T_Regions_Map.svg, edited to match T_GLOBAL_MAP_BASE.uasset and exported to geojson https://joric.github.io/stalker/regions.json with [svg2geojson](https://github.com/Phrogz/svg2geojson).
 
-## Items
+## Markers
+
+Stalker 2 uses UE5 blueprints with a proprietary plugin that stores all the metainfo in .cfg files. You don't have to read .umap, most of the data is in the .cfg files that are in the "Stalker2/Content/GameLite/GameData/SpawnActorPrototypes" folder.
+
+For the markers you'd have to scan all .cfg files in GameData and extract spawn coordinates and other properties. I personally just use FModel to export all .cfg files as raw data, then read them from the disk.
+
+I've made a gzipped marker set with 60k markers. It does not include desctuctible objects (ESpawnType::DestructibleObject, e.g. pots), because it would be 120k+ markers. Still lacks reference info such as quests and container spawns.
+
+To identify the markers, draw them all in the square CRS (about 812900 units wide) and compare them to the existing maps.
+Drawing 50k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster).
+
+The 812900 is the largest landscape allowed in UE5 (8129x8129, NOT 8192) with 100x scaling, see [UE5 Techincal Guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-technical-guide-in-unreal-engine).
+
+### Items
 
 There are a few markers in MarkerPrototypes.cfg and probably SpawnActorPrototypes but the vast majority is probably still in umap as blueprints.
 It's just easier to use built in UE map layout rather than something else.
 
 I use cfg files in json format, see [scripts](https://github.com/joric/stalker/tree/main/scripts) directory. I just linked them all together in a 400Mb file to browse.
 
-### Weapon
+#### Weapon
 
 Use file search (Packages - Search) to find files by name. Most object properties are in the GameLite/GameData directory.
 
@@ -107,7 +107,7 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 * Also a csv about faction relations: `Exports\Stalker2\Content\GameLite\GameData\Relations.csv`
 * Caliber upgrade, see ChangeCaliber045Effect in UpgradePrototypes.cfg
 
-### Personal Items
+#### Personal Items
 
 Still figuring out. E.g. CA_lie_bed contextual action determines a usable bed, e.g.:
 
