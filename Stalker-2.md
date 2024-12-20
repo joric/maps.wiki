@@ -120,7 +120,14 @@ Configurations look totally identical and there are no cross references. Maybe s
 
 In Rookie Village (search for sid 8F127B07488EDA6B91F2559277D5E7C2, it's a pack of items nearby) bed and chest markers seems to be missing. Either they are in nested structs (I only scan top level) or in .umap.
 
+Map:
+
 ![image](https://github.com/user-attachments/assets/a873de7c-1f05-478c-88a1-900ddb926c31)
+
+Game:
+
+![image](https://github.com/user-attachments/assets/467ae086-4987-425c-ac1a-8589e50f03cd)
+
 
 All the small random stuff spawns are there, but no personal bed/stash markers, which is weird. They are not in the destructable items either.
 
