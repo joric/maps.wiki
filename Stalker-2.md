@@ -17,7 +17,7 @@ See https://rentry.org/TravesS2moddingBible for details.
 
 ## Tiles
 
-LongerWarrior from [S.T.A.L.K.E.R. 2 Moding Community Discord](https://discord.gg/WNrwkbkqZv) managed to export Stalker 2 (1.0.3 at the time) PDA map in full resolution (64k x 64k) map in 8 horizontal chunks.
+LongerWarrior from [S.T.A.L.K.E.R. 2 Moding Community Discord](https://discord.gg/WNrwkbkqZv) managed to export Stalker 2 (1.0.3 at the time) PDA map in full resolution (64k x 64k) in 8 horizontal chunks.
 
 * See https://github.com/joric/stalker2_tileset/wiki for download links.
 
