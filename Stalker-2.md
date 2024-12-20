@@ -75,7 +75,7 @@ Every region is different color. It's not very web friendly because it needs pix
 
 Regions were autotraced from T_Regions_Map.uasset to svg https://joric.github.io/stalker/scripts/T_Regions_Map.svg, edited to match T_GLOBAL_MAP_BASE.uasset and exported to geojson https://joric.github.io/stalker/regions.json with [svg2geojson](https://github.com/Phrogz/svg2geojson).
 
-To calculate polygon centroid (NOT the average of polygon bounds) to place a label, leaflet polygons have `.getCenter()`, but the polygon has to be added to the map (e.g. add/remove on loading). To calculate if point is in polygon you can use either mouse events, or the [Leaflet.PointInPolygon](https://github.com/hayeswise/Leaflet.PointInPolygon) plugin.
+To calculate polygon centroid (NOT the average of polygon bounds) to place a label, leaflet polygons have `.getCenter()`, but the polygon has to be added to the map (I had to add/remove it on loading). To calculate if point is in polygon you can use either mouse events, or the [Leaflet.PointInPolygon](https://github.com/hayeswise/Leaflet.PointInPolygon) plugin.
 
 ## Markers
 
