@@ -68,9 +68,7 @@ With this it reads like this, but still fails at image saving (`[ERR] System.Nul
 ]
 ```
 
-I tried to read it with UEParse, it's incredlibly slow, the data is Oogle compressed, see IoStoreReader.py `def Read(self, chunkid: FIoChunkId) -> BinaryStream`. It sure lacks progress indicator there. It takes a few minutes to unpack and ubulk.
-
-You can use ZenTools to extract the `T_WorldMap_UDIM.ubulk` (3GB), it's much faster than UETools.
+I tried to read it with UEParse, it's incredlibly slow, the data is Oogle compressed, see IoStoreReader.py `def Read(self, chunkid: FIoChunkId) -> BinaryStream`. It sure lacks progress indicator there. It takes a few minutes to unpack an ubulk. You can use ZenTools to extract the `T_WorldMap_UDIM.ubulk` (3GB), it's much faster than UETools.
 
 `ZenTools.exe ExtractPackages "C:\\Temp\zentools\\Paks" "C:\\Temp\\zentools\\Output" -AES=0x33.. -ZenPackageVersion=Initial`
 
