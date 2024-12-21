@@ -66,6 +66,9 @@ With this it reads like this, but still fails at image saving (`[ERR] System.Nul
   }
 ]
 ```
+
+I tried to read it with UEParse, it's incredlibly slow, the data is Oogle compressed, see IoStoreReader.py `def Read(self, chunkid: FIoChunkId) -> BinaryStream`. It sure lacks progress indicator there. It takes a few minutes to unpack.
+
 ### Extras
 
 There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
