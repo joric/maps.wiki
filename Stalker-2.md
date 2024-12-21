@@ -74,8 +74,7 @@ You can use ZenTools to extract the `T_WorldMap_UDIM.ubulk` (3GB), it's much fas
 
 `ZenTools.exe ExtractPackages "C:\\Temp\zentools\\Paks" "C:\\Temp\\zentools\\Output" -AES=0x33.. -ZenPackageVersion=Initial`
 
-Then you'd have to extract a texture from it. Looks like `FTexturePlatformData.py` in UETools throws exception "Virtual Textures are not implemented",
-so you'd have to implement your own virtual texture reader.
+Then you'd have to extract a texture from it. I tried to stop the reader early, but `FTexturePlatformData.py` in UETools still throws exception "Virtual Textures are not implemented", so you'd have to implement your own virtual texture reader.
 
 ### Extras
 
