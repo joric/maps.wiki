@@ -74,7 +74,7 @@ I tried to read it with UEParse, it's incredlibly slow, the data is Oogle compre
 
 Then you'd have to extract a texture from ubulk. Normally ubulk is just a renamed DDS but imagemagick fails (probably there's a nested header). With UETools I tried to stop the reader early, but `FTexturePlatformData.py` in UETools still throws exception "Virtual Textures are not implemented", so you'd have to implement your own virtual texture reader, maybe using [CUE4Parse](https://github.com/FabianFG/CUE4Parse).
 
-## Extras
+### Extras
 
 There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
 
