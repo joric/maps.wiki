@@ -72,7 +72,7 @@ I tried to read it with UEParse, it's incredlibly slow, the data is Oogle compre
 
 `ZenTools.exe ExtractPackages "C:\\Temp\zentools\\Paks" "C:\\Temp\\zentools\\Output" -AES=0x33.. -ZenPackageVersion=Initial`
 
-Then you'd have to extract a texture from it. With UETools I tried to stop the reader early, but `FTexturePlatformData.py` in UETools still throws exception "Virtual Textures are not implemented", so you'd have to implement your own virtual texture reader.
+Then you'd have to extract a texture from it. With UETools I tried to stop the reader early, but `FTexturePlatformData.py` in UETools still throws exception "Virtual Textures are not implemented", so you'd have to implement your own virtual texture reader, maybe using [CUE4Parse](https://github.com/FabianFG/CUE4Parse).
 
 ### Extras
 
