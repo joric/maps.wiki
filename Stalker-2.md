@@ -73,9 +73,7 @@ I tried to read it with UEParse, it's incredlibly slow, the data is Oogle compre
 You can use ZenTools to extract the `T_WorldMap_UDIM.ubulk`, it's much faster than UETools. Then you'd have to extract a texture from it.
 This is what UETools can do, I'll look into it. WIP.
 
-```
-ZenTools.exe ExtractPackages "C:\\Temp\zentools\\Paks" "C:\\Temp\\zentools\\Output" -AES=0x33.. -ZenPackageVersion=Initial 
-```
+`ZenTools.exe ExtractPackages "C:\\Temp\zentools\\Paks" "C:\\Temp\\zentools\\Output" -AES=0x33.. -ZenPackageVersion=Initial`
 
 ### Extras
 
