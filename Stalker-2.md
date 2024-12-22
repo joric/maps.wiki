@@ -16,9 +16,9 @@ See https://rentry.org/TravesS2moddingBible for details.
 
 ## Tileset
 
-* Tileset repository: https://github.com/joric/stalker2_tileset/wiki
-
 There is a bunch of maps, the PDA map is in `T_WorldMap_UDIM.uasset`, it's a large virtual texture (over 3GB).
+
+* Tileset repository: https://github.com/joric/stalker2_tileset/wiki
 
 LongerWarrior from [S.T.A.L.K.E.R. 2 Moding Community Discord](https://discord.gg/WNrwkbkqZv) managed to export Stalker 2 (1.0.3 at the time) PDA map in full resolution (64k x 64k) in 8 horizontal chunks.
 
