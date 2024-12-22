@@ -74,7 +74,7 @@ I tried to read it with UEParse, it's incredlibly slow and lacks a progress indi
 
 You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract the `T_WorldMap_UDIM.ubulk` (3GB) from `pakchunk16-Windows.*`, it's much faster than UETools: `ZenTools.exe ExtractPackages "C:\\Temp\\Packs" "C:\\Temp\\Output" -AES=0x33.. -ZenPackageVersion=Initial`
 
-Then you'd have to extract a texture from ubulk. I you stop the ubulk reader early, and continue to texture conversion, `FTexturePlatformData.py` throws exception "Virtual Textures are not implemented", it needs a virtual texture reader, e.g. ported from [CUE4Parse](https://github.com/FabianFG/CUE4Parse).
+I you stop the ubulk reader early and continue to texture conversion, `FTexturePlatformData.py` throws exception "Virtual Textures are not implemented", it needs a virtual texture reader, e.g. ported from [CUE4Parse](https://github.com/FabianFG/CUE4Parse).
 
 Virtual textures in ubulk appear to be simply a bunch of DXT1 tiles stitches together (the first mip is in 256x256 tiles starting from ubulk+4), try DXT1 decompressor (lossy, 4x4 blocks), the color looks similar, so it should work.
 
