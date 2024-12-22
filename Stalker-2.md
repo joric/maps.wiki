@@ -44,31 +44,7 @@ public static bool AlwaysUseChunkedReader = true;
 public static bool AllowLargeFiles = true;
 ```
 
-With this it reads like this, but still fails at image saving (`[ERR] System.NullReferenceException: Object reference not set to an instance of an object. at FModel.ViewModels.TabItem.SaveImage(TabImage image, String path)`)
-
-```json
-[
-  {
-    "Type": "Texture2D",
-    "Name": "T_WorldMap_UDIM",
-    "Class": "UScriptClass'Texture2D'",
-    "Properties": {
-      "ImportedSize": {
-        "X": 65536,
-        "Y": 65536
-      },
-      "LightingGuid": "278B7F09-47408D2E-D7D028A8-5AD49DE4",
-      "LODGroup": "TextureGroup::TEXTUREGROUP_UI",
-      "VirtualTextureStreaming": true
-    },
-    "SizeX": 0,
-    "SizeY": 0,
-    "PackedData": 0,
-    "PixelFormat": "PF_Unknown",
-    "FirstMipToSerialize": -1
-  }
-]
-```
+With this it reads the ubulk, but still fails at image saving (`[ERR] System.NullReferenceException: Object reference not set to an instance of an object. at FModel.ViewModels.TabItem.SaveImage(TabImage image, String path)`).
 
 I tried to read it with UEParse, it's incredlibly slow and lacks a progress indicator. The data is Oogle compressed, see `IoStoreReader.py`: `def Read(self, chunkid: FIoChunkId) -> BinaryStream`. It takes quite some time to unpack and then fails.
 
