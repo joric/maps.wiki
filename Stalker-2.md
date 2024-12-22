@@ -2,7 +2,7 @@ The PDA tileset is from 1.0.3. Markers were updated to game version 1.1.1 (2024-
 
 * Live demo: https://joric.github.io/stalker
 * Source: https://github.com/joric/stalker
-* Tileset wiki: https://github.com/joric/stalker2_tileset/wiki
+* Tileset: https://github.com/joric/stalker2_tileset/wiki
 
 ## Resources
 
