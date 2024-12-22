@@ -74,7 +74,7 @@ I tried to read it with UEParse, it's incredlibly slow, the data is Oogle compre
 
 Then you'd have to extract a texture from ubulk. I tried to stop the ubulk reader early, and continue to texture conversion, but `FTexturePlatformData.py` throws exception "Virtual Textures are not implemented", so you'd have to run your own virtual texture reader, e.g. one from [CUE4Parse](https://github.com/FabianFG/CUE4Parse).
 
-Virtual textures in ubulk appear to be simply a bunch of tiles stitches together (the first mip is in 256x256 tiles starting from ubulk+4), try DXT1 decompressor (lossy), the color looks similar, so it should work.
+Virtual textures in ubulk appear to be simply a bunch of DXT1 tiles stitches together (the first mip is in 256x256 tiles starting from ubulk+4), try DXT1 decompressor (lossy), the color looks similar, so it should work.
 
 ```python
 from quicktex.s3tc.bc1 import BC1Decoder, BC1Texture
