@@ -41,9 +41,9 @@ I tried to rollback and rebuild FModel with patch #127 it opens T_WorldMap_UDIM.
 
 With `AlwaysUseChunkedReader = true` and `AllowLargeFiles = true` it reads ubulk, but still fails at image saving (`[ERR] System.NullReferenceException: Object reference not set to an instance of an object.
 
-I tried to read it with UEParse, it's incredlibly slow and lacks a progress indicator. The data is Oogle compressed, see `IoStoreReader.py`: `def Read(self, chunkid: FIoChunkId) -> BinaryStream`. It takes quite some time to unpack and then fails.
+I tried to read it with UE4Parse, it's incredlibly slow and lacks a progress indicator. The data is Oogle compressed, see `IoStoreReader.py`: `def Read(self, chunkid: FIoChunkId) -> BinaryStream`. It takes quite some time to unpack and then fails.
 
-I you stop the ubulk reader early and continue to texture conversion, `FTexturePlatformData.py` throws exception "Virtual Textures are not implemented". It needs a virtual texture reader, e.g. backported from [CUE4Parse](https://github.com/FabianFG/CUE4Parse). My take: [vt_reader.py](https://gist.github.com/joric/3d516b7f192f788a74cc1e923524cefd).
+I you stop the ubulk reader early and continue to texture conversion, UE4Parse throws exception "Virtual Textures are not implemented". It needs a virtual texture reader, e.g. backported from [CUE4Parse](https://github.com/FabianFG/CUE4Parse). My take: [vt_reader.py](https://gist.github.com/joric/3d516b7f192f788a74cc1e923524cefd).
 
 You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract the `T_WorldMap_UDIM.ubulk` (3GB) from `pakchunk16-Windows.*`, it's much faster than UETools: `ZenTools.exe ExtractPackages "C:\\Temp\\Packs" "C:\\Temp\\Output" -AES=0x33.. -ZenPackageVersion=Initial`
 
