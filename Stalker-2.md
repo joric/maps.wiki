@@ -76,6 +76,19 @@ Then you'd have to extract a texture from ubulk. I tried to stop the ubulk reade
 
 Virtual textures in ubulk appear to be simply a bunch of tiles stitches together (the first mip is in 256x256 tiles starting from ubulk+4), try DXT1 decompressor (lossy), the color looks similar, so it should work.
 
+```python
+from quicktex.s3tc.bc1 import BC1Decoder, BC1Texture
+from PIL import Image
+w = h = 256
+f = open('../data/T_WorldMap_UDIM.ubulk', 'rb')
+b = f.read()
+b = b[4:] # first 4 bytes reserved for codec
+t = BC1Texture.from_bytes(b, w, h)
+image_bytes = BC1Decoder().decode(t).tobytes()
+im = Image.frombytes('RGBA', (w,h), image_bytes)
+im.show()
+```
+
 ### Extras
 
 There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
