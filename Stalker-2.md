@@ -72,7 +72,7 @@ With this it reads like this, but still fails at image saving (`[ERR] System.Nul
 
 I tried to read it with UEParse, it's incredlibly slow and lacks a progress indicator. The data is Oogle compressed, see `IoStoreReader.py`: `def Read(self, chunkid: FIoChunkId) -> BinaryStream`. It takes quite some time to unpack and then fails.
 
-I you stop the ubulk reader early and continue to texture conversion, `FTexturePlatformData.py` throws exception "Virtual Textures are not implemented". It needs a virtual texture reader, e.g. backported from [CUE4Parse](https://github.com/FabianFG/CUE4Parse).
+I you stop the ubulk reader early and continue to texture conversion, `FTexturePlatformData.py` throws exception "Virtual Textures are not implemented". It needs a virtual texture reader, e.g. backported from [CUE4Parse](https://github.com/FabianFG/CUE4Parse). [My take](https://gist.github.com/joric/3d516b7f192f788a74cc1e923524cefd).
 
 You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract the `T_WorldMap_UDIM.ubulk` (3GB) from `pakchunk16-Windows.*`, it's much faster than UETools: `ZenTools.exe ExtractPackages "C:\\Temp\\Packs" "C:\\Temp\\Output" -AES=0x33.. -ZenPackageVersion=Initial`
 
