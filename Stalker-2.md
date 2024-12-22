@@ -2,7 +2,6 @@ The PDA tileset is from 1.0.3. Markers were updated to game version 1.1.2 (2024-
 
 * Live demo: https://joric.github.io/stalker
 * Source: https://github.com/joric/stalker
-* Tileset repository: https://github.com/joric/stalker2_tileset/wiki
 
 ## Resources
 
@@ -15,7 +14,9 @@ The PDA tileset is from 1.0.3. Markers were updated to game version 1.1.2 (2024-
 
 See https://rentry.org/TravesS2moddingBible for details.
 
-## Tiles
+## Tileset
+
+* Tileset repository: https://github.com/joric/stalker2_tileset/wiki
 
 There is a bunch of maps, the PDA map is in `T_WorldMap_UDIM.uasset`, it's a large virtual texture (over 3GB).
 
