@@ -82,7 +82,7 @@ from PIL import Image
 w = h = 256
 f = open('../data/T_WorldMap_UDIM.ubulk', 'rb')
 b = f.read()
-b = b[4:] # first 4 bytes reserved for codec
+b = b[4:] # first 4 bytes reserved for payload offset
 t = BC1Texture.from_bytes(b, w, h)
 image_bytes = BC1Decoder().decode(t).tobytes()
 im = Image.frombytes('RGBA', (w,h), image_bytes)
