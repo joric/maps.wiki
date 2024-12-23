@@ -50,7 +50,7 @@ I've made a simple script that can export virtual textures from .ubulk in a cust
 
 * https://gist.github.com/joric/6d86c6f9e20c64a448e49e5eb9e96698 (vt_simple.py)
 
-It's still kind of complex though, considering tile borders. Read more here: https://discourse.threejs.org/t/virtual-textures/53353
+It's still kind of complex though, considering tile borders. More info here: https://discourse.threejs.org/t/virtual-textures/53353
 
 ### Extras
 
