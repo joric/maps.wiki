@@ -58,6 +58,8 @@ image_bytes = BC1Decoder().decode(texture).tobytes()
 Image.frombytes('RGBA', (w,h), image_bytes).show()
 ```
 
+It may be pretty complex though, considering tile border and stuff. Read more about virtual textures here: https://discourse.threejs.org/t/virtual-textures/53353
+
 ### Extras
 
 There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
