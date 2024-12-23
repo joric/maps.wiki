@@ -55,8 +55,7 @@ f = open('../data/T_WorldMap_UDIM.ubulk', 'rb')
 b = f.read()[4:] # first 4 bytes reserved for payload offset
 t = BC1Texture.from_bytes(b, w, h)
 image_bytes = BC1Decoder().decode(t).tobytes()
-im = Image.frombytes('RGBA', (w,h), image_bytes)
-im.show()
+Image.frombytes('RGBA', (w,h), image_bytes).show()
 ```
 
 ### Extras
