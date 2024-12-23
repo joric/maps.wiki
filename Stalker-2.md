@@ -45,7 +45,7 @@ I you stop the ubulk reader early and continue to texture conversion, UE4Parse t
 
 You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract the `T_WorldMap_UDIM.ubulk` (3GB) from `pakchunk16-Windows.*` like so: `ZenTools.exe ExtractPackages "C:\\Temp\\Packs" "C:\\Temp\\Output" -AES=0x33.. -ZenPackageVersion=Initial`. May need UE5 binaries in your path.
 
-Virtual textures in ubulk appear to be simply a bunch of DXT1 tiles stitched together, try DXT1 decompressor (lossy, 4x4 pixel blocks). 
+Virtual textures in ubulk appear to be simply a bunch of DXT1 tiles stitched together, you can use DXT1 decompressor (lossy, 4x4 pixel blocks). 
 I've made a simple script that can export virtual textures from .ubulk in a custom number of chunks:
 
 * https://gist.github.com/joric/6d86c6f9e20c64a448e49e5eb9e96698 (vt_simple.py)
