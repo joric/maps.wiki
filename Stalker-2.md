@@ -45,20 +45,9 @@ I you stop the ubulk reader early and continue to texture conversion, UE4Parse t
 
 You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract the `T_WorldMap_UDIM.ubulk` (3GB) from `pakchunk16-Windows.*` like so: `ZenTools.exe ExtractPackages "C:\\Temp\\Packs" "C:\\Temp\\Output" -AES=0x33.. -ZenPackageVersion=Initial`
 
-Virtual textures in ubulk appear to be simply a bunch of DXT1 tiles stitches together (the first mip is in 256x256 tiles starting from ubulk+4), try DXT1 decompressor (lossy, 4x4 pixel blocks), the color looks similar, so it should work.
+Virtual textures in ubulk appear to be simply a bunch of DXT1 tiles stitches together (the first mip is in 256x256 tiles starting from ubulk+4), try DXT1 decompressor (lossy, 4x4 pixel blocks). It's kind of complex though, considering tile border and stuff. Read more about virtual textures here: https://discourse.threejs.org/t/virtual-textures/53353
 
-```python
-from quicktex.s3tc.bc1 import BC1Decoder, BC1Texture
-from PIL import Image
-w = h = 256
-f = open('../data/T_WorldMap_UDIM.ubulk', 'rb')
-data = f.read()[4:] # first 4 bytes reserved for payload offset
-texture = BC1Texture.from_bytes(data, w, h)
-image_bytes = BC1Decoder().decode(texture).tobytes()
-Image.frombytes('RGBA', (w,h), image_bytes).show()
-```
-
-It may be pretty complex though, considering tile border and stuff. Read more about virtual textures here: https://discourse.threejs.org/t/virtual-textures/53353
+* [vt_simple.py](https://gist.github.com/joric/6d86c6f9e20c64a448e49e5eb9e96698) exporting tiles from ubulk
 
 ### Extras
 
