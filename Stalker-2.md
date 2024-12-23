@@ -52,9 +52,9 @@ from quicktex.s3tc.bc1 import BC1Decoder, BC1Texture
 from PIL import Image
 w = h = 256
 f = open('../data/T_WorldMap_UDIM.ubulk', 'rb')
-b = f.read()[4:] # first 4 bytes reserved for payload offset
-t = BC1Texture.from_bytes(b, w, h)
-image_bytes = BC1Decoder().decode(t).tobytes()
+data = f.read()[4:] # first 4 bytes reserved for payload offset
+texture = BC1Texture.from_bytes(data, w, h)
+image_bytes = BC1Decoder().decode(texture).tobytes()
 Image.frombytes('RGBA', (w,h), image_bytes).show()
 ```
 
