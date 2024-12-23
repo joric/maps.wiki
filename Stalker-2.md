@@ -47,7 +47,7 @@ You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract the
 
 Virtual textures in ubulk appear to be simply a bunch of DXT1 tiles stitches together (the first mip is in 256x256 tiles starting from ubulk+4), try DXT1 decompressor (lossy, 4x4 pixel blocks). It's kind of complex though, considering tile border and stuff. Read more about virtual textures here: https://discourse.threejs.org/t/virtual-textures/53353
 
-I've made a simple script that can export virtual textures from ubulk in custom number of chunks:
+I've made a simple script that can export virtual textures from .ubulk in custom number of chunks:
 
 * https://gist.github.com/joric/6d86c6f9e20c64a448e49e5eb9e96698 (vt_simple.py)
 
