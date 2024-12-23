@@ -49,7 +49,7 @@ Virtual textures in ubulk appear to be simply a bunch of DXT1 tiles stitches tog
 
 I've made a simple script that can export tiles from ubulk, considering tile size and tile borders:
 
-* [vt_simple.py](https://gist.github.com/joric/6d86c6f9e20c64a448e49e5eb9e96698)
+* https://gist.github.com/joric/6d86c6f9e20c64a448e49e5eb9e96698 (vt_simple.py)
 
 ### Extras
 
