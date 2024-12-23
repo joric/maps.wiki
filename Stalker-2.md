@@ -66,7 +66,7 @@ There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
 * extras/ld: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_WorldMap_LDScheme.uasset` (4096x4096, png)
 * extras/s1: https://www.nexusmods.com/stalker2heartofchornobyl/images/212 (8599x7452 -> 8192x8192, png)
 
-"LD" in T_WorldMap_LDScheme.uasset possibly means "Low Detail".
+"LD" in T_WorldMap_LDScheme.uasset possibly means "Low Detail". Or "Longer Days". Or "Last Day". Not sure.
 
 ## Regions
 
