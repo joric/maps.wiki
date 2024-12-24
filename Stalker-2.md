@@ -26,7 +26,7 @@ The bitmaps for each region for high/low/medium mips are in one of the paks. You
 Asset in question: `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset` it is in `pakchunk16-Windows.utoc`.
 All the data is in ubulk packed with oogle.
 
-Stock FModel says: `[ERR] System.OverflowException: Array dimensions exceeded supported range. at CUE4Parse.UE4.IO.IoStoreReader.Read(Int64 offset, Int64 length)`
+Stock FModel says: `[ERR] System.OverflowException: Array dimensions exceeded supported range. at CUE4Parse.UE4.IO.IoStoreReader.Read(Int64 offset, Int64 length)`.
 
 * Related issue: https://github.com/FabianFG/CUE4Parse/pull/127
 
