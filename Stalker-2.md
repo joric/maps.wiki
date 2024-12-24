@@ -35,9 +35,7 @@ All the data is in ubulk packed with oogle. Stock FModel cannot open it: `[ERR] 
 
 I tried to rollback and rebuild FModel with patch #127 it opens T_WorldMap_UDIM.uasset now but still says Value cannot be null. (Parameter 'sourceArray'). Still needs fixing. With `AlwaysUseChunkedReader = true` and `AllowLargeFiles = true` it reads ubulk, but still fails at image saving (`[ERR] System.NullReferenceException: Object reference not set to an instance of an object`).
 
-I tried to read it with UE4Parse, it's incredlibly slow and lacks a progress indicator. The data is Oogle compressed, see `IoStoreReader.py`: `def Read(self, chunkid: FIoChunkId) -> BinaryStream`. It takes quite some time to unpack and then fails.
-
-I you stop the ubulk reader early and continue to texture conversion, UE4Parse throws exception "Virtual Textures are not implemented". It needs a virtual texture reader, e.g. backported from [CUE4Parse](https://github.com/FabianFG/CUE4Parse). My take (WIP): [vt_example.py](https://github.com/joric/pyUE4Parse/blob/vt/vt_example.py).
+I tried to read it with UE4Parse, it's incredlibly slow and lacks a progress indicator. The data is Oogle compressed, see `IoStoreReader.py`: `def Read(self, chunkid: FIoChunkId) -> BinaryStream`. It takes quite some time to unpack and then fails. If you stop the ubulk reader early and continue to texture conversion, UE4Parse throws exception "Virtual Textures are not implemented". It needs a virtual texture reader, e.g. backported from [CUE4Parse](https://github.com/FabianFG/CUE4Parse). My take (WIP): [vt_example.py](https://github.com/joric/pyUE4Parse/blob/vt/vt_example.py).
 
 You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract the `T_WorldMap_UDIM.ubulk` (3GB) from `pakchunk16-Windows.*` like so: `ZenTools.exe ExtractPackages "C:\\Temp\\Packs" "C:\\Temp\\Output" -AES=0x33.. -ZenPackageVersion=Initial`.
 
