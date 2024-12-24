@@ -29,9 +29,7 @@ The bitmaps for each region for high/low/medium mips are in one of the paks. You
 * _that world map is from T_WorldMap_UDIM.uasset it's virtual texture and all mips data are in ubulk i did modify fmodel source to extract tiles, cause otherwise it can't handle that texture ... i think i deleted everything, i was just a challenge to get that mip0 texture_
 
 Asset in question: `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset` it is in `pakchunk16-Windows.utoc`.
-All the data is in ubulk packed with oogle.
-
-Stock FModel says: `[ERR] System.OverflowException: Array dimensions exceeded supported range. at CUE4Parse.UE4.IO.IoStoreReader.Read(Int64 offset, Int64 length)`.
+All the data is in ubulk packed with oogle. Stock FModel cannot open it: `[ERR] System.OverflowException: Array dimensions exceeded supported range. at CUE4Parse.UE4.IO.IoStoreReader.Read(Int64 offset, Int64 length)`.
 
 * Related issue: https://github.com/FabianFG/CUE4Parse/pull/127
 
