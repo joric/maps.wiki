@@ -1,7 +1,7 @@
 The PDA tileset is from 1.0.3. Markers were updated to game version 1.1.2 (2024-12-22).
 
 * Live demo: https://joric.github.io/stalker
-* Source: https://github.com/joric/stalkerf
+* Source: https://github.com/joric/stalker
 
 ## Resources
 
@@ -43,7 +43,7 @@ You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract the
 Virtual texture in ubulk is simply a bunch of DXT1 tiles stitched together, you can use DXT1 decompressor (lossy, 4x4 pixel blocks). 
 I've made a simple script that can export virtual textures from .ubulk in a custom number of chunks:
 
-* https://gist.github.com/joric/6d86c6f9e20c64a448e49e5eb9e96698 (vt_simple.py)
+* https://github.com/joric/stalker/blob/main/scripts/vt_simple.py
 
 It's still kind of complex though, considering tile borders. More info here: https://discourse.threejs.org/t/virtual-textures/53353
 
