@@ -192,7 +192,7 @@ It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes
 ## Localization
 
 The localization asset is `Stalker2/Content/_Stalker_2/Localization/LocalizationDB.uasset`. Extract is as raw data in FModel, you get .ubulk file.
-It needs [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON.
+You may need [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON and vice-versa.
 
 ## Misc
 
