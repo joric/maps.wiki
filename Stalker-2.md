@@ -13,7 +13,7 @@ The PDA tileset is from 1.0.3. Markers were updated to game version 1.1.2 (2024-
 * Use "export Raw Data" to save. Exported resources appear in the "Exports" directory by default.
 * See https://rentry.org/TravesS2moddingBible for details.
 
-To get the pak name for the asset, load everything in FModel and then search by asset name, it shows the pak. The pak name may change as they just use sequential numbering.
+To get the pak name for the asset, load everything in FModel and then search by asset name, it shows the pak. The pak name may change in the future as they just use sequential numbering.
 
 ## Localization
 
