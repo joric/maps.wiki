@@ -17,8 +17,6 @@ The PDA tileset is from 1.0.3. Markers were updated to game version 1.1.2 (2024-
 
 There is a bunch of maps, the PDA map is in `T_WorldMap_UDIM.uasset`, it's a large virtual texture (over 3GB).
 
-* Tileset wiki: https://github.com/joric/stalker2_tileset/wiki (general info and download links)
-
 LongerWarrior from [S.T.A.L.K.E.R. 2 Moding Community Discord](https://discord.gg/WNrwkbkqZv) managed to export Stalker 2 (1.0.3 at the time) PDA map in full resolution (64k x 64k) in 8 horizontal chunks.
 
 The bitmaps for each region for high/low/medium mips are in one of the paks. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format.
@@ -51,6 +49,8 @@ I've made a simple script that can export virtual textures from .ubulk in a cust
 * https://gist.github.com/joric/6d86c6f9e20c64a448e49e5eb9e96698 (vt_simple.py)
 
 It's still kind of complex though, considering tile borders. More info here: https://discourse.threejs.org/t/virtual-textures/53353
+
+* Tileset wiki: https://github.com/joric/stalker2_tileset/wiki (general info and download links)
 
 ### Extras
 
