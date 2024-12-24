@@ -20,7 +20,7 @@ You may need [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalke
 
 ## Tileset
 
-There is a bunch of maps, the PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset` it is in `pakchunk16-Windows.utoc`. It is a large virtual texture (over 3GB).
+The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset` it is in `pakchunk16-Windows.utoc`. It is a large virtual texture (over 3GB).
 
 LongerWarrior from [S.T.A.L.K.E.R. 2 Moding Community Discord](https://discord.gg/WNrwkbkqZv) managed to export Stalker 2 (1.0.3 at the time) PDA map in full resolution (64k x 64k) in 8 horizontal chunks.
 
