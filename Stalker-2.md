@@ -50,7 +50,7 @@ I've made a simple script that can export virtual textures from .ubulk in a cust
 
 * https://github.com/joric/stalker/blob/main/scripts/vt_simple.py
 
-It's still kind of complex though, considering tile borders and Morton code. See https://discourse.threejs.org/t/virtual-textures/53353
+It's still kind of complex though, considering tile borders and Morton code. Read more about virtual textures here: https://discourse.threejs.org/t/virtual-textures/53353
 
 * Tileset wiki: https://github.com/joric/stalker2_tileset/wiki (general info and download links)
 
