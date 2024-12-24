@@ -28,10 +28,7 @@ All the data is in ubulk packed with oogle.
 
 Stock FModel says: `[ERR] System.OverflowException: Array dimensions exceeded supported range. at CUE4Parse.UE4.IO.IoStoreReader.Read(Int64 offset, Int64 length)`
 
-Related issues:
-
-* https://github.com/FabianFG/CUE4Parse/issues/95
-* https://github.com/FabianFG/CUE4Parse/pull/127
+* Related issue: https://github.com/FabianFG/CUE4Parse/pull/127
 
 I tried to rollback and rebuild FModel with patch #127 it opens T_WorldMap_UDIM.uasset now but still says Value cannot be null. (Parameter 'sourceArray'). Still needs fixing.
 
