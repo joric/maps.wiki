@@ -59,10 +59,6 @@ There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
 
 "LD" in T_WorldMap_LDScheme.uasset possibly means "Low Detail". Or "Longer Days". Or "Last Day". Not sure.
 
-### Localization
-
-* LocalizationDB.uasset needs [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON.
-
 ### Regions
 
 The region markers are in `/Stalker2/Content/GameLite/GameData/MarkerPrototypes.cfg`.
@@ -192,6 +188,12 @@ It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes
       }
     },
 ```
+
+## Localization
+
+The localization asset is `Stalker2/Content/_Stalker_2/Localization/LocalizationDB.uasset`.
+
+It needs [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON.
 
 ## Misc
 
