@@ -47,7 +47,7 @@ I've made a simple script that can export virtual textures from .ubulk in a cust
 
 It's still kind of complex though, considering tile borders. More info here: https://discourse.threejs.org/t/virtual-textures/53353
 
-* Tileset wiki: https://github.com/joric/stalker2_tileset/wiki (tileset general info and download links)
+* Tileset wiki: https://github.com/joric/stalker2_tileset/wiki (general info and download links)
 
 ### Extras
 
