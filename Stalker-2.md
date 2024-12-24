@@ -15,7 +15,7 @@ The PDA tileset is from 1.0.3. Markers were updated to game version 1.1.2 (2024-
 
 ## Localization
 
-The localization asset is `Stalker2/Content/_Stalker_2/Localization/LocalizationDB.uasset`. Extract is as raw data in FModel, you get .ubulk file.
+The localization asset is `Stalker2/Content/_Stalker_2/Localization/LocalizationDB.uasset`. Extract it as raw data in FModel, you get .ubulk file.
 You may need [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON and vice-versa.
 
 ## Tileset
