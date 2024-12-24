@@ -37,9 +37,7 @@ If you rollback and rebuild FModel with patch #127 it opens T_WorldMap_UDIM.uass
 
 With [pyUE4Parse](https://github.com/MinshuG/pyUE4Parse) it will be too slow. The data is Oogle compressed, see `IoStoreReader.py`: `def Read(self, chunkid: FIoChunkId) -> BinaryStream` and the unpaker is bad, it takes quite some time and fails. If you stop the ubulk reader early and continue to texture conversion, UE4Parse throws exception "Virtual Textures are not implemented". It needs a virtual texture reader, e.g. backported from [CUE4Parse](https://github.com/FabianFG/CUE4Parse). My take (WIP): [vt_example.py](https://github.com/joric/pyUE4Parse/blob/vt/vt_example.py).
 
-You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract the `T_WorldMap_UDIM.ubulk` (3GB) from `pakchunk16-Windows.*` like so: `ZenTools.exe ExtractPackages "C:\\Temp\\Packs" "C:\\Temp\\Output" -AES=0x33.. -ZenPackageVersion=Initial`.
-
-Virtual texture in ubulk is simply a bunch of DXT1 tiles stitched together, you can use DXT1 decompressor (lossy, 4x4 pixel blocks). 
+You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract the `T_WorldMap_UDIM.ubulk` (3GB) from `pakchunk16-Windows.*` like so: `ZenTools.exe ExtractPackages "C:\\Temp\\Packs" "C:\\Temp\\Output" -AES=0x33.. -ZenPackageVersion=Initial`. Virtual texture in ubulk is simply a bunch of DXT1 tiles stitched together, you can use DXT1 decompressor (lossy, 4x4 pixel blocks). 
 I've made a simple script that can export virtual textures from .ubulk in a custom number of chunks:
 
 * https://github.com/joric/stalker/blob/main/scripts/vt_simple.py
