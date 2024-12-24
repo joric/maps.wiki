@@ -13,7 +13,7 @@ The PDA tileset is from 1.0.3. Markers were updated to game version 1.1.2 (2024-
 * Use "export Raw Data" to save. Exported resources appear in the "Exports" directory by default.
 * See https://rentry.org/TravesS2moddingBible for details.
 
-## Tileset
+### Tileset
 
 There is a bunch of maps, the PDA map is in `T_WorldMap_UDIM.uasset`, it's a large virtual texture (over 3GB).
 
@@ -49,7 +49,7 @@ It's still kind of complex though, considering tile borders. More info here: htt
 
 * Tileset wiki: https://github.com/joric/stalker2_tileset/wiki (general info and download links)
 
-### Extras
+#### Extras
 
 There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
 
@@ -59,7 +59,11 @@ There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
 
 "LD" in T_WorldMap_LDScheme.uasset possibly means "Low Detail". Or "Longer Days". Or "Last Day". Not sure.
 
-## Regions
+### Localization
+
+* LocalizationDB.uasset needs [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON.
+
+### Regions
 
 The region markers are in `/Stalker2/Content/GameLite/GameData/MarkerPrototypes.cfg`.
 
@@ -70,7 +74,7 @@ Regions were autotraced from `T_Regions_Map.uasset` to svg https://joric.github.
 
 To calculate polygon centroid (NOT the average of polygon bounds) to place a label, leaflet polygons have `.getCenter()`, but the polygon has to be added to the map (I had to add/remove it on loading). To calculate if point is in polygon you can use either mouse events (which are not always usable), or the [Leaflet.PointInPolygon](https://github.com/hayeswise/Leaflet.PointInPolygon) plugin, leaflet doesn't have this function.
 
-## Markers
+### Markers
 
 Stalker 2 uses UE5 blueprints with a proprietary plugin that stores all the metainfo in .cfg files. You don't have to read .umap, most of the data is in the .cfg files that are in the "Stalker2/Content/GameLite/GameData/SpawnActorPrototypes" folder.
 
@@ -96,7 +100,6 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 
 * Item descriptions use `*Prototypes.cfg`, akin to YAML but nested, parse it line by line ([scripts](https://github.com/joric/stalker/tree/main/scripts)).
 * Base weapon descriptions are in `Content/GameLite/GameData/ItemPrototypes/WeaponPrototypes.cfg`.
-* LocalizationDB.uasset needs [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON.
 * Weapon shooting patterns use ordinary JSON files, search for ShootingPatterns. Shotgun uses 8 bullet patterns (apparently randomly selected).
 * There is csv about weapon properties `Exports\Stalker2\Content\GameLite\GameData\xls\WeaponPrototypes.csv`
 * Also a csv about faction relations: `Exports\Stalker2\Content\GameLite\GameData\Relations.csv`
