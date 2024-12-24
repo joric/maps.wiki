@@ -13,7 +13,12 @@ The PDA tileset is from 1.0.3. Markers were updated to game version 1.1.2 (2024-
 * Use "export Raw Data" to save. Exported resources appear in the "Exports" directory by default.
 * See https://rentry.org/TravesS2moddingBible for details.
 
-### Tileset
+## Localization
+
+The localization asset is `Stalker2/Content/_Stalker_2/Localization/LocalizationDB.uasset`. Extract is as raw data in FModel, you get .ubulk file.
+You may need [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON and vice-versa.
+
+## Tileset
 
 There is a bunch of maps, the PDA map is in `T_WorldMap_UDIM.uasset`, it's a large virtual texture (over 3GB).
 
@@ -49,7 +54,7 @@ It's still kind of complex though, considering tile borders. More info here: htt
 
 * Tileset wiki: https://github.com/joric/stalker2_tileset/wiki (general info and download links)
 
-#### Extras
+### Extras
 
 There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
 
@@ -59,7 +64,7 @@ There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
 
 "LD" in T_WorldMap_LDScheme.uasset possibly means "Low Detail". Or "Longer Days". Or "Last Day". Not sure.
 
-### Regions
+## Regions
 
 The region markers are in `/Stalker2/Content/GameLite/GameData/MarkerPrototypes.cfg`.
 
@@ -70,7 +75,7 @@ Regions were autotraced from `T_Regions_Map.uasset` to svg https://joric.github.
 
 To calculate polygon centroid (NOT the average of polygon bounds) to place a label, leaflet polygons have `.getCenter()`, but the polygon has to be added to the map (I had to add/remove it on loading). To calculate if point is in polygon you can use either mouse events (which are not always usable), or the [Leaflet.PointInPolygon](https://github.com/hayeswise/Leaflet.PointInPolygon) plugin, leaflet doesn't have this function.
 
-### Markers
+## Markers
 
 Stalker 2 uses UE5 blueprints with a proprietary plugin that stores all the metainfo in .cfg files. You don't have to read .umap, most of the data is in the .cfg files that are in the "Stalker2/Content/GameLite/GameData/SpawnActorPrototypes" folder.
 
@@ -83,14 +88,14 @@ Drawing 50k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](http
 
 The 812900 is the largest landscape allowed in UE5 (8129x8129, NOT 8192) with 100x scaling, see [UE5 Techincal Guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-technical-guide-in-unreal-engine).
 
-### Items
+## Items
 
 There are a few markers in MarkerPrototypes.cfg and probably SpawnActorPrototypes but the vast majority is probably still in umap as blueprints.
 It's just easier to use built in UE map layout rather than something else.
 
 I use cfg files in json format, see [scripts](https://github.com/joric/stalker/tree/main/scripts) directory. I just linked them all together in a 400Mb file to browse.
 
-#### Weapon
+### Weapon
 
 Use file search (Packages - Search) to find files by name. Most object properties are in the GameLite/GameData directory.
 
@@ -101,7 +106,7 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 * Also a csv about faction relations: `Exports\Stalker2\Content\GameLite\GameData\Relations.csv`
 * Caliber upgrade, see ChangeCaliber045Effect in UpgradePrototypes.cfg
 
-#### Personal Items
+### Personal Items
 
 Still figuring out. E.g. CA_lie_bed contextual action determines a usable bed, e.g.:
 
@@ -188,11 +193,6 @@ It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes
       }
     },
 ```
-
-## Localization
-
-The localization asset is `Stalker2/Content/_Stalker_2/Localization/LocalizationDB.uasset`. Extract is as raw data in FModel, you get .ubulk file.
-You may need [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON and vice-versa.
 
 ## Misc
 
