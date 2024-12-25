@@ -202,4 +202,4 @@ I actually use 812900 and 65536x65536. At 816000 everything will be off (pot/non
 * https://github.com/joric/maps/wiki/Fallout-London/
 * https://joric.github.io/supraland/3d/
 * https://rentry.org/TravesS2moddingBible
-* [S2GUITools](https://discord.com/channels/912320241713958912/1309182885756145685/13200940259691724900) (a new tool in the making) [invite](https://discord.gg/8qg377vE54)
+* [S2GUITools Items Creator](https://discord.com/channels/912320241713958912/1309182885756145685/13200940259691724900) ([invite](https://discord.gg/8qg377vE54)) a new tool for creating consumables (in progress)
