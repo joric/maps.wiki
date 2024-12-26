@@ -202,3 +202,4 @@ I actually use 812900 and 65536x65536. At 816000 everything will be off (pot/non
 * https://rentry.org/TravesS2moddingBible
 * [S2GUITools Items Creator](https://discord.com/channels/912320241713958912/1309182885756145685/13200940259691724900) ([invite](https://discord.gg/8qg377vE54)) ([image](https://github.com/user-attachments/assets/98487841-c0ee-45e8-86ea-da63a14477d1)) a new tool for creating consumables (in progress)
 * https://github.com/CnRJay/Stalker-2-Dump-Files all cfg files from all patches
+* https://github.com/Dmgvol/UE_Modding UE4/5 modding guides
