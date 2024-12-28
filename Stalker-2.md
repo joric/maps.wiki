@@ -114,7 +114,7 @@ Game:
 
 ![Untitled](https://github.com/user-attachments/assets/14a471e7-f802-4051-918c-addc7bd75704)
 
-All the small random stuff spawns are there, but no personal bed/stash markers, which is weird. They are not in the destructable items either.
+You can find marker coordinates in the generated cells.
 
 E.g. `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP/_Generated_/MainGrid_L0_X6Y38_DL0`:
 
