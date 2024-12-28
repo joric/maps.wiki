@@ -157,7 +157,7 @@ The personal stash is `BP_PlayerStash_C`, the personal bed is `BP_Bed_OnBed_C`, 
 
 See the map location here: https://github.com/joric/stalker (it's Rookie Village, in Cordon region).
 
-I'm still not sure about the structure of the grid. Looks like numbers go up to 0..126 e.g. there are `RainShadowGrid_L0_X117Y126_DL0.umap`. There are random DL either, e.g. `MainGrid_L0_X5Y28_DL2AE69BAC.umap`.
+I'm still not sure about the structure of the grid. Looks like numbers go up to 0..126 e.g. there are `RainShadowGrid_L0_X117Y126_DL0.umap`. There are random DL either, but L0 is always L0 e.g. `MainGrid_L0_X5Y28_DL2AE69BAC.umap`.
 
 ### Triggers
 
