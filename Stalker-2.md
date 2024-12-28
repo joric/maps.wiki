@@ -139,9 +139,9 @@ Updated map:
 
 ![personal](https://github.com/user-attachments/assets/8bbbecfa-30e1-4fc3-afb8-2c808a398bfe)
 
-The personal stash is BP_PlayerStash_C, the personal bed is BP_Bed_OnBed_C. Export script:
+The personal stash is `BP_PlayerStash_C`, the personal bed is `BP_Bed_OnBed_C`, they are only in .umap files.
 
-* https://github.com/joric/stalker/blob/main/scripts/build_custom_markers.py
+* Personal items export script: https://github.com/joric/stalker/blob/main/scripts/build_custom_markers.py
 
 ### Triggers
 
