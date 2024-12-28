@@ -199,6 +199,26 @@ The cell of the grid may be calculated from latlng of the marker. The global gri
 
 Looks L0 is static but DL changes e.g. `MainGrid_L0_X12Y17_DL6ABA6B9`. That must be an update or a revision of the cell.
 
+If you install UETools you can teleport to personal items, e.g.
+
+```sh
+Zalissya:                     UETools_TeleportTo 404030.00, 546800.00, 650.00
+Slag Heap:                    UETools_TeleportTo 421200.00, 411620.00, 2150.00
+Wild Island:                  UETools_TeleportTo 488370.00, 517500.00, 380.00
+Cement Factory:               UETools_TeleportTo 492050.00, 372900.00, 2200.00
+Rookie Village:               UETools_TeleportTo 447000.00, 653350.00, -2700.00
+Icarus:                       UETools_TeleportTo 608150.00, 599650.00, 3180.00
+Shevchenko:                   UETools_TeleportTo 644090.00, 646230.00, 700.00
+Sultansk:                     UETools_TeleportTo 662880.00, 619000.00, 580.00
+Rostok:                       UETools_TeleportTo 317400.00, 415600.00, 350.00
+Chemical plant:               UETools_TeleportTo 307090.00, 515580.00, 750.00
+Malachite:                    UETools_TeleportTo 107550.00, 473500.00, 700.00
+Yaniv Station:                UETools_TeleportTo 214900.00, 270650.00, 950.00
+Enerhetyk Palace of Culture:  UETools_TeleportTo 231200.00, 159350.00, 1150.00
+```
+
+See https://www.reddit.com/r/stalker/comments/1h16xl0/uetools_teleportation_coordinates_for_personal/
+
 ### Triggers
 
 Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. Sidorovich is not marked as trader, there is only CA_Quest_Hub_Survey_PDA (DD0AE5FB49F0CD9DC8807DA8B35783A6) in his place. This seems important:
