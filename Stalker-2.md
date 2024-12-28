@@ -114,7 +114,9 @@ Game:
 
 All the small random stuff spawns are there, but no personal bed/stash markers, which is weird. They are not in the destructable items either.
 
-Maybe this (it's in `Stalker2\Content\_Stalker_2\maps\_Stalker2_WorldMap\WorldMap_WP\_Generated_\MainGrid_L0_X2Y0_DL0`):
+**Upd.** 2024-12-28 all personal items are in .umap files as classes. There are no references in cfg files.
+
+E.g. `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP/_Generated_/MainGrid_L0_X2Y0_DL0`:
 
 ```json
   {
@@ -132,6 +134,14 @@ Maybe this (it's in `Stalker2\Content\_Stalker_2\maps\_Stalker2_WorldMap\WorldMa
     }
   },
 ```
+
+Updated map:
+
+![personal](https://github.com/user-attachments/assets/8bbbecfa-30e1-4fc3-afb8-2c808a398bfe)
+
+The personal stash is BP_PlayerStash_C, the personal bed is BP_Bed_OnBed_C. Export script:
+
+* https://github.com/joric/stalker/blob/main/scripts/build_custom_markers.py
 
 Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. Sidorovich is not marked as trader, there is only CA_Quest_Hub_Survey_PDA (DD0AE5FB49F0CD9DC8807DA8B35783A6) in his place. This seems important:
 
