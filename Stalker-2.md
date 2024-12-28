@@ -114,6 +114,25 @@ Game:
 
 All the small random stuff spawns are there, but no personal bed/stash markers, which is weird. They are not in the destructable items either.
 
+Maybe this (it's in `Stalker2\Content\_Stalker_2\maps\_Stalker2_WorldMap\WorldMap_WP\_Generated_\MainGrid_L0_X2Y0_DL0`):
+
+```json
+  {
+    "Type": "AnimatedItemContainerInteractionComponent",
+    "Name": "InteractionComponent",
+    "Outer": "BP_PlayerStash_C_UAID_18C04D7E62A1B1E201_1392030010",
+    "Class": "UScriptClass'AnimatedItemContainerInteractionComponent'",
+    "Template": {
+      "ObjectName": "AnimatedItemContainerInteractionComponent'Default__BP_PlayerStash_C:InteractionComponent'",
+      "ObjectPath": "/Game/GameLite/Blueprints/Interactable/ItemContainers/BP_PlayerStash.0"
+    },
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "Guid": "4582C305-4A0E8003-267CF5B5-0938077B"
+    }
+  },
+```
+
 Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. Sidorovich is not marked as trader, there is only CA_Quest_Hub_Survey_PDA (DD0AE5FB49F0CD9DC8807DA8B35783A6) in his place. This seems important:
 
 * Content/GameLite/GameData/ContextualActionBlueprintPrototypes/CA_Quest_Hub_Survey_PDA.cfg
