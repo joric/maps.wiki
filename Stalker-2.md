@@ -116,21 +116,33 @@ All the small random stuff spawns are there, but no personal bed/stash markers, 
 
 **Upd.** 2024-12-28 all personal items are in .umap files as classes. There are no references in cfg files.
 
-E.g. `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP/_Generated_/MainGrid_L0_X2Y0_DL0`:
+E.g. `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP/_Generated_/MainGrid_L0_X6Y38_DL0`:
 
 ```json
   {
-    "Type": "AnimatedItemContainerInteractionComponent",
-    "Name": "InteractionComponent",
-    "Outer": "BP_PlayerStash_C_UAID_18C04D7E62A1B1E201_1392030010",
-    "Class": "UScriptClass'AnimatedItemContainerInteractionComponent'",
+    "Type": "SkeletalMeshComponent",
+    "Name": "SkeletalMeshComponent",
+    "Outer": "BP_PlayerStash_C_UAID_00D861D9738D0AC601_1932023010",
+    "Class": "UScriptClass'SkeletalMeshComponent'",
     "Template": {
-      "ObjectName": "AnimatedItemContainerInteractionComponent'Default__BP_PlayerStash_C:InteractionComponent'",
-      "ObjectPath": "/Game/GameLite/Blueprints/Interactable/ItemContainers/BP_PlayerStash.0"
+      "ObjectName": "SkeletalMeshComponent'Default__BP_PlayerStash_C:SkeletalMeshComponent'",
+      "ObjectPath": "/Game/GameLite/Blueprints/Interactable/ItemContainers/BP_PlayerStash.12"
     },
     "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "Guid": "4582C305-4A0E8003-267CF5B5-0938077B"
+      "RelativeLocation": {
+        "X": 447012.34,
+        "Y": 653230.0,
+        "Z": -2798.65
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 94.08129,
+        "Roll": 0.0
+      },
+      "PrimaryComponentTick": {
+        "EndTickGroup": "ETickingGroup::TG_PostPhysics"
+      }
     }
   },
 ```
