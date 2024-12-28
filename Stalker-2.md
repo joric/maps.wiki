@@ -102,7 +102,9 @@ Still figuring out. E.g. CA_lie_bed contextual action determines a usable bed, e
 
 Configurations look totally identical and there are no cross references. Maybe scripted?
 
-In Rookie Village (search for sid 8F127B07488EDA6B91F2559277D5E7C2, it's a pack of items nearby) bed and chest markers seems to be missing. Either they are in nested structs (I only scan top level) or in .umap.
+In Rookie Village (search for sid 8F127B07488EDA6B91F2559277D5E7C2, it's a pack of items nearby) bed and chest markers seem to be missing.
+
+**Upd.** 2024-12-28 all personal items are in .umap files as classes. There are no references in cfg files.
 
 Map:
 
@@ -113,8 +115,6 @@ Game:
 ![Untitled](https://github.com/user-attachments/assets/14a471e7-f802-4051-918c-addc7bd75704)
 
 All the small random stuff spawns are there, but no personal bed/stash markers, which is weird. They are not in the destructable items either.
-
-**Upd.** 2024-12-28 all personal items are in .umap files as classes. There are no references in cfg files.
 
 E.g. `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP/_Generated_/MainGrid_L0_X6Y38_DL0`:
 
