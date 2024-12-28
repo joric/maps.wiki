@@ -169,8 +169,6 @@ The personal stash is `BP_PlayerStash_C`, the personal bed is `BP_Bed_OnBed_C`, 
 
 See the map location here: https://github.com/joric/stalker (it's Rookie Village, in Cordon region).
 
-I'm still not sure about the structure of the grid. Looks like but L0 is always L0 but X and Y indexes are -80..126 e.g. there are `RainShadowGrid_L0_X117Y126_DL0.umap`. There are random DL though e.g. `MainGrid_L0_X5Y28_DL2AE69BAC.umap`.
-
 Some personal items are in those strange DLxxx cells, e.g. the Wild Island bed (try `UETools_TeleportTo 488370.00, 517500.00, 380.00`):
 
 ```json
@@ -188,6 +186,18 @@ The nearby locker is in the ordinary cell though:
           "Value": "MainGrid_L0_X12Y17_DL0"
         },
 ```
+
+The cell of the grid may be calculated from latlng of the marker:
+
+```js
+  let latlng = e.target.getLatLng();
+  let w = getMapSize(mapId); // 8129000
+  let x = Math.floor((latlng.lng / w - 0.5) * 128);
+  let y = Math.floor((latlng.lat / w - 0.5) * 128);
+  console.log(`marker cell: MainGrid_L0_X${x}Y${y}_DL0`)
+```
+
+Looks L0 is static but DL changes e.g. `MainGrid_L0_X12Y17_DL6ABA6B9`. That must be an update or a revision of the cell.
 
 ### Triggers
 
