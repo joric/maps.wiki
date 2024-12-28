@@ -169,7 +169,7 @@ The personal stash is `BP_PlayerStash_C`, the personal bed is `BP_Bed_OnBed_C`, 
 
 See the map location here: https://github.com/joric/stalker (it's Rookie Village, in Cordon region).
 
-Some personal items are in those strange DLxxx cells, e.g. the Wild Island bed (try `UETools_TeleportTo 488370.00, 517500.00, 380.00`):
+Some personal items are in those strange DLxxx cells, e.g. the Wild Island bed:
 
 ```json
         {
