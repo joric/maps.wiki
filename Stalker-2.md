@@ -180,6 +180,15 @@ Some personal items are in those strange DLxxx cells, e.g. the Wild Island bed (
         },
 ```
 
+The nearby locker is in the ordinary cell though:
+
+```json
+        {
+          "Key": "BP_PlayerStash_C_UAID_00D861FD685406C601_2081831329",
+          "Value": "MainGrid_L0_X12Y17_DL0"
+        },
+```
+
 ### Triggers
 
 Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. Sidorovich is not marked as trader, there is only CA_Quest_Hub_Survey_PDA (DD0AE5FB49F0CD9DC8807DA8B35783A6) in his place. This seems important:
