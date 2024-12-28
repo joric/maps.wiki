@@ -199,7 +199,7 @@ The cell of the grid may be calculated from latlng of the marker. The global gri
 
 Looks L0 is static but DL changes e.g. `MainGrid_L0_X12Y17_DL6ABA6B9`. That must be an update or a revision of the cell.
 
-If you install UETools you can teleport to personal items, e.g.
+Teleporting to items: https://www.reddit.com/r/stalker/comments/1h16xl0/uetools_teleportation_coordinates_for_personal/
 
 ```sh
 Zalissya:                     UETools_TeleportTo 404030.00, 546800.00, 650.00
@@ -216,8 +216,6 @@ Malachite:                    UETools_TeleportTo 107550.00, 473500.00, 700.00
 Yaniv Station:                UETools_TeleportTo 214900.00, 270650.00, 950.00
 Enerhetyk Palace of Culture:  UETools_TeleportTo 231200.00, 159350.00, 1150.00
 ```
-
-See https://www.reddit.com/r/stalker/comments/1h16xl0/uetools_teleportation_coordinates_for_personal/
 
 ### Triggers
 
