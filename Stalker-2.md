@@ -143,7 +143,7 @@ The personal stash is BP_PlayerStash_C, the personal bed is BP_Bed_OnBed_C. Expo
 
 * https://github.com/joric/stalker/blob/main/scripts/build_custom_markers.py
 
-### Trigger Volumes
+### Triggers
 
 Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. Sidorovich is not marked as trader, there is only CA_Quest_Hub_Survey_PDA (DD0AE5FB49F0CD9DC8807DA8B35783A6) in his place. This seems important:
 
@@ -164,8 +164,6 @@ There's a trigger volume 48716F37408178733ECBE58FB6F4613B in the basement that h
 ```
 
 The "RestrictorVolume" doesn't appear in .cfg files either.
-
-### Triggers
 
 The trigger next to the player's bed in Zalissya (CD0767DC4762AD400AE9C695678C180C) appears to be a door trigger.
 
