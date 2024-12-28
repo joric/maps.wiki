@@ -187,7 +187,7 @@ The nearby locker is in the ordinary cell though:
         },
 ```
 
-The cell of the grid may be calculated from latlng of the marker:
+The cell of the grid may be calculated from latlng of the marker. The global grid is 256x256 cells.
 
 ```js
   let latlng = e.target.getLatLng();
