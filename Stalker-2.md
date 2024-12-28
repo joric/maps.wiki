@@ -157,7 +157,7 @@ E.g.
         },
 ```
 
-Then you look for the mesh location in the `MainGrid_L0_X12Y17_DL0` partition in the `_Generated_` folder.
+Then you look for the skeletal or static mesh component in the `MainGrid_L0_X12Y17_DL0` partition in the `_Generated_` folder.
 
 Updated map:
 
