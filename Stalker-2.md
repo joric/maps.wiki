@@ -189,7 +189,7 @@ The nearby locker is in the ordinary cell though:
 
 Looks L0 is static but DL changes e.g. `MainGrid_L0_X12Y17_DL6ABA6B9`. That must be an update or a revision of the cell.
 
-The cell of the grid may be calculated from latlng of the marker. The global L0 grid is 256x256 cells.
+The cell of the grid may be calculated from latlng of the marker. The global L0 grid is 256x256 cells ranged from -128 to 128.
 
 ```js
   let latlng = e.target.getLatLng();
