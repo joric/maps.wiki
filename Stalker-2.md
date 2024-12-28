@@ -147,6 +147,18 @@ E.g. `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP/_Generated
   },
 ```
 
+To find items you look for the partition section in the global map (`/Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP.umap').
+E.g. 
+
+```json
+        {
+          "Key": "BP_PlayerStash_C_UAID_00D861FD685406C601_2081831329",
+          "Value": "MainGrid_L0_X12Y17_DL0"
+        },
+```
+
+Then you look for the mesh location in the `MainGrid_L0_X12Y17_DL0` partition in the `_Generated_` folder.
+
 Updated map:
 
 ![personal](https://github.com/user-attachments/assets/8bbbecfa-30e1-4fc3-afb8-2c808a398bfe)
@@ -156,6 +168,9 @@ The personal stash is `BP_PlayerStash_C`, the personal bed is `BP_Bed_OnBed_C`, 
 * Personal items export script: https://github.com/joric/stalker/blob/main/scripts/build_custom_markers.py
 
 See the map location here: https://github.com/joric/stalker (it's Rookie Village, in Cordon region).
+
+It's still not perfect though. E.g. there's no personal bed marker in Wild Island near `BP_PlayerStash_C_UAID_00D861FD685406C601_2081831329` though it's there on the map
+(try `UETools_TeleportTo 488370.00, 517500.00, 380.00`).
 
 I'm still not sure about the structure of the grid. Looks like but L0 is always L0 but X and Y indexes are 0..126 e.g. there are `RainShadowGrid_L0_X117Y126_DL0.umap`. There are random DL though e.g. `MainGrid_L0_X5Y28_DL2AE69BAC.umap`.
 
