@@ -155,6 +155,8 @@ The personal stash is `BP_PlayerStash_C`, the personal bed is `BP_Bed_OnBed_C`, 
 
 * Personal items export script: https://github.com/joric/stalker/blob/main/scripts/build_custom_markers.py
 
+See the map location here: https://github.com/joric/stalker (it's Rookie Village, in Cordon region).
+
 ### Triggers
 
 Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. Sidorovich is not marked as trader, there is only CA_Quest_Hub_Survey_PDA (DD0AE5FB49F0CD9DC8807DA8B35783A6) in his place. This seems important:
