@@ -114,7 +114,7 @@ Game:
 
 ![Untitled](https://github.com/user-attachments/assets/14a471e7-f802-4051-918c-addc7bd75704)
 
-You can find marker coordinates in the generated cells.
+You can find personal item coordinates in the generated cells (.umap files).
 
 E.g. `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP/_Generated_/MainGrid_L0_X6Y38_DL0`:
 
