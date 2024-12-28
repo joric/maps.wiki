@@ -157,6 +157,8 @@ The personal stash is `BP_PlayerStash_C`, the personal bed is `BP_Bed_OnBed_C`, 
 
 See the map location here: https://github.com/joric/stalker (it's Rookie Village, in Cordon region).
 
+I'm still not sure about the structure of the grid. Looks like numbers go up to 0..126 e.g. there are `RainShadowGrid_L0_X117Y126_DL0.umap`. There are random DL either, e.g. `MainGrid_L0_X5Y28_DL2AE69BAC.umap`.
+
 ### Triggers
 
 Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. Sidorovich is not marked as trader, there is only CA_Quest_Hub_Survey_PDA (DD0AE5FB49F0CD9DC8807DA8B35783A6) in his place. This seems important:
