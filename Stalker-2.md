@@ -206,7 +206,7 @@ The cell of the grid may be calculated from latlng of the marker. The global L0 
   console.log(`marker cell: MainGrid_L0_X${x}Y${y}_DL0`)
 ```
 
-Levels in grid cells can vary from L0 to L6 (just 4 cells), but most items are in L0.
+Levels in grid cells can vary from L0 to L6 (there are just 4 L6 cells), but most items are in L0.
 
 Teleporting to items: https://www.reddit.com/r/stalker/comments/1h16xl0/uetools_teleportation_coordinates_for_personal/
 
