@@ -234,6 +234,8 @@ The issue is that some scanners are not in MainGrid cells but in NavigationDataC
 
 E.g. calculated main grid coordinates for this scanner are MainGrid_L0_X-3Y5 but it is in completely another cell:
 
+`markers_custom.json`:
+
 ```json
 {
   "type": "Feature",
@@ -254,7 +256,7 @@ E.g. calculated main grid coordinates for this scanner are MainGrid_L0_X-3Y5 but
 }
 ```
 
-`NavigationDataChunks_L0_X-4Y6_DL0.json':
+`NavigationDataChunks_L0_X-4Y6_DL0.json`:
 
 ```json
   {
