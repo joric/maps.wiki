@@ -228,6 +228,30 @@ Enerhetyk Palace of Culture:  UETools_TeleportTo 231200.00, 159350.00, 1150.00
 
 Scanners are about the same as personal items, there are no scanner locations in .cfg files, only in .umap. I export them with [build_custom_markers.py](https://github.com/joric/stalker/blob/main/scripts/build_custom_markers.py). Scanner classes found in maps are: `{'BP_TopazScanner_Overworld_C': 10, 'BP_TopazScanner_Prologue_C': 3, 'BP_TopazScanner_Broken_C': 2}`.
 
+The issue is that some scanners are not in MainGrid cells but in NavigationDataChunks that also apparently have different geometry.
+
+E.g. main grid coordinates for this scanner are MainGrid_L0_X-3Y5 but it is in completely another cell:
+
+```json
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      388559.34,
+      439655.5,
+      -76.96184
+    ]
+  },
+  "properties": {
+    "title": "BP_TopazScanner_Broken_C",
+    "description": "Custom::CustomItems",
+    "sid": "BP_TopazScanner_Broken_C_UAID_E8F40804416421EB01_1830797462_f978980b22bbf712",
+    "cell": "NavigationDataChunks_L0_X-4Y6_DL0"
+  }
+}
+```
+
 ### Triggers
 
 Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. Sidorovich is not marked as trader, there is only CA_Quest_Hub_Survey_PDA (DD0AE5FB49F0CD9DC8807DA8B35783A6) in his place. This seems important:
