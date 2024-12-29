@@ -224,6 +224,12 @@ Yaniv Station:                UETools_TeleportTo 214900.00, 270650.00, 950.00
 Enerhetyk Palace of Culture:  UETools_TeleportTo 231200.00, 159350.00, 1150.00
 ```
 
+### Scanners
+
+Scanners are about the same as personal items, there are no scanner locations in .cfg files, only in .umap.
+
+Scanner classes found in maps are: `{'BP_TopazScanner_Overworld_C': 10, 'BP_TopazScanner_Prologue_C': 3, 'BP_TopazScanner_Broken_C': 2}`.
+
 ### Triggers
 
 Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. Sidorovich is not marked as trader, there is only CA_Quest_Hub_Survey_PDA (DD0AE5FB49F0CD9DC8807DA8B35783A6) in his place. This seems important:
