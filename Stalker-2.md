@@ -228,7 +228,7 @@ Enerhetyk Palace of Culture:  UETools_TeleportTo 231200.00, 159350.00, 1150.00
 
 Scanners are about the same as personal items, there are no scanner locations in .cfg files, only in .umap. I export them with [build_custom_markers.py](https://github.com/joric/stalker/blob/main/scripts/build_custom_markers.py). Scanner classes found in maps are: `{'BP_TopazScanner_Overworld_C': 10, 'BP_TopazScanner_Prologue_C': 3, 'BP_TopazScanner_Broken_C': 2}`.
 
-The issue is that some scanners are not in MainGrid cells but in NavigationDataChunks that also apparently have different geometry.
+The issue is that some scanners are not in MainGrid cells but in NavigationDataChunks that also apparently have different grid size and geometry.
 
 E.g. calculated main grid coordinates for this scanner are MainGrid_L0_X-3Y5 but it is in completely another cell:
 
