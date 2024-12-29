@@ -252,6 +252,32 @@ E.g. main grid coordinates for this scanner are MainGrid_L0_X-3Y5 but it is in c
 }
 ```
 
+```json
+  {
+    "Type": "SceneComponent",
+    "Name": "RootComponent",
+    "Outer": "BP_TopazScanner_Broken_C_UAID_E8F40804416421EB01_1830797462_f978980b22bbf712",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__BP_TopazScanner_Broken_C:RootComponent'",
+      "ObjectPath": "/Game/_STALKER2/GameDesign/InteractiveObjects/TopazScanner/BP_TopazScanner_Broken.9"
+    },
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "RelativeLocation": {
+        "X": 388559.34,
+        "Y": 439655.5,
+        "Z": -76.96184
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -196.34575,
+        "Roll": 0.0
+      }
+    }
+  },
+```
+
 ### Triggers
 
 Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. Sidorovich is not marked as trader, there is only CA_Quest_Hub_Survey_PDA (DD0AE5FB49F0CD9DC8807DA8B35783A6) in his place. This seems important:
