@@ -284,7 +284,7 @@ E.g. calculated main grid coordinates for this scanner are MainGrid_L0_X-3Y5 but
   },
 ```
 
-Looks like offsets are off by one, probably grid dimensions are wrong (it's rather 147 than 128 for the navigation chunks).
+Looks like grid offsets are off by one, probably grid dimensions are wrong (it's rather 147 than 128 for the navigation chunks).
 The nearby scanner in cell MainGrid_L0_X-8Y8 is calculated correctly with cell size 128 though.
 Either the cell size is different or the grids may be shifted relative to each other.
 
