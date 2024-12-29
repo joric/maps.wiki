@@ -254,6 +254,8 @@ E.g. calculated main grid coordinates for this scanner are MainGrid_L0_X-3Y5 but
 }
 ```
 
+`NavigationDataChunks_L0_X-4Y6_DL0.json':
+
 ```json
   {
     "Type": "SceneComponent",
