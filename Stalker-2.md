@@ -65,7 +65,7 @@ npm install svg2geojson
 svg2geojson T_Regions_Map.svg -d && copy T_Regions_Map.geojson ..\regions.json
 ```
 
-The svg size is 8192x8192 because it's virtually impossible to edit an svg that's larges so you'd have to scale it on the client.
+The svg size is 8192x8192 because it's virtually impossible to edit larger svg's, you'd have to scale it on the client.
 
 To calculate polygon centroid (NOT the average of polygon bounds) to place a label, leaflet polygons have `.getCenter()`, but the polygon has to be added to the map (I had to add/remove it on loading). To calculate if point is in polygon you can use either mouse events (which are not always usable), or the [Leaflet.PointInPolygon](https://github.com/hayeswise/Leaflet.PointInPolygon) plugin, leaflet doesn't have this function.
 
