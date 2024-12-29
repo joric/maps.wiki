@@ -232,7 +232,7 @@ Scanners are about the same as personal items, there are no scanner locations in
 
 The issue is that some scanners are not in MainGrid cells but in NavigationDataChunks that also apparently have different grid size and geometry.
 
-E.g. calculated main grid coordinates for this scanner are MainGrid_L0_X-3Y5 but it is in completely another cell:
+E.g. calculated main grid coordinates for this scanner are MainGrid_L0_X-3Y5 but it is in another cell:
 
 `markers_custom.json`:
 
@@ -283,6 +283,9 @@ E.g. calculated main grid coordinates for this scanner are MainGrid_L0_X-3Y5 but
     }
   },
 ```
+
+Looks like offsets are off by one, probably grid dimensions are wrong (it's rather 147 than 128 for the navigation chunks).
+The nearby scanner in cell MainGrid_L0_X-8Y8 is calculated correctly with cell size 128 though.
 
 ### Triggers
 
