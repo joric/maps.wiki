@@ -185,7 +185,7 @@ Some personal items are in those strange DLxxx cells, e.g. the Wild Island bed:
         },
 ```
 
-The nearby locker is in the ordinary LD0 cell though:
+The nearby locker is in the ordinary DL0 cell though:
 
 ```json
         {
