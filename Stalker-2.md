@@ -293,6 +293,8 @@ It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes
 
 ## Misc
 
+Some notes from reddit and discord.
+
 * _items on the ground are split into ~80k cfg files, not all of them are items tho, but its still thousands or tens of thousands of individual cfgs that contain the loose items pakchunk0-Windows\Stalker2\Content\GameLite\GameData\SpawnActorPrototypes\WorldMap_WP_
 
 Note markers have SpawnType = ESpawnType::Marker, see 44DE8E9A4E838F5C0051AAB546F5A247.cfg
