@@ -355,6 +355,15 @@ It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes
     },
 ```
 
+### Teleports
+
+There are proven classes `BP_Teleport_Portal_Bubble_C` (in .umap) that are exactly what name says. There is a bunch of other BP_Teleport* classes but they don't seem that relevant, they don't look like teleport targets. E.g. at the FireWhirl Arch Anomaly:
+
+* Source: BP_Teleport_Portal_Bubble_C_UAID_E89C252D0AF6802D02_1299006254 (MainGrid_L0_X23Y-10_DL0)
+* Target: should be right above the source, probably at the same cell but it's not the Teleport_Placeholder.
+
+Probably the best course is to export all classes from the nearby cells and check which one matches the teleport target. 
+
 ## Misc
 
 Some notes from reddit and discord.
