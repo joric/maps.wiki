@@ -415,4 +415,4 @@ I actually use 812900 and 65536x65536. At 816000 everything will be off (pot/non
 * https://github.com/CnRJay/Stalker-2-Dump-Files all cfg files from all patches
 * https://github.com/Dmgvol/UE_Modding UE4/5 modding guides
 * https://joric.github.io/stalker Live map
-* https://joric.github.io/stalker/index1.html Maptalks version (WIP) (supports image markers in GL)
+* https://joric.github.io/stalker/index1.html Maptalks version (WIP) (1.0.1 supports image markers in GL)
