@@ -1,6 +1,6 @@
 The PDA tileset is from 1.0.3. Markers are from game version 1.1.3.
 
-* GL version (WIP): https://joric.github.io/stalker/index1.html
+* Maptalks version (WIP): https://joric.github.io/stalker/index1.html
 * Leaflet version: https://joric.github.io/stalker
 * Source: https://github.com/joric/stalker
 
