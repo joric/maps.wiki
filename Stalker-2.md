@@ -22,7 +22,7 @@ To get the pak name for the asset, load everything in FModel and then search by 
 
 ## Tileset
 
-The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset`. It is a large virtual texture (over 3GB). It is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format. You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract `T_WorldMap_UDIM.ubulk` from `pakchunk16-Windows.utoc`. Virtual texture in ubulk is simply a bunch of DXT1 (lossy 6:1 compression) images linked together. I've made a simple script that can export virtual textures from .ubulk in a custom number of chunks.
+The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset`. It is a large virtual texture (over 3GB). It is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format. You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract `T_WorldMap_UDIM.ubulk` from `pakchunk16-Windows.utoc`. Virtual texture in ubulk is simply a bunch of DXT1 (lossy 6:1 compression) tiles linked together. I've made a simple script that can export virtual textures from .ubulk in a custom number of chunks.
 
 * Virtual Texture export script: https://github.com/joric/stalker/blob/main/scripts/vt_simple.py
 * Tileset wiki: https://github.com/joric/stalker2_tileset/wiki (general info and download links)
