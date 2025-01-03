@@ -22,7 +22,7 @@ To get the pak name for the asset, load everything in FModel and then search by 
 
 ## Tileset
 
-LongerWarrior from [S.T.A.L.K.E.R. 2 Moding Community Discord](https://discord.gg/WNrwkbkqZv) managed to export Stalker 2 (1.0.3 at the time) PDA map in full resolution (64k x 64k) in 8 horizontal chunks. The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset`. It is a large virtual texture (over 3GB). You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract `T_WorldMap_UDIM.ubulk` from `pakchunk16-Windows.utoc`.
+The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset`. It is a large virtual texture (over 3GB). You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract `T_WorldMap_UDIM.ubulk` from `pakchunk16-Windows.utoc`.
 
 * Tileset wiki: https://github.com/joric/stalker2_tileset/wiki (general info and download links)
 
