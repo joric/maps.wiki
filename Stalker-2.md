@@ -40,7 +40,10 @@ You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract the
 
 * Virtual Texture export script: https://github.com/joric/stalker/blob/main/scripts/vt_simple.py
 
-It's still kind of complex though, considering tile borders and Morton code. Read more about virtual textures here: https://discourse.threejs.org/t/virtual-textures/53353
+It's still kind of complex though, considering tile borders and Morton code. Read more here:
+
+* https://discourse.threejs.org/t/virtual-textures/53353 about virtual textures
+* https://devblog.foxworks.cz/post?id=67 about DXT1 (lossy 6:1 compression)
 
 ### Extras
 
