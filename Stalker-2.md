@@ -28,9 +28,7 @@ LongerWarrior from [S.T.A.L.K.E.R. 2 Moding Community Discord](https://discord.g
 
 * Tileset wiki: https://github.com/joric/stalker2_tileset/wiki (general info and download links)
 
-The bitmaps for each region for high/low/medium mips are in one of the paks. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format.
-
-You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract the `T_WorldMap_UDIM.ubulk` (3GB) from `pakchunk16-Windows.*` like so: `ZenTools.exe ExtractPackages "C:\\Temp\\Packs" "C:\\Temp\\Output" -AES=0x33.. -ZenPackageVersion=Initial`. Virtual texture in ubulk is simply a bunch of DXT1 tiles stitched together, you can use DXT1 decompressor (lossy, 4x4 pixel blocks). I've made a simple script that can export virtual textures from .ubulk in a custom number of chunks.
+The bitmaps for each region for high/low/medium mips are in one of the paks. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format. You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract the `T_WorldMap_UDIM.ubulk` (3GB) from `pakchunk16-Windows.*` like so: `ZenTools.exe ExtractPackages "C:\\Temp\\Packs" "C:\\Temp\\Output" -AES=0x33.. -ZenPackageVersion=Initial`. Virtual texture in ubulk is simply a bunch of DXT1 tiles stitched together, you can use DXT1 decompressor (lossy, 4x4 pixel blocks). I've made a simple script that can export virtual textures from .ubulk in a custom number of chunks.
 
 * Virtual Texture export script: https://github.com/joric/stalker/blob/main/scripts/vt_simple.py
 
