@@ -27,10 +27,10 @@ The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/Wor
 * Virtual Texture export script: https://github.com/joric/stalker/blob/main/scripts/vt_simple.py
 * Tileset wiki: https://github.com/joric/stalker2_tileset/wiki (general info and download links)
 
-It's still kind of complex though, considering tile borders and Morton code. Read more here:
+It's still kind of complex though, considering tile borders and Morton code. Read more about it here:
 
-* https://discourse.threejs.org/t/virtual-textures/53353 about virtual textures
-* https://devblog.foxworks.cz/post?id=67 about DXT1 (lossy 6:1 compression)
+* https://discourse.threejs.org/t/virtual-textures/53353 Virtual textures
+* https://devblog.foxworks.cz/post?id=67 DXT1 (lossy 6:1 compression)
 
 ### Extras
 
