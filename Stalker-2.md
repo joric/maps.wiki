@@ -22,7 +22,7 @@ To get the pak name for the asset, load everything in FModel and then search by 
 
 ## Tileset
 
-The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset`. It is a large virtual texture (over 3GB). You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract `T_WorldMap_UDIM.ubulk` from `pakchunk16-Windows.utoc`. Virtual texture in ubulk is simply a bunch of DXT1 tiles stitched together, you can use DXT1 decompressor (lossy 6:1, 4x4 pixel blocks). I've made a simple script that can export virtual textures from .ubulk in a custom number of chunks.
+The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset`. It is a large virtual texture (over 3GB). It is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format. You can use [ZenTools](https://github.com/LongerWarrior/ZenTools) to extract `T_WorldMap_UDIM.ubulk` from `pakchunk16-Windows.utoc`. Virtual texture in ubulk is simply a bunch of DXT1 tiles stitched together, you can use DXT1 decompressor (lossy 6:1, 4x4 pixel blocks). I've made a simple script that can export virtual textures from .ubulk in a custom number of chunks.
 
 * Virtual Texture export script: https://github.com/joric/stalker/blob/main/scripts/vt_simple.py
 * Tileset wiki: https://github.com/joric/stalker2_tileset/wiki (general info and download links)
@@ -398,8 +398,6 @@ I actually use 812900 and 65536x65536. At 816000 everything will be off (pot/non
 * _that world map is from T_WorldMap_UDIM.uasset it's virtual texture and all mips data are in ubulk i did modify fmodel source to extract tiles, cause otherwise it can't handle that texture ... i think i deleted everything, i was just a challenge to get that mip0 texture_
 
 All the data is in ubulk packed with oogle. Stock FModel cannot open it: `[ERR] System.OverflowException: Array dimensions exceeded supported range. at CUE4Parse.UE4.IO.IoStoreReader.Read(Int64 offset, Int64 length)`. If you rollback and rebuild FModel with patch [#127](https://github.com/FabianFG/CUE4Parse/pull/127) it opens T_WorldMap_UDIM.uasset but says `Value cannot be null. (Parameter 'sourceArray')`. With `AlwaysUseChunkedReader = true` and `AllowLargeFiles = true` it reads ubulk, but still fails at image saving (`[ERR] System.NullReferenceException: Object reference not set to an instance of an object`).
-
-The bitmaps for each region for high/low/medium mips are in one of the paks. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format. 
 
 With [pyUE4Parse](https://github.com/MinshuG/pyUE4Parse) it will be too slow. The data is Oogle compressed, see `IoStoreReader.py`: `def Read(self, chunkid: FIoChunkId) -> BinaryStream` and the python unpaker stucks. If you stop the ubulk reader early and continue to texture conversion, UE4Parse throws exception "Virtual Textures are not implemented". It needs a virtual texture reader, e.g. backported from [CUE4Parse](https://github.com/FabianFG/CUE4Parse). My take (WIP): https://github.com/joric/pyUE4Parse/blob/vt/vt_example.py.
 
