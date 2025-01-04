@@ -397,7 +397,20 @@ A simple script to export virtual textures: https://github.com/joric/stalker/blo
 
 ## References
 
-### Map
+### Guides
+
+* https://rentry.org/TravesS2moddingBible
+* https://github.com/CnRJay/Stalker-2-Dump-Files all cfg files from all patches
+* https://github.com/Dmgvol/UE_Modding UE4/5 modding guides
+* https://www.nexusmods.com/stalker2heartofchornobyl/mods/262 A Monolith's Guide to Replacing Virtual Textures in Stalker 2
+
+### Tools
+
+* [S2GUITools Items Creator](https://discord.com/channels/912320241713958912/1309182885756145685/13200940259691724900) ([invite](https://discord.gg/8qg377vE54)) ([image](https://github.com/user-attachments/assets/98487841-c0ee-45e8-86ea-da63a14477d1)) a new tool for creating consumables (in progress)
+
+Also see [[Tools]].
+
+### Mapping
 
 * https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
 * https://github.com/joric/stalker2_tileset/wiki
@@ -405,11 +418,3 @@ A simple script to export virtual textures: https://github.com/joric/stalker/blo
 * https://joric.github.io/supraland/3d/
 * https://joric.github.io/stalker Live map
 * https://joric.github.io/stalker/index1.html Maptalks version (WIP) (1.0.1 supports image markers in GL)
-
-### Guides
-
-* https://rentry.org/TravesS2moddingBible
-* [S2GUITools Items Creator](https://discord.com/channels/912320241713958912/1309182885756145685/13200940259691724900) ([invite](https://discord.gg/8qg377vE54)) ([image](https://github.com/user-attachments/assets/98487841-c0ee-45e8-86ea-da63a14477d1)) a new tool for creating consumables (in progress)
-* https://github.com/CnRJay/Stalker-2-Dump-Files all cfg files from all patches
-* https://github.com/Dmgvol/UE_Modding UE4/5 modding guides
-* https://www.nexusmods.com/stalker2heartofchornobyl/mods/262 A Monolith's Guide to Replacing Virtual Textures in Stalker 2
