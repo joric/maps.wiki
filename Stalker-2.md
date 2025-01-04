@@ -86,7 +86,8 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 ### Personal Items
 
 CA_lie_bed contextual action determines a usable bed, but not player's. There are NO player bed's or chests in cfg files.
-All those items are UE maps only (.umap files). There are no references from .cfg files either.
+All those items are blueprint classes in .umap files, namely `BP_Bed_OnBed_C` and `BP_PlayerStash_C`.
+There are no references from .cfg files either.
 
 E.g. `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP/_Generated_/MainGrid_L0_X6Y38_DL0`:
 
