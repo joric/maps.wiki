@@ -85,9 +85,8 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 
 ### Personal Items
 
-CA_lie_bed contextual action determines a usable bed, but not player's. All personal items are in .umap files as classes. There are no references in cfg files.
-
-You can find personal item coordinates in the generated cells (.umap files).
+CA_lie_bed contextual action determines a usable bed, but not player's. There are NO player bed's or chests in cfg files.
+All those items are UE maps only (.umap files).
 
 E.g. `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP/_Generated_/MainGrid_L0_X6Y38_DL0`:
 
