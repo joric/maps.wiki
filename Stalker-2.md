@@ -85,24 +85,14 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 
 ### Personal Items
 
-Still figuring out. E.g. CA_lie_bed contextual action determines a usable bed, e.g.:
+CA_lie_bed contextual action determines a usable bed, e.g.:
 
 1) Bed in Zalissya, 6542E7984A2F86D2E97F6A8488D2A6D7, PlaceholderActorGuid F41XBKQINTQ23K56GKAYJ6EFQ
 2) NPC-only bed nearby, E873DBF94CF4F0BE91893D819020D912, PlaceholderActorGuid A65CG0953EQ02GA2BCGWHVGZ8
 
-Configurations look totally identical and there are no cross references. Maybe scripted?
-
 In Rookie Village (search for sid 8F127B07488EDA6B91F2559277D5E7C2, it's a pack of items nearby) bed and chest markers seem to be missing.
 
-**Upd.** 2024-12-28 all personal items are in .umap files as classes. There are no references in cfg files.
-
-Map:
-
-![image](https://github.com/user-attachments/assets/a873de7c-1f05-478c-88a1-900ddb926c31)
-
-Game:
-
-![Untitled](https://github.com/user-attachments/assets/14a471e7-f802-4051-918c-addc7bd75704)
+Figures all personal items are in .umap files as classes. There are no references in cfg files.
 
 You can find personal item coordinates in the generated cells (.umap files).
 
@@ -148,10 +138,6 @@ E.g.
 ```
 
 Then you look for the skeletal or static mesh component in the `MainGrid_L0_X12Y17_DL0` partition in the `_Generated_` folder.
-
-Updated map:
-
-![personal](https://github.com/user-attachments/assets/8bbbecfa-30e1-4fc3-afb8-2c808a398bfe)
 
 The personal stash is `BP_PlayerStash_C`, the personal bed is `BP_Bed_OnBed_C`, they are in .umap files in their partition.
 
