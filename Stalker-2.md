@@ -395,9 +395,7 @@ With [pyUE4Parse](https://github.com/MinshuG/pyUE4Parse) it will be too slow. Th
 
 A simple script to export virtual textures: https://github.com/joric/stalker/blob/main/scripts/vt_simple.py It's still kind of complex though, considering tile borders and Morton code. Read more about it here: https://discourse.threejs.org/t/virtual-textures/53353 (virtual textures), https://devblog.foxworks.cz/post?id=67 (DXT1 compression).
 
-## References
-
-### Resources
+## Tools
 
 * https://rentry.org/TravesS2moddingBible
 * https://github.com/Dmgvol/UE_Modding UE4/5 modding guides
@@ -405,7 +403,7 @@ A simple script to export virtual textures: https://github.com/joric/stalker/blo
 * https://github.com/CnRJay/Stalker-2-Dump-Files all cfg files from all patches
 * [S2GUITools Items Creator](https://discord.com/channels/912320241713958912/1309182885756145685/13200940259691724900) ([invite](https://discord.gg/8qg377vE54)) ([image](https://github.com/user-attachments/assets/98487841-c0ee-45e8-86ea-da63a14477d1)) a new tool for creating consumables (in progress)
 
-### Maps
+## References
 
 * https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
 * https://github.com/joric/stalker2_tileset/wiki
