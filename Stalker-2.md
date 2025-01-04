@@ -395,7 +395,9 @@ With [pyUE4Parse](https://github.com/MinshuG/pyUE4Parse) it will be too slow. Th
 
 A simple script to export virtual textures: https://github.com/joric/stalker/blob/main/scripts/vt_simple.py It's still kind of complex though, considering tile borders and Morton code. Read more about it here: https://discourse.threejs.org/t/virtual-textures/53353 (virtual textures), https://devblog.foxworks.cz/post?id=67 (DXT1 compression).
 
-## Tools
+## Resources
+
+Also see [[Tools]].
 
 * https://rentry.org/TravesS2moddingBible
 * https://github.com/Dmgvol/UE_Modding UE4/5 modding guides
