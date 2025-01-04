@@ -85,14 +85,7 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 
 ### Personal Items
 
-CA_lie_bed contextual action determines a usable bed, e.g.:
-
-1) Bed in Zalissya, 6542E7984A2F86D2E97F6A8488D2A6D7, PlaceholderActorGuid F41XBKQINTQ23K56GKAYJ6EFQ
-2) NPC-only bed nearby, E873DBF94CF4F0BE91893D819020D912, PlaceholderActorGuid A65CG0953EQ02GA2BCGWHVGZ8
-
-In Rookie Village (search for sid 8F127B07488EDA6B91F2559277D5E7C2, it's a pack of items nearby) bed and chest markers seem to be missing.
-
-Figures all personal items are in .umap files as classes. There are no references in cfg files.
+CA_lie_bed contextual action determines a usable bed, but not player's. All personal items are in .umap files as classes. There are no references in cfg files.
 
 You can find personal item coordinates in the generated cells (.umap files).
 
