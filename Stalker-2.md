@@ -386,5 +386,3 @@ A simple script to export virtual textures: https://github.com/joric/stalker/blo
 * https://joric.github.io/supraland/3d/
 * https://joric.github.io/stalker Live map
 * https://joric.github.io/stalker/index1.html Maptalks version (WIP) (1.0.1 supports image markers in GL)
-
-Also see [[Tools]].
