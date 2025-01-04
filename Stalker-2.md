@@ -85,7 +85,7 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 
 ### Personal Items
 
-CA_lie_bed contextual action determines a usable bed, but not player's. There are NO player bed's or chests in cfg files.
+CA_lie_bed contextual action determines a usable bed, but not player's. There are no player's beds or chests coordinates in cfg files.
 All those items are blueprint classes in .umap files, namely `BP_Bed_OnBed_C` and `BP_PlayerStash_C`.
 There are no references from .cfg files besides "PlayerStash" in `ItemContainerPrototypes.cfg` and multiple "AddToPlayerStash" flags.
 
