@@ -86,4 +86,4 @@ It's a little bit less complete than FModel, see [#22](https://github.com/Minshu
 
 * https://github.com/LongerWarrior/ZenTools/releases
 
-Usage: `ZenTools.exe ExtractPackages "<path to game paks>" "<output dir>" -AES=0x... -ZenPackageVersion=Initial`
+Usage: `ZenTools.exe ExtractPackages "<input dir>" "<output dir>" -AES=0x... -ZenPackageVersion=Initial`
