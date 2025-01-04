@@ -402,7 +402,7 @@ A simple script to export virtual textures: https://github.com/joric/stalker/blo
 * https://rentry.org/TravesS2moddingBible
 * https://github.com/CnRJay/Stalker-2-Dump-Files all cfg files from all patches
 * https://github.com/Dmgvol/UE_Modding UE4/5 modding guides
-* https://www.nexusmods.com/stalker2heartofchornobyl/mods/262 A Monolith's Guide to Replacing Virtual Textures in Stalker 2
+* https://www.nexusmods.com/stalker2heartofchornobyl/mods/262 A Monolith's Guide to Replacing Virtual Textures
 
 ### Tools
 
