@@ -120,8 +120,9 @@ E.g. `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP/_Generated
   },
 ```
 
-To find items you look for the partition section in the global map (`/Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP.umap`).
-E.g. 
+To find items you look for the partition section in the global map, e.g.
+
+* `/Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP.umap`:
 
 ```json
         {
