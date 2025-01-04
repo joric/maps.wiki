@@ -318,7 +318,7 @@ It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes
 
 ### NPCs
 
-Some NPCs are umap-specific too. E.g. Sidorovich NPC (`BP_NPC_Sidorovich_3217c273e24247d6`) can only be found in .umap, it refers to `NavigationDataChunks_L0_X7Y48_DL0.json` but there is no NPC entry there, just a bunch of brush components. There is a ton of `BP_NPC_*` classes in `WorldMap_WP.json` but their references to .cfg files are yet to find.
+Some NPCs are umap-specific too. E.g. Sidorovich NPC (`BP_NPC_Sidorovich_3217c273e24247d6`) can only be found in .umap, it refers to `NavigationDataChunks_L0_X7Y48_DL0.json` but there is no NPC entry there, just a bunch of brush components. There is a ton of `BP_NPC_*` classes in `WorldMap_WP.json` but their references to .cfg files are indirect.
 
 ```json
         {
