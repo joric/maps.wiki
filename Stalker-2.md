@@ -316,6 +316,18 @@ It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes
     },
 ```
 
+### NPCs
+
+Some NPCs are umap-specific too. E.g. Sidorovich NPC (`BP_NPC_Sidorovich_3217c273e24247d6`) can only be found in .umap, it refers to `NavigationDataChunks_L0_X7Y48_DL0` (but he's not in this quadrant for some reason). There is a ton of `BP_NPC_*` classes in `WorldMap_WP.json`
+but their references in .cfg files are yet to find.
+
+```json
+        {
+          "Key": "BP_NPC_Sidorovich_3217c273e24247d6",
+          "Value": "NavigationDataChunks_L0_X7Y48_DL0"
+        },
+```
+
 ### Teleports
 
 There are proven classes `BP_Teleport_Portal_Bubble_C` (in .umap) that are exactly what name says. There is a bunch of other BP_Teleport* classes but they don't seem that relevant, they don't look like teleport targets. E.g. at the FireWhirl Arch Anomaly:
