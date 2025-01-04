@@ -132,9 +132,7 @@ E.g.
 
 Then you look for the skeletal or static mesh component in the `MainGrid_L0_X12Y17_DL0` partition in the `_Generated_` folder.
 
-The personal stash is `BP_PlayerStash_C`, the personal bed is `BP_Bed_OnBed_C`, they are in .umap files in their partition.
-
-* Personal items export script: https://github.com/joric/stalker/blob/main/scripts/build_custom_markers.py
+* Export script: https://github.com/joric/stalker/blob/main/scripts/build_custom_markers.py
 
 See the map location here: https://github.com/joric/stalker (it's Rookie Village, in Cordon region).
 
