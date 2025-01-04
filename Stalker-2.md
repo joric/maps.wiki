@@ -395,21 +395,18 @@ With [pyUE4Parse](https://github.com/MinshuG/pyUE4Parse) it will be too slow. Th
 
 A simple script to export virtual textures: https://github.com/joric/stalker/blob/main/scripts/vt_simple.py It's still kind of complex though, considering tile borders and Morton code. Read more about it here: https://discourse.threejs.org/t/virtual-textures/53353 (virtual textures), https://devblog.foxworks.cz/post?id=67 (DXT1 compression).
 
-## Resources
-
-Also see [[Tools]].
+## References
 
 * https://rentry.org/TravesS2moddingBible
 * https://github.com/Dmgvol/UE_Modding UE4/5 modding guides
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/262 A Monolith's Guide to Replacing Virtual Textures
 * https://github.com/CnRJay/Stalker-2-Dump-Files all cfg files from all patches
 * [S2GUITools Items Creator](https://discord.com/channels/912320241713958912/1309182885756145685/13200940259691724900) ([invite](https://discord.gg/8qg377vE54)) ([image](https://github.com/user-attachments/assets/98487841-c0ee-45e8-86ea-da63a14477d1)) a new tool for creating consumables (in progress)
-
-## References
-
 * https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
 * https://github.com/joric/stalker2_tileset/wiki
 * https://github.com/joric/maps/wiki/Fallout-London/
 * https://joric.github.io/supraland/3d/
 * https://joric.github.io/stalker Live map
 * https://joric.github.io/stalker/index1.html Maptalks version (WIP) (1.0.1 supports image markers in GL)
+
+Also see [[Tools]].
