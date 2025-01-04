@@ -89,6 +89,8 @@ CA_lie_bed contextual action determines a usable bed, but not player's. There ar
 All those items are blueprint classes in .umap files, namely `BP_Bed_OnBed_C` and `BP_PlayerStash_C`.
 There are no references from .cfg files either.
 
+* Personal items export script: https://github.com/joric/stalker/blob/main/scripts/build_custom_markers.py
+
 E.g. `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP/_Generated_/MainGrid_L0_X6Y38_DL0`:
 
 ```json
@@ -132,8 +134,6 @@ To find items you look for the partition section in the global map, e.g.
 ```
 
 Then you look for the skeletal or static mesh component in the `MainGrid_L0_X12Y17_DL0` partition in the `_Generated_` folder.
-
-* Export script: https://github.com/joric/stalker/blob/main/scripts/build_custom_markers.py
 
 See the map location here: https://github.com/joric/stalker (it's Rookie Village, in Cordon region).
 
