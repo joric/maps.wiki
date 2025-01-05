@@ -336,7 +336,7 @@ There are proven classes `BP_Teleport_Portal_Bubble_C` (in .umap) that are exact
 * Source: BP_Teleport_Portal_Bubble_C_UAID_E89C252D0AF6802D02_1299006254 (MainGrid_L0_X23Y-10_DL0)
 * Target: should be right above the source, probably at the same cell but it's not the Teleport_Placeholder.
 
-The teleports have EndPoint property, that is the target: 
+The teleports have EndPoint property, that is the target (uses relative coordinates): 
 
 ```js
   {
