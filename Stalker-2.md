@@ -386,7 +386,7 @@ XShowUnitAndSquadUIDs does not work. But it's an interesting idea to use UE4SS l
 
 * _the active WP landscape size is 816000x816000 ue units, UI view scaled size is 32512x32512 the map texture projected on a plane which 32.512x32.512 units and then rendered in sections to UI. I simply measured it with live coordinates. This scale is what my teleport-anywhere-on-the-map-by-click mod uses._
 
-I actually use 812900 and 65536x65536. At 816000 everything will be off (pot/non-pot textures? tile borders?).
+I actually use 812900 and 65536x65536. At 816000 everything will be off (pot/non-pot textures? map/tile borders?).
 
 * _that world map is from T_WorldMap_UDIM.uasset it's virtual texture and all mips data are in ubulk i did modify fmodel source to extract tiles, cause otherwise it can't handle that texture ... i think i deleted everything, i was just a challenge to get that mip0 texture_
 
