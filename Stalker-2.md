@@ -251,7 +251,7 @@ Either the cell size is different or the grids may be shifted relative to each o
 
 ### Triggers
 
-Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. Sidorovich is not marked as trader, there is only CA_Quest_Hub_Survey_PDA (DD0AE5FB49F0CD9DC8807DA8B35783A6) in his place. This seems important:
+Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. This seems important:
 
 * Content/GameLite/GameData/ContextualActionBlueprintPrototypes/CA_Quest_Hub_Survey_PDA.cfg
 * Content/GameLite/GameData/ContextualActionNodePrototypes/CA_Quest_Hub_Survey_PDA.cfg
@@ -318,8 +318,7 @@ It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes
 
 ### NPCs
 
-Some NPCs are umap-specific too. E.g. Sidorovich NPC (`BP_NPC_Sidorovich_3217c273e24247d6`) can only be found in .umap, it refers to `NavigationDataChunks_L0_X7Y48_DL0.json` but there is no NPC entry there, just a bunch of brush components, so there are no NPC coordinates.
-Generally, there is a ton of `BP_NPC_*` classes in `WorldMap_WP.json` but their references to .cfg files are yet to find.
+Some NPCs are umap-specific too. Generally, there is a ton of `BP_NPC_*` classes in `WorldMap_WP.json` but their references to .cfg files are yet to find.
 
 ```json
         {
@@ -327,6 +326,8 @@ Generally, there is a ton of `BP_NPC_*` classes in `WorldMap_WP.json` but their 
           "Value": "NavigationDataChunks_L0_X7Y48_DL0"
         },
 ```
+
+Sidorovich, however, is in .cfg files, `50D530D64ECEC8C5C8499C95EA5BA59B.cfg` has `SpawnedPrototypeSID = Sidorovich`, but he's overlapped with a lot of other markers. So be careful when displaying markers, they can overshadow each other easily.
 
 ### Teleports
 
