@@ -318,7 +318,7 @@ It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes
 
 ### NPCs
 
-Some NPCs are umap-specific too. Generally, there is a ton of `BP_NPC_*` classes in `WorldMap_WP.json` but their references to .cfg files are yet to find.
+Some NPCs are umap-specific too. Generally, there is a ton of `BP_NPC_*` classes in `WorldMap_WP.json` but their references to .cfg files are yet to find. Sidorovic seem to linked via `// BP_NPC_Sidorovich` comment in `50D530D64ECEC8C5C8499C95EA5BA59B.cfg`.
 
 ```json
         {
@@ -327,7 +327,7 @@ Some NPCs are umap-specific too. Generally, there is a ton of `BP_NPC_*` classes
         },
 ```
 
-Sidorovich, however, is in .cfg files, `50D530D64ECEC8C5C8499C95EA5BA59B.cfg` has `SpawnedPrototypeSID = Sidorovich`, but he's overlapped with a lot of other markers. The location is precise though, the underground bunker path really goes there, if you teleport to his marker's location (`XTeleportTo 443589.238372 654426.936737 -3010.04712`) you'll land precisely on his head.
+Has also has `SpawnedPrototypeSID = Sidorovich` field. He's overlapped with a lot of other markers. The location is precise though, the underground bunker path really goes there, if you teleport to his marker's location (`XTeleportTo 443589.238372 654426.936737 -3010.04712`) you'll land precisely on his head.
 
 ### Teleports
 
