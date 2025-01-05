@@ -336,7 +336,24 @@ There are proven classes `BP_Teleport_Portal_Bubble_C` (in .umap) that are exact
 * Source: BP_Teleport_Portal_Bubble_C_UAID_E89C252D0AF6802D02_1299006254 (MainGrid_L0_X23Y-10_DL0)
 * Target: should be right above the source, probably at the same cell but it's not the Teleport_Placeholder.
 
-Probably the best course is to export all classes from the nearby cells and check which one matches the target location. 
+The teleports have EndPoint property, e.g. 
+
+```json
+  {
+    "Type": "BP_Teleport_Portal_Bubble_C",
+    "Name": "BP_Teleport_Portal_Bubble_C_UAID_30D042F7BCC8A5F901_1359435754",
+...
+      "EndPoint": {
+        "Translation": {
+          "X": -5273.8975,
+          "Y": -5.0,
+          "Z": 312.0
+        }
+      },
+```
+
+That looks like target we need.
+
 
 ### Stashes
 
