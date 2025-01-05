@@ -34,6 +34,17 @@ There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
 
 "LD" in T_WorldMap_LDScheme.uasset possibly means "Low Detail". Or "Longer Days". Or "Last Day". Not sure.
 
+## Weapon
+
+Use file search (Packages - Search) to find files by name. Most object properties are in the GameLite/GameData directory.
+
+* Item descriptions use `*Prototypes.cfg`, akin to YAML but nested, parse it line by line ([scripts](https://github.com/joric/stalker/tree/main/scripts)).
+* Base weapon descriptions are in `Content/GameLite/GameData/ItemPrototypes/WeaponPrototypes.cfg`.
+* Weapon shooting patterns use ordinary JSON files, search for ShootingPatterns. Shotgun uses 8 bullet patterns (apparently randomly selected).
+* There is csv about weapon properties `Exports\Stalker2\Content\GameLite\GameData\xls\WeaponPrototypes.csv`
+* Also a csv about faction relations: `Exports\Stalker2\Content\GameLite\GameData\Relations.csv`
+* Caliber upgrade, see ChangeCaliber045Effect in UpgradePrototypes.cfg
+
 ## Regions
 
 The region markers are in `/Stalker2/Content/GameLite/GameData/MarkerPrototypes.cfg`.
@@ -65,17 +76,6 @@ There are a few markers in MarkerPrototypes.cfg and probably SpawnActorPrototype
 It's just easier to use built in UE map layout rather than something else.
 
 I use cfg files in json format, see [scripts](https://github.com/joric/stalker/tree/main/scripts) directory. I just linked them all together in a 400Mb file to browse.
-
-### Weapon
-
-Use file search (Packages - Search) to find files by name. Most object properties are in the GameLite/GameData directory.
-
-* Item descriptions use `*Prototypes.cfg`, akin to YAML but nested, parse it line by line ([scripts](https://github.com/joric/stalker/tree/main/scripts)).
-* Base weapon descriptions are in `Content/GameLite/GameData/ItemPrototypes/WeaponPrototypes.cfg`.
-* Weapon shooting patterns use ordinary JSON files, search for ShootingPatterns. Shotgun uses 8 bullet patterns (apparently randomly selected).
-* There is csv about weapon properties `Exports\Stalker2\Content\GameLite\GameData\xls\WeaponPrototypes.csv`
-* Also a csv about faction relations: `Exports\Stalker2\Content\GameLite\GameData\Relations.csv`
-* Caliber upgrade, see ChangeCaliber045Effect in UpgradePrototypes.cfg
 
 ### Personal Items
 
