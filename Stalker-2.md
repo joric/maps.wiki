@@ -54,7 +54,7 @@ For the markers you'd have to scan all .cfg files in GameData and extract spawn 
 
 I got about 60k markers from .cfg files. It does not include desctuctible objects (ESpawnType::DestructibleObject, e.g. pots), because it would be 120k+ markers. Still lacks reference info such as quests and container spawns.
 
-To identify the markers, draw them all in the square CRS (about 812900 units wide) and compare them to the existing maps.
+To identify the markers, draw them all in the square CRS (about 812900 units wide) and compare them to the game content.
 Drawing 50k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster).
 
 The 812900 is the largest landscape allowed in UE5 (8129x8129, NOT 8192) with 100x scaling, see [UE5 Techincal Guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-technical-guide-in-unreal-engine).
