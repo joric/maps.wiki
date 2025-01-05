@@ -92,4 +92,4 @@ Usage: `ZenTools.exe ExtractPackages "<input dir>" "<output dir>" -AES=0x... -Ze
 
 * https://github.com/atenfyr/UAssetGUI
 
-A tool designed for low-level examination and modification of Unreal Engine game assets by hand.
+A tool designed for low-level examination and modification of Unreal Engine game assets by hand. Untested.
