@@ -348,9 +348,11 @@ The teleports have EndPoint property, that is the target (uses relative coordina
       },
 ```
 
-There are also `BP_TeleportPlaceholder_C` classes, but they don't seem to have any representation in the world tiles.
+There are also `BP_TeleportPlaceholder_C` classes, but they don't seem to have any representation in the world tiles. There are references to teleport placeholders, e.g. `B29F394A4F431CD6BD7FB7A1D6CBC683` refers to `BP_TeleportPointPlaceholder_C_UAID_2CF05D9D9CF6A6E501_1235471597`, but the exact 
+mechanics is yet unclear.
 
-There are references to teleport placeholders, e.g. `B29F394A4F431CD6BD7FB7A1D6CBC683` refers to `BP_TeleportPointPlaceholder_C_UAID_2CF05D9D9CF6A6E501_1235471597`, but the exact function is yet unclear.
+The teleport target `BP_Teleport_Portal_Bubble_C_UAID_30D042F7BCC8A5F901_1538757755` (near the elevator, `927C1F97416A55D00195298B60BBE3B1`) seems off,
+it should be on the roof above the pillow anomamy ('1E5622954B9C4C06EBAE87882B1EAA92'). Currently there are no placeholders or other markers nearby, must be something in .umap.
 
 ### Stashes
 
