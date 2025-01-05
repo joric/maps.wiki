@@ -1,4 +1,4 @@
-There are no crowdsourced markers on the maps, it's all scripted. The PDA tileset is from 1.0.3. Markers are from 1.1.3.
+There are no crowdsourced markers on the map, it's all scripted. The PDA tileset is from 1.0.3. Markers are from 1.1.3.
 
 * Maptalks version (WIP): https://joric.github.io/stalker/index1.html
 * Leaflet version: https://joric.github.io/stalker
