@@ -338,11 +338,11 @@ There are proven classes `BP_Teleport_Portal_Bubble_C` (in .umap) that are exact
 
 The teleports have EndPoint property, e.g. 
 
-```json
+```js
   {
     "Type": "BP_Teleport_Portal_Bubble_C",
     "Name": "BP_Teleport_Portal_Bubble_C_UAID_30D042F7BCC8A5F901_1359435754",
-...
+    // ...
       "EndPoint": {
         "Translation": {
           "X": -5273.8975,
