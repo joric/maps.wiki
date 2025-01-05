@@ -327,7 +327,7 @@ Some NPCs are umap-specific too. Generally, there is a ton of `BP_NPC_*` classes
         },
 ```
 
-Sidorovich, however, is in .cfg files, `50D530D64ECEC8C5C8499C95EA5BA59B.cfg` has `SpawnedPrototypeSID = Sidorovich`, but he's overlapped with a lot of other markers. So be careful when displaying markers, they can overshadow each other easily. It looks like Sidorovich is slightly off the location and can switch location to the nearby `CA_Quest_Hub_Trader_Survey_PDA` action (needs investigating).
+Sidorovich, however, is in .cfg files, `50D530D64ECEC8C5C8499C95EA5BA59B.cfg` has `SpawnedPrototypeSID = Sidorovich`, but he's overlapped with a lot of other markers. If you teleport to his marker's location (`XTeleportTo 443589.238372 654426.936737 -3010.04712`) you get precisely on his head.
 
 ### Teleports
 
