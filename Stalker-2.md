@@ -44,6 +44,7 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 * There is csv about weapon properties `Exports\Stalker2\Content\GameLite\GameData\xls\WeaponPrototypes.csv`
 * Also a csv about faction relations: `Exports\Stalker2\Content\GameLite\GameData\Relations.csv`
 * Caliber upgrade, see ChangeCaliber045Effect in UpgradePrototypes.cfg
+* Weapon models are mostly in nanite format, there are no highres LODs.
 
 ## Regions
 
