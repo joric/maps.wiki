@@ -348,6 +348,8 @@ The teleports have EndPoint property, that is the target (uses relative coordina
       },
 ```
 
+There are also `BP_TeleportPlaceholder_C` classes, but they don't seem to have any representation in the world tiles.
+
 ### Stashes
 
 Stashes use generators to generate random items. Some things are completely scripted, e.g. the stash on top of the water tower (with SID `7E0BEBD44F766B65C019A1AF34907893`) does not have a generator, it's is filled in `QuestNodePrototypes\SQ01.cfg`:
