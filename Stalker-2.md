@@ -331,7 +331,7 @@ Has also has `SpawnedPrototypeSID = Sidorovich` field. He's overlapped with a lo
 
 ### Teleports
 
-There are proven classes `BP_Teleport_Portal_Bubble_C` (in .umap) that are exactly what name says.
+There are blueprint classes `BP_Teleport_Portal_Bubble_C` (in .umap) that work as teleports.
 The teleports have EndPoint property, that is the target (uses relative coordinates): 
 
 ```js
