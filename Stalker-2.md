@@ -1,4 +1,4 @@
-The PDA tileset is from 1.0.3. Markers are from 1.1.3. There are no crowdsourced markers on the map, it's all automated. 
+The PDA tileset is from 1.0.3. Markers are from 1.1.3. There is no crowdsourcing, it's all automated, see [scripts](https://github.com/joric/stalker/tree/main/scripts).
 
 * Maptalks version (WIP): https://joric.github.io/stalker/index1.html
 * Leaflet version: https://joric.github.io/stalker
