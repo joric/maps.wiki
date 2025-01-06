@@ -90,6 +90,6 @@ Setting CRS in Maptalks:
       fullExtent : { top: top, left: left, bottom: bottom, right: right }, // mandatory to hide 404
       resolutions: Array.from({length: maxZoom + 1},(_,i) => w / tileSize / (1<<i)), // mandatory zoom levels
     },
-   // ...
+    // ...
   }
 ```
