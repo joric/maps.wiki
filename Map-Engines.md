@@ -145,13 +145,15 @@ const layer = new PointLayer('points', [markers]).addTo(group);
 
 GroupGLLayer supposed to make common z-buffer for all layers but there's an issue with marker depth (still pending, see https://github.com/maptalks/maptalks.js/issues/2488).
 
-### Mapbox
+### Other
+
+#### Mapbox
 
 * https://www.mapbox.com/
 
 Proprietary commercial license, wants your credit card for the API key.
 
-### Maplibre
+#### Maplibre
 
 * https://github.com/maplibre/maplibre-gl-js/
 
