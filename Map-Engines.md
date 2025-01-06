@@ -145,10 +145,10 @@ GroupGLLayer supposed to make common z-buffer for all layers but there's an issu
 
 * https://www.mapbox.com/
 
-Proprietary commercial license, you would not be able even to start without a credit card.
+Proprietary commercial license, wants your credit card.
 
 ### Maplibre
 
 * https://github.com/maplibre/maplibre-gl-js/
 
-Doesn't seem to have rectangular CRS. Mouse controls in 3D are pretty bad.
+Doesn't seem to have rectangular CRS.
