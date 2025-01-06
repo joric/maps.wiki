@@ -61,9 +61,14 @@ The flip_y variable depends on the game, CRS.Simple assumes that Y grows down fr
     crs: crs,
     zoom: 1, // mandatory, need to set zoom and center first (c)
     center: center, // mandatory
-    // minZoom: -10, // nice to have (zoom 0 means map is tile-sized, i.e. 512)
     maxBounds: L.latLngBounds(bounds).pad(0.5), // elastic-y bounds, nice to have
   });
+
+  L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {
+    tileSize: 512,
+    maxNativeZoom: 7,
+    bounds: bounds, // mandatory to hide 404 errors
+  }).addTo(map);
 ```
 
 ### Maptalks
@@ -103,4 +108,11 @@ Setting CRS in Maptalks:
     },
     // ...
   });
+
+  new maptalks.TileLayer('PDA', {
+    maxAvailableZoom: 7,
+    urlTemplate: 'https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg',
+    repeatWorld: false,
+    tileSize: 512,
+  }).addTo(map);
 ```
