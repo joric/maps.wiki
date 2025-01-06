@@ -81,10 +81,6 @@ Setting CRS in Maptalks:
 
   let [left,top,right,bottom] = mapBounds;
 
-  if (!settings.center) {
-    [settings.zoom, settings.pitch, settings.bearing, settings.center] = [startZoom, startPitch, 0, mapCenter];
-  }
-
   let maxZoom = 19;
   let tileSize = 512;
 
@@ -113,6 +109,10 @@ Setting CRS in Maptalks:
       }),
       // ...
     }
- // ...
-}
+   // ...
+  }
+
+  let gap = w/2;
+  let extent = new maptalks.Extent(left-gap, top-gap, right+gap, bottom+gap);
+  map.setMaxExtent(extent);
 ```
