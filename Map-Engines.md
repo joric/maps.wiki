@@ -121,6 +121,11 @@ Maptalks introduces OpenGL layers (100k+ markers at once). To add OpenGL image m
 
 See https://github.com/maptalks/maptalks.js/issues/2486:
 
+```js
+const group = new GroupGLLayer('group', []).addTo(map);
+const layer = new PointLayer('points', [markers]).addTo(group);
+```
+
 * Everything is almost the same with rendering markers with VectorLayer
 * except PointLayer only support markers or MultiPoints and several additional symbols
 * so we have another two types of layers: LineStringLayer and PolygonLayer for lines and polygons
@@ -128,12 +133,4 @@ See https://github.com/maptalks/maptalks.js/issues/2486:
   * you can add webgl layers to a container layer called GroupGLLayer to let them share the webgl context and depth buffer
   * in the coming maptalks-gl@1.0 version, all the layers will share one global webgl context, so number of layers will not be limited and performance will be significantly improved.
 
-```js
-const group = new GroupGLLayer('group', []).addTo(map);
-const layer = new PointLayer('points', [markers]).addTo(group);
-```
-
 GroupGLLayer supposed to make common z-buffer for all layers but there's an issue with marker depth (still pending, see https://github.com/maptalks/maptalks.js/issues/2488).
-
-
-
