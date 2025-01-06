@@ -4,7 +4,7 @@ The PDA tileset is from 1.0.3. Markers are from 1.1.3. There is no crowdsourcing
 * Leaflet version: https://joric.github.io/stalker
 * Source: https://github.com/joric/stalker
 
-Maptalks currently has an issue with markers depth, still pending: https://github.com/maptalks/maptalks.js/issues/2488
+There is an issue with markers depth in Maptalks, still pending: https://github.com/maptalks/maptalks.js/issues/2488
 
 ## Resources
 
