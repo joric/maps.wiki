@@ -103,7 +103,7 @@ Setting CRS in Maptalks:
     maxExtent: extent,
     spatialReference : {
       projection : 'identity',
-      fullExtent : { top: top, left: left, bottom: bottom, right: right }, // mandatory to avoid 404 errors
+      fullExtent : { top: top, left: left, bottom: bottom, right: right }, // mandatory to hide 404 errors
       resolutions: Array.from({length: maxZoom + 1},(_,i) => w / tileSize / (1<<i)), // mandatory zoom levels
     },
     // ...
