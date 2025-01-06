@@ -1,5 +1,6 @@
 This article is about map engines (Leaflet, etc.). For the game engines see [[Tools]].
 
+## Popular
 
 ### Leaflet
 
@@ -158,3 +159,10 @@ Proprietary commercial license, wants your credit card for the API key.
 * https://github.com/maplibre/maplibre-gl-js/
 
 Doesn't seem to have custom CRS.
+
+## References
+
+* https://github.com/Leaflet/Leaflet
+* https://github.com/manubb/Leaflet.PixiOverlay
+* https://github.com/Leaflet/Leaflet.markercluster
+* https://github.com/maptalks/maptalks.js
