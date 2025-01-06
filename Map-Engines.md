@@ -73,7 +73,6 @@ Setting CRS in Maptalks:
   let scale = mapWorldSize / mapSize.width;
 
   let mapWorldCenter = { X: w/2, Y: h/2, Z: 0.0 };
-
   let mapWorldUpperLeft = { X: 0, Y: 0, Z: 0.0 };
   let mapWorldLowerRight = { X: w, Y: h, Z: 0.0 };
 
