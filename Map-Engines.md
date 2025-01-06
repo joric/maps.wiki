@@ -151,4 +151,4 @@ Proprietary commercial license, wants your credit card.
 
 * https://github.com/maplibre/maplibre-gl-js/
 
-Doesn't seem to have rectangular CRS.
+Doesn't seem to have custom CRS.
