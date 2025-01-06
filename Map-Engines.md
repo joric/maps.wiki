@@ -1,7 +1,5 @@
 This article is about map engines (Leaflet, etc.). For the game engines see [[Tools]].
 
-## Good
-
 ### Leaflet
 
 * https://github.com/Leaflet/Leaflet
