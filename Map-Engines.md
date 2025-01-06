@@ -107,7 +107,7 @@ Setting CRS in Maptalks:
   map = new maptalks.Map('map', {
     center: mapCenter,
     maxZoom: maxZoom,
-    maxExtent: extent,
+    maxExtent: extent, // optional
     spatialReference : {
       projection : 'identity',
       fullExtent : { top: top, left: left, bottom: bottom, right: right }, // mandatory to hide 404 errors
