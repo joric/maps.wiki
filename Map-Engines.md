@@ -71,6 +71,8 @@ The flip_y variable depends on the game, CRS.Simple assumes that Y grows down fr
   }).addTo(map);
 ```
 
+It is possible to use OpenGL layer for Leaflet, e.g. https://github.com/manubb/Leaflet.PixiOverlay but the performance is bad (stutters at 60k markers).
+
 ### Maptalks
 
 * https://github.com/maptalks/maptalks.js
@@ -138,3 +140,15 @@ const layer = new PointLayer('points', [markers]).addTo(group);
 ```
 
 GroupGLLayer supposed to make common z-buffer for all layers but there's an issue with marker depth (still pending, see https://github.com/maptalks/maptalks.js/issues/2488).
+
+### Mapbox
+
+* https://www.mapbox.com/
+
+Closed source commercial license, you would not be able to start without a credit card and a dev key.
+
+### Maplibre
+
+* https://github.com/maplibre/maplibre-gl-js/
+
+Mimics mapbox. Doesn't seem to have rectangular CRS. Mouse controls in 3D are pretty bad.
