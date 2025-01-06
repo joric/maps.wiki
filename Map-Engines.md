@@ -5,8 +5,6 @@ This article is about map engines (Leaflet, etc.). For the game engines see [[To
 
 * https://github.com/Leaflet/Leaflet
 
-It is possible to use OpenGL layer for Leaflet, using 3rd-party plugins e.g. https://github.com/manubb/Leaflet.PixiOverlay and the API is pretty simple but the performance is bad (my setup stuttered at 60k markers).
-
 Leaflet uses tile size 256 by default, so set the layer's `tileSize` option to 512 first. Then set layer's `maxNativeZoom` to your tileset.
 Basically, if your tile size is 512 and you're using `L.CRS.Simple` (Coordinate Reference System), then your default coordinate grid is always 512x512, because it's the actual map at zoom level 0. Then you can adjust crs to match the dimensions. Sadly you can't swap x and y.
 
@@ -72,6 +70,8 @@ The flip_y variable depends on the game, CRS.Simple assumes that Y grows down fr
     bounds: bounds, // mandatory to hide 404 errors
   }).addTo(map);
 ```
+
+It is possible to use OpenGL layer for Leaflet, using 3rd-party plugins e.g. https://github.com/manubb/Leaflet.PixiOverlay and the API is pretty simple but the performance is bad (my setup stuttered at 60k markers).
 
 ### Maptalks
 
