@@ -117,7 +117,7 @@ Setting CRS in Maptalks:
   }).addTo(map);
 ```
 
-Maptalks introduces OpenGL layers (100k+ markers at once). To add markers use `PointLayer` and optionally `GroupGLLayer`.
+Maptalks introduces OpenGL layers (100k+ markers at once). To add OpenGL image markers simply use `PointLayer`.
 
 See https://github.com/maptalks/maptalks.js/issues/2486:
 
