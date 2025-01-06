@@ -56,6 +56,14 @@ The flip_y variable depends on the game, CRS.Simple assumes that Y grows down fr
   let crs = L.CRS.Simple;
   // a set of coefficients a, b, c, d for transforming a point of a form (x,y) into (a*x + b, c*y + d)
   crs.transformation = new L.Transformation(factor, dx, (m.flip_y ? -1 : 1) *  factor, dy); // Invert the y-axis
+
+  map = L.map('map', {
+    crs: crs,
+    zoom: 1, // mandatory, need to set zoom and center first (c)
+    center: center, // mandatory
+    // minZoom: -10, // nice to have (zoom 0 means map is tile-sized, i.e. 512)
+    maxBounds: L.latLngBounds(bounds).pad(0.5), // elastic-y bounds, nice to have
+  });
 ```
 
 ### Maptalks
@@ -94,5 +102,5 @@ Setting CRS in Maptalks:
       resolutions: Array.from({length: maxZoom + 1},(_,i) => w / tileSize / (1<<i)), // mandatory zoom levels
     },
     // ...
-  }
+  });
 ```
