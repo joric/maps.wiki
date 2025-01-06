@@ -1,6 +1,10 @@
 This article is about map engines (Leaflet, etc.). For the game engines see [[Tools]].
 
 
+### Leaflet
+
+* https://github.com/Leaflet/Leaflet
+
 Leaflet uses tile size 256 by default, so set the layer's `tileSize` option to 512 first. Then set layer's `maxNativeZoom` to your tileset.
 Basically, if your tile size is 512 and you're using `L.CRS.Simple` then your default coordinate grid is always 512x512, because it's the actual map at zoom level 0. Then you can adjust crs to match the dimensions. Sadly you can't swap x and y.
 
@@ -17,12 +21,6 @@ The flip_y variable depends on the game, CRS.Simple assumes that Y grows down fr
 
 * In the Unreal Engine you get a system where X grows right, Y grows down, so it matches Simple CRS.
 * In the Creation Engine (Bethesda) X grows right (from the center), Y grows up, so flip_y is needed.
-
-### Leaflet
-
-* https://github.com/Leaflet/Leaflet
-
-Setting CRS in Leaflet:
 
 ```js
   let d = getMapSize(mapId); // map size in game units
