@@ -151,4 +151,4 @@ Proprietary commercial license, wants your credit card for the API key.
 
 * https://github.com/maplibre/maplibre-gl-js/
 
-JSON API. Doesn't seem to have custom CRS.
+Doesn't seem to have custom CRS.
