@@ -75,7 +75,7 @@ Drawing a lot of markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](
 
 PixiOverlay API is pretty simple but the performance is bad (my OpenGL setup stuttered at 50k+ markers, while canvas setup becomes unusable at about 5k markers).
 
-MarkerCluster plugin helps a lot. On changes it's faster to re-add markers in a single batch using the `chunkedLoading` option.
+MarkerCluster plugin helps. On changes it's faster to re-add markers in a single batch using the `chunkedLoading` option.
 
 ### Maptalks
 
