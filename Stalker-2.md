@@ -23,7 +23,7 @@ The localization asset is `Stalker2/Content/_Stalker_2/Localization/Localization
 The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset`. It's a 65536х65536 virtual texture (the data size is over 3GB). It is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format. You can use [[ZenTools|tools#ZenTools]] to extract `T_WorldMap_UDIM.ubulk` from `pakchunk16-Windows.utoc`. The virtual texture is simply a bunch of tiles (in a lossy 6:1 DXT1 format) stiched together (the raw data size would be over 18 GB). I've made a script that can export virtual textures from .ubulk in a custom number of chunks:
 
 * Virtual Texture export script: https://github.com/joric/stalker/blob/main/scripts/vt_simple.py
-* Tileset repository: https://github.com/joric/stalker2_tileset/wiki
+* Tileset repository: https://github.com/joric/stalker2_tileset/
 
 ### Extras
 
