@@ -7,7 +7,7 @@ This article is about map engines (Leaflet, etc.). For the game engines see [[To
 Setting CRS in Leaflet:
 
 ```js
-  let d = getMapSize(mapId); // map size in units
+  let d = getMapSize(mapId); // map size in game units
 
   let m = {
     size: d,
