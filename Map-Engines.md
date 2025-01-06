@@ -116,3 +116,24 @@ Setting CRS in Maptalks:
     tileSize: 512,
   }).addTo(map);
 ```
+
+Maptalks introduces OpenGL layers and ultra-fast performance. To add markers simply use `PointLayer` and optionally `GroupGLLayer`.
+
+See https://github.com/maptalks/maptalks.js/issues/2486:
+
+* Everything is almost the same with rendering markers with VectorLayer
+* except PointLayer only support markers or MultiPoints and several additional symbols
+* so we have another two types of layers: LineStringLayer and PolygonLayer for lines and polygons
+* Currently, every webgl layers has an independent webgl context , so the total number of webgl layers you can create is limited by browser.
+  * you can add webgl layers to a container layer called GroupGLLayer to let them share the webgl context and depth buffer
+  * in the coming maptalks-gl@1.0 version, all the layers will share one global webgl context, so number of layers will not be limited and performance will be significantly improved.
+
+```js
+const group = new GroupGLLayer('group', []).addTo(map);
+const layer = new PointLayer('points', [markers]).addTo(group);
+```
+
+GroupGLLayer supposed to make common z-buffer for all layers (still pending, see https://github.com/maptalks/maptalks.js/issues/2488).
+
+
+
