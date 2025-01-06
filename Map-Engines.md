@@ -23,6 +23,8 @@ The flip_y variable depends on the game, CRS.Simple assumes that Y grows down fr
 * In the Unreal Engine you get a system where X grows right, Y grows down, so it matches Simple CRS.
 * In the Creation Engine (Bethesda) X grows right (from the center), Y grows up, so flip_y is needed.
 
+#### Setting CRS in Leaflet
+
 ```js
   let d = getMapSize(mapId); // map size in game units
 
@@ -82,7 +84,7 @@ MarkerCluster plugin is pretty good. On changes it's faster to reload all marker
 
 * https://github.com/maptalks/maptalks.js
 
-Setting CRS in Maptalks:
+#### Setting CRS in Maptalks
 
 ```js
   let w = h = 812900;
