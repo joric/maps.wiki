@@ -85,9 +85,12 @@ Setting CRS in Maptalks:
   let tileSize = 512;
 
   map = new maptalks.Map('map', {
+    center: mapCenter,
+    maxZoom: maxZoom,
+    maxExtent: extent,
     spatialReference : {
       projection : 'identity',
-      fullExtent : { top: top, left: left, bottom: bottom, right: right }, // mandatory to hide 404
+      fullExtent : { top: top, left: left, bottom: bottom, right: right }, // mandatory to avoid 404 errors
       resolutions: Array.from({length: maxZoom + 1},(_,i) => w / tileSize / (1<<i)), // mandatory zoom levels
     },
     // ...
