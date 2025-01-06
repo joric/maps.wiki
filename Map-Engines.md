@@ -71,7 +71,7 @@ The flip_y variable depends on the game, CRS.Simple assumes that Y grows down fr
   }).addTo(map);
 ```
 
-Drawing a lot of markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster). PixiOverlay API is pretty simple but the performance is bad (my OpenGL setup stuttered at 50k+ markers, while canvas setup becomes unusable at about 5k markers).
+Drawing a lot of markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster). PixiOverlay API is pretty simple but the performance is bad (my OpenGL setup stuttered at 50k+ markers, while canvas setup becomes unusable at about 5k markers). MarkerCluster plugin helps.
 
 ### Maptalks
 
