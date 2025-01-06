@@ -7,6 +7,15 @@ This article is about map engines (Leaflet, etc.). For the game engines see [[To
 Setting CRS in Leaflet:
 
 ```js
+  let d = getMapSize(mapId); // map size in units
+
+  let m = {
+    size: d,
+    bounds: [[0,0], [d-1,d-1]],
+    center: [d/2, d/2],
+    flip_y: false,
+  }
+
   let tileSize = 512; // this is essentially map size in tiles on zoom level 0
   let size = tileSize*tileSize; // default map width in pixels is tileSize squared
 
