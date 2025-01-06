@@ -94,6 +94,25 @@ Setting CRS in Maptalks:
       fullExtent : { top: top, left: left, bottom: bottom, right: right }, // mandatory to hide 404
       resolutions: Array.from({length: maxZoom + 1},(_,i) => w / tileSize / (1<<i)), // mandatory zoom levels
     },
+
+    baseLayer: new maptalks.GroupTileLayer('Base TileLayer', [
+
+      new maptalks.TileLayer('PDA', {
+        maxAvailableZoom: 7,
+        urlTemplate: 'https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg',
+        repeatWorld: false,
+        tileSize: 512,
+      }),
+
+      new maptalks.TileLayer('GlobalMap', {
+        maxAvailableZoom: 5,
+        urlTemplate: 'https://joric.github.io/stalker2_tileset/extras/wb/{z}/{x}/{y}.jpg',
+        repeatWorld: false,
+        tileSize: 512,
+        visible : false,
+      }),
+      // ...
+    }
  // ...
 }
 ```
