@@ -151,4 +151,4 @@ Proprietary commercial license, you would not be able even to start without a cr
 
 * https://github.com/maplibre/maplibre-gl-js/
 
-Weird API. Doesn't seem to have rectangular CRS. Mouse controls in 3D are pretty bad.
+Doesn't seem to have rectangular CRS. Mouse controls in 3D are pretty bad.
