@@ -145,7 +145,7 @@ GroupGLLayer supposed to make common z-buffer for all layers but there's an issu
 
 * https://www.mapbox.com/
 
-Proprietary commercial license, wants your credit card.
+Proprietary commercial license, wants your credit card right away.
 
 ### Maplibre
 
