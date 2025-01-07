@@ -90,9 +90,6 @@ MarkerCluster plugin is pretty good. On changes it's faster to reload all marker
 
 ```js
   let w = h = 812900;
-  let mapSize = {width: 65536, height: 65536};
-  let mapWorldSize = w;
-  let scale = mapWorldSize / mapSize.width;
   let mapCenter = [w/2, h/2];
   let [left,top,right,bottom] = [0, 0, w, h];
   let maxZoom = 19;
