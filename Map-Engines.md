@@ -92,12 +92,10 @@ MarkerCluster plugin is pretty good. On changes it's faster to reload all marker
   let w = h = 812900;
   let center = [w/2, h/2];
   let [left,top,right,bottom] = [0, 0, w, h];
-  let maxZoom = 19;
   let tileSize = 512;
 
   map = new maptalks.Map('map', {
     center: center,
-    maxZoom: maxZoom,
     spatialReference : {
       projection : 'identity',
       fullExtent : { top: top, left: left, bottom: bottom, right: right }, // mandatory to hide 404 errors
