@@ -85,6 +85,7 @@ MarkerCluster plugin is pretty good. On changes it's faster to reload all marker
 ### Maptalks
 
 * https://github.com/maptalks/maptalks.js
+* https://maptalks.org/maptalks.js/api/0.x/Map.html (map API)
 
 #### Setting CRS in Maptalks
 
