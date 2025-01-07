@@ -2,12 +2,14 @@ This article is about map engines (Leaflet, etc.). For the game engines see [[To
 
 ## Overview
 
+There are a few usable map engines. Most of them use standard geographical CRS (Coordinate Reference System, or (Spatial Reference System)[https://en.wikipedia.org/wiki/Spatial_reference_system]), by default namely L.CRS.EPSG3857 (Leaflet) or L.CRS.EPSG3395 (Yandex maps). For the game maps it would require re-scaling and transforming all the game coordinates into earth coordinates or customizing the map CRS.
+
 ### Leaflet
 
 * https://github.com/Leaflet/Leaflet
 
 Leaflet uses tile size 256 by default, so set the layer's `tileSize` option to 512 first. Then set layer's `maxNativeZoom` to your tileset.
-Basically, if your tile size is 512 and you're using `L.CRS.Simple` (Coordinate Reference System), then your default coordinate grid is always 512x512, because it's the actual map at zoom level 0. Then you can adjust crs to match the dimensions. Sadly you can't swap x and y.
+Basically, if your tile size is 512 and you're using `L.CRS.Simple`, then your default coordinate grid is always 512x512, because it's the actual map at zoom level 0. Then you can adjust crs to match the dimensions. Sadly you can't swap x and y.
 
 ```js
 // w, h, x, y are map size and center
