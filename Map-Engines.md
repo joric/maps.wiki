@@ -27,7 +27,7 @@ The flip_y variable depends on the game, CRS.Simple assumes that Y grows down fr
 #### Setting CRS in Leaflet
 
 ```js
-  let d = getMapSize(mapId); // map size in game units
+  let d = getMapSize(mapId); // map size in game units (e.g. map width in centimeters)
 
   let m = {
     size: d,
