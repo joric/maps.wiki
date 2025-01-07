@@ -2,7 +2,7 @@ This article is about map engines (Leaflet, etc.). For the game engines see [[To
 
 ## Overview
 
-There are a few usable map engines. Most of them use standard geographical CRS (Coordinate Reference System, or [Spatial Reference System](https://en.wikipedia.org/wiki/Spatial_reference_system)), by default. For the game maps it would require re-scaling and transforming all the game coordinates into earth coordinates or customizing the map CRS.
+There are a few usable map engines. Most of them use standard geographical CRS (Coordinate Reference System, or [Spatial Reference System](https://en.wikipedia.org/wiki/Spatial_reference_system)), by default. For the game maps it would require scaling all the game coordinates into earth coordinates or customizing the map CRS.
 
 ### Leaflet
 
