@@ -8,7 +8,7 @@ There are a few usable map engines. Most of them use standard geographical CRS (
 
 * https://github.com/Leaflet/Leaflet
 
-Leaflet uses old-faschioned tile size 256 by default, so set the layer's `tileSize` option to 512 first. Then set layer's `maxNativeZoom` to your tileset. Basically, if you're using `L.CRS.Simple`, then your default coordinate grid is always 512x512, because it's the actual map at zoom level 0. Then you can adjust crs to match the dimensions. Sadly you can't swap x and y.
+Leaflet uses an obsolete tile size 256 by default, so set the layer's `tileSize` option to 512 first. Then set layer's `maxNativeZoom` to your tileset. Basically, if you're using `L.CRS.Simple`, then your default coordinate grid is always 512x512, because it's the actual map at zoom level 0. Then you can adjust crs to match the dimensions. Sadly you can't swap x and y.
 
 ```js
 // w, h, x, y are map size and center
