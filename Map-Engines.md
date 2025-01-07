@@ -98,7 +98,6 @@ MarkerCluster plugin is pretty good. On changes it's faster to reload all marker
   map = new maptalks.Map('map', {
     center: center,
     maxZoom: maxZoom,
-    maxExtent: extent, // optional
     spatialReference : {
       projection : 'identity',
       fullExtent : { top: top, left: left, bottom: bottom, right: right }, // mandatory to hide 404 errors
