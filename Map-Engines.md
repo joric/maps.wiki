@@ -136,7 +136,7 @@ const layer = new PointLayer('points', [markers]).addTo(group);
 
 #### Maptalks Issues
 
-GroupGLLayer supposed to make common z-buffer for all layers but there's an issue with marker depth (still pending, see https://github.com/maptalks/maptalks.js/issues/2488).
+* GroupGLLayer supposed to make common z-buffer for all layers but there's an issue with marker depth: https://github.com/maptalks/maptalks.js/issues/2488
 
 ### Other
 
