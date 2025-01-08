@@ -25,6 +25,8 @@ The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/Wor
 * Virtual Texture export script: https://github.com/joric/stalker/blob/main/scripts/vt_simple.py
 * Tileset repository: https://github.com/joric/stalker2_tileset/
 
+There's a [bread texture](https://github.com/user-attachments/assets/380d0037-ca76-4cc4-b7d9-2bf2ebd133a2) in 4k, `Stalker2/Content/_Stalker_2/props/food/Textures/T_foo_bread_01_D.uasset` it's 12 megs in 1:6 DXT1, so it unpacks into 72 megabytes.
+
 ### Extras
 
 There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
