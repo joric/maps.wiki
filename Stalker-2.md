@@ -401,7 +401,7 @@ A simple script to export virtual textures: https://github.com/joric/stalker/blo
 
 There's bread virtual texture in 4k - `Stalker2/Content/_Stalker_2/props/food/Textures/T_foo_bread_01_D.uasset`, 12 Mb in DXT1, raw data is about 72 mb (1:6 compression), multiple mips, mip0 is 64 Mb (4096 * 4096 * 4) RGBA ([T_foo_bread_01_D.jpg](https://i.imgur.com/S7ufxxy.jpeg)).
 
-#### CFG Inheritance
+### CFG Inheritance
 
 1) refkey is similar to inheritance in oop. We can both override values from the parent and add new ones.
 2) refkey to a generator with an ItemGenerator field overwritten rather than appending that field from the parent.
