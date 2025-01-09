@@ -1,7 +1,7 @@
 The PDA tileset is from 1.0.3. Markers are from 1.1.3. There is no crowdsourcing, all scripts are in the [scripts](https://github.com/joric/stalker/tree/main/scripts) folder.
 
-* Maptalks version (WIP): https://joric.github.io/stalker/index1.html
-* Leaflet version: https://joric.github.io/stalker
+* Maptalks version (WIP): https://joric.github.io/stalker/
+* Leaflet version: https://joric.github.io/stalker/index1.html
 * Source: https://github.com/joric/stalker
 
 ## Resources
@@ -422,5 +422,4 @@ There's bread virtual texture in 4k - `Stalker2/Content/_Stalker_2/props/food/Te
 * https://github.com/joric/stalker2_tileset/wiki
 * https://github.com/joric/maps/wiki/Fallout-London/
 * https://joric.github.io/supraland/3d/
-* https://joric.github.io/stalker Live map
-* https://joric.github.io/stalker/index1.html Maptalks version (WIP) (1.0.1 supports image markers in GL)
+* https://joric.github.io/stalker/ Live map
