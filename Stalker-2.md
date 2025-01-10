@@ -71,6 +71,10 @@ To identify the markers, draw them all in the square CRS (about 812900 units wid
 
 The 812900 is the largest landscape allowed in UE5 (8129x8129, NOT 8192) with 100x scaling, see [UE5 Techincal Guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-technical-guide-in-unreal-engine).
 
+### OOB Markers
+
+Markers at the top left corner are partially because they are not filtered by level name and they have their own coordinate system. They should be filtered by WorldMap_WP (carefully, without losing important service markers). But markers at the top right are totally legit, there is a test site.
+
 ## Items
 
 There are a few markers in MarkerPrototypes.cfg and probably SpawnActorPrototypes but the vast majority is probably still in umap as blueprints.
