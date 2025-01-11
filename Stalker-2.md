@@ -4,6 +4,8 @@ The PDA tileset is from 1.0.3. Markers are from 1.1.3. There is no crowdsourcing
 * Leaflet version: https://joric.github.io/stalker/index1.html
 * Source: https://github.com/joric/stalker
 
+There's an ongoing marker depth issue in maptalks (still pending) : https://github.com/maptalks/maptalks.js/issues/2488
+
 ## Resources
 
 * Download [FModel](https://fmodel.app/), add undetected game, UE5_1 (you have to set the engine to 5.1, later versions are incompatible).
