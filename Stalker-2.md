@@ -328,7 +328,7 @@ Usually spawned as ESpawnType::Obj. Generally, there is a ton of `BP_NPC_*` clas
         },
 ```
 
-Has also has `SpawnedPrototypeSID = Sidorovich` field. He's overlapped with a lot of other markers. The location is precise though, the underground bunker path really goes there and makes an U-turn. If you teleport to his marker's location (`XTeleportTo 443589.238372 654426.936737 -3010.04712`) you'll land precisely on his head.
+It also has `SpawnedPrototypeSID = Sidorovich` field. It's overlapped with a lot of other markers. The location is precise though, the underground bunker path really goes there and makes an U-turn. If you teleport to his marker's location (`XTeleportTo 443589.238372 654426.936737 -3010.04712`) you'll land precisely on his head.
 
 ### Teleports
 
