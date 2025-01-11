@@ -84,8 +84,6 @@ If you look at `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` there's
 There are a few markers in MarkerPrototypes.cfg and probably SpawnActorPrototypes but the vast majority is probably still in umap as blueprints.
 It's just easier to use built in UE map layout rather than something else.
 
-I use cfg files in json format, see [scripts](https://github.com/joric/stalker/tree/main/scripts) directory. I just linked them all together in a 400Mb file to browse.
-
 ### Personal Items
 
 CA_lie_bed contextual action determines a usable bed, but not player's. There are no player's beds or chests coordinates in cfg files.
