@@ -381,6 +381,8 @@ Stashes use generators to generate random items. Some things are completely scri
 
 ## Misc
 
+* https://discord.gg/8qg377vE54 STALKER GAMMA
+
 ### Item Properties
 
 _items on the ground are split into ~80k cfg files, not all of them are items tho, but its still thousands or tens of thousands of individual cfgs that contain the loose items pakchunk0-Windows\Stalker2\Content\GameLite\GameData\SpawnActorPrototypes\WorldMap_WP_
