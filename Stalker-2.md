@@ -77,7 +77,7 @@ The 812900 is the largest landscape allowed in UE5 (8129x8129, NOT 8192) with 10
 
 Some markers appear out of bounds. Markers at the top left corner are partially because they are not filtered by level name and they have their own coordinate system. They should be filtered by WorldMap_WP (except some service markers). Markers at the top right are totally legit, there is a test site on the main map.
 
-If you look at `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` there's plenty of maps: `map_P_TeleportHouse_01`, `Skif_Home Underground_Base`, `StuffTestMap`, etc. Partially they are cutscene footage, partially test maps, some of them must be "interior cells" accessible with teleports.
+If you look at `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` there's plenty of maps: `map_P_TeleportHouse_01`, `Skif_Home Underground_Base`, `StuffTestMap`, etc. Partially they are cutscene footage, partially test maps, some of them must be "interior cells" accessible via triggers.
 
 ## Items
 
