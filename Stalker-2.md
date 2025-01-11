@@ -381,7 +381,7 @@ Stashes use generators to generate random items. Some things are completely scri
 
 ## Hints
 
-Taken from STALKER G.A.M.M.A discord (https://discord.gg/8qg377vE54) and other sources with added comments.
+Taken from STALKER G.A.M.M.A discord (https://discord.gg/8qg377vE54) and other sources, added comments.
 
 ### Item Properties
 
