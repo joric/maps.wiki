@@ -411,6 +411,8 @@ There's bread virtual texture in 4k - `Stalker2/Content/_Stalker_2/props/food/Te
 
 ### CFG Inheritance
 
+Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How to Override Sections of a Cfg)
+
 1) refkey is similar to inheritance in oop. We can both override values from the parent and add new ones.
 2) refkey to a generator with an ItemGenerator field overwritten rather than appending that field from the parent.
 3) refkey on structure with refkey works badly and leads to errors and crashes. While it worked inside the original files, it just crashes when you move it to other files. Experiments pointed to the problem in refkey inheritance.
