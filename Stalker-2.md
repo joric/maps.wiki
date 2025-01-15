@@ -380,7 +380,7 @@ Stashes use generators to generate random items. Some things are completely scri
 
 ### Hubs
 
-There are may be multiple hubs per location (e.g. Zalissya has a main building and a side building). Hub is basically a building that closes the doors on attack. Game map seem to deduplicate those hubs, use average coordinates and `CloseDoorRadius` for the hub radius (orange color).
+Hub is basically a building that closes the doors on attack. There are may be multiple hubs per location (e.g. Zalissya has a main building and a side building). Game map seem to deduplicate those hubs, use average coordinates and `CloseDoorRadius` for the hub radius (orange color).
 
 ## Misc
 
