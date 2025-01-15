@@ -378,6 +378,9 @@ Stashes use generators to generate random items. Some things are completely scri
       struct.end
 ```
 
+### Hubs
+
+There are multiple hubs per location. Hub is basically a building that closes the doors on attack. Game map seem to use average coordinates and `CloseDoorRadius` for the hub radius (orange color).
 
 ## Misc
 
