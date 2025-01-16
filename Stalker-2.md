@@ -382,6 +382,25 @@ Stashes use generators to generate random items. Some things are completely scri
 
 Hub is basically a building that closes the doors on attack. There are may be multiple hubs per location (e.g. Zalissya has a main building and a side building). Game map seem to deduplicate those hubs (same location hubs have the same `MarkerSID` but different `SID`), use average coordinates and `CloseDoorRadius` for the hub radius (orange color). They are actually "bases" on the game map but the corresponding markers have the `ESpawnType::Hub` type.
 
+## Quests
+
+Examples:
+
+* `E01_MQ01` is the 1st quest ("sid_journal_E01_MQ01_Name": "There and Back Again")
+* `E02_MQ01` is the 2nd quest ("sid_journal_E02_MQ01_Name": "A Tough Awakening")
+
+Paths are relative to `Stalker2/Content/GameLite/GameData` for clarity.
+The `OnGameLaunchScripts.cfg` seem to have all the quest sequence but commented out.
+
+* Game launches `Scripts\OnGameLaunch\OnGameLaunchScripts.cfg` that runs `OnGameLaunchScripts_E01_MQ01.cfg`.
+* `OnGameLaunchScripts_E01_MQ01.cfg` runs `rootgraph_E01_MQ01` which is listed in `QuestNodePrototypes\rootgraph.cfg`.
+* The output pin of `rootgraph_E01_MQ01` is `E01_MQ01_End` which is listed in `E01_MQ01.cfg`.
+* `E01_MQ01_End` runs `E01_MQ01_Finish` that has `JournalAction = EJournalAction::Finish`.
+* The output pin of `rootgraph_E02_MQ01` is `E02_MQ01_End` which is listed in `E02_MQ01.cfg`.
+
+We cannot pin quests to exact map locations. Mission is related to multiple items scattered across the map.
+The proper thing to do is to add quest references to items, akin to [[Fallout-London]].
+
 ## Misc
 
 Hints from STALKER G.A.M.M.A discord (https://discord.gg/8qg377vE54) and other sources, added comments.
