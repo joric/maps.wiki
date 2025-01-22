@@ -392,7 +392,7 @@ Examples:
 * `E02_MQ01` is the 2nd quest ("sid_journal_E02_MQ01_Name": "A Tough Awakening")
 
 Paths are relative to `Stalker2/Content/GameLite/GameData` for clarity.
-The `OnGameLaunchScripts.cfg` seem to have all the quest sequence but commented out.
+The `Scripts\OnGameLaunch\OnGameLaunchScripts.cfg` seem to have all the quest sequence but commented out.
 
 * Game launches `Scripts\OnGameLaunch\OnGameLaunchScripts.cfg` that runs `OnGameLaunchScripts_E01_MQ01.cfg`.
 * `OnGameLaunchScripts_E01_MQ01.cfg` runs `rootgraph_E01_MQ01` which is listed in `QuestNodePrototypes\rootgraph.cfg`.
