@@ -403,7 +403,31 @@ The `Scripts\OnGameLaunch\OnGameLaunchScripts.cfg` seem to have all the quest se
 We cannot pin quests to exact map locations. Mission is related to multiple items scattered across the map.
 The proper thing to do is to add quest references to items, akin to [[Fallout-London]].
 
-(TODO: investigate all about `EQ110_HermitPDA` and `EQ110_QSBIG_OtshelnikStash`, it's currently not on the map).
+The `EQ110_HermitPDA` is added to `06FA06464829ACE48D0D6CBBD1962021` backpack (that already has `EQ110_QSBIG_OtshelnikStash`) via quest connector `EQ110_P.cfg`:
+
+```js
+  "EQ110_P_ItemAdd_EQ110_HermitPDA": {
+      "SID": "EQ110_P_ItemAdd_EQ110_HermitPDA",
+      "NodePrototypeVersion": 1,
+      "QuestSID": "EQ110_P",
+      "NodeType": "EQuestNodeType::ItemAdd",
+      "Launchers": {
+        "[0]": {
+          "Excluding": "false",
+          "Connections": {
+            "[0]": {
+              "SID": "EQ110_P_Technical",
+              "Name": null
+            }
+          }
+        }
+      },
+      "TargetQuestGuid": "06FA06464829ACE48D0D6CBBD1962021",
+      "ItemSID": "EQ110_HermitPDA",
+      "ItemsCount": 1,
+      "AddToPlayerStash": "false"
+    },
+```
 
 ## Misc
 
