@@ -484,3 +484,4 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 * https://github.com/joric/maps/wiki/Fallout-London/
 * https://joric.github.io/supraland/3d/
 * https://joric.github.io/stalker/ Live map
+* https://www.nexusmods.com/stalker2heartofchornobyl/mods/1179 Stalker 2 Desolation Mod
