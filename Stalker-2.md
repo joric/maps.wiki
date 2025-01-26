@@ -175,22 +175,6 @@ Levels in grid cells can vary from L0 to L6 (there are just 4 L6 cells), but mos
 
 Teleporting to items: https://www.reddit.com/r/stalker/comments/1h16xl0/uetools_teleportation_coordinates_for_personal/
 
-```sh
-Zalissya:                     UETools_TeleportTo 404030.00, 546800.00, 650.00
-Slag Heap:                    UETools_TeleportTo 421200.00, 411620.00, 2150.00
-Wild Island:                  UETools_TeleportTo 488370.00, 517500.00, 380.00
-Cement Factory:               UETools_TeleportTo 492050.00, 372900.00, 2200.00
-Rookie Village:               UETools_TeleportTo 447000.00, 653350.00, -2700.00
-Icarus:                       UETools_TeleportTo 608150.00, 599650.00, 3180.00
-Shevchenko:                   UETools_TeleportTo 644090.00, 646230.00, 700.00
-Sultansk:                     UETools_TeleportTo 662880.00, 619000.00, 580.00
-Rostok:                       UETools_TeleportTo 317400.00, 415600.00, 350.00
-Chemical plant:               UETools_TeleportTo 307090.00, 515580.00, 750.00
-Malachite:                    UETools_TeleportTo 107550.00, 473500.00, 700.00
-Yaniv Station:                UETools_TeleportTo 214900.00, 270650.00, 950.00
-Enerhetyk Palace of Culture:  UETools_TeleportTo 231200.00, 159350.00, 1150.00
-```
-
 ### Scanners
 
 Scanners are about the same as personal items, there are no scanner locations in .cfg files, only in .umap. I export them with [build_custom_markers.py](https://github.com/joric/stalker/blob/main/scripts/build_custom_markers.py). Scanner classes found in maps are: `{'BP_TopazScanner_Overworld_C': 10, 'BP_TopazScanner_Prologue_C': 3, 'BP_TopazScanner_Broken_C': 2}`.
