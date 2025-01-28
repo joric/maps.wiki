@@ -3,11 +3,12 @@ The PDA tileset is from 1.0.3. Markers are from 1.1.3. There is no crowdsourcing
 * https://joric.github.io/stalker/ Maptalks OpenGL version (WIP)
 * https://github.com/joric/stalker/ Source code
 
-Maptalks issues:
+## Maptalks Issues
 
 * https://github.com/maptalks/maptalks.js/issues/2486 Altitude option
 * https://github.com/maptalks/maptalks.js/issues/2488 Markers depth
 * https://github.com/maptalks/maptalks.js/issues/2493 Vertical lines
+* https://github.com/maptalks/maptalks.js/issues/2495 Blurry popups
 
 ## Resources
 
