@@ -69,19 +69,7 @@ If you look at `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` there's
 ## Items
 
 There are a lot of markers in MarkerPrototypes, SpawnActorPrototypes and other cfg files but quite a few items are still in umap as blueprints.
-It's just easier to place an item on the UE map rather than in cfg files.
-
-### Weapons
-
-Use file search (Packages - Search) to find files by name. Most object properties are in the GameLite/GameData directory.
-
-* Item descriptions use `*Prototypes.cfg`, akin to YAML but nested, parse it line by line ([scripts](https://github.com/joric/stalker/tree/main/scripts)).
-* Base weapon descriptions are in `Content/GameLite/GameData/ItemPrototypes/WeaponPrototypes.cfg`.
-* Weapon shooting patterns use ordinary JSON files, search for ShootingPatterns. Shotgun uses 8 bullet patterns (apparently randomly selected, see [shotgun_pattern.html](https://gist.github.com/joric/c07e9c27dd7ab8067fdd908498eea8b9)).
-* There is csv about weapon properties `Exports\Stalker2\Content\GameLite\GameData\xls\WeaponPrototypes.csv`
-* Also a csv about faction relations: `Exports\Stalker2\Content\GameLite\GameData\Relations.csv`
-* Caliber upgrade, see ChangeCaliber045Effect in UpgradePrototypes.cfg
-* Weapon models are mostly in nanite format, there are no highres LODs.
+It's just easier to place an item on the UE map rather than in cfg files. All personal items are there in blueprints.
 
 ### Personal Items
 
@@ -362,6 +350,18 @@ Stashes use generators to generate random items. Some things are completely scri
 ### Hubs
 
 Hub is basically a building that closes the doors on attack. There are may be multiple hubs per location (e.g. Zalissya has a main building and a side building). Game map seem to deduplicate those hubs (same location hubs have the same `MarkerSID` but different `SID`), use average coordinates and `CloseDoorRadius` for the hub radius (orange color). They are actually "bases" on the game map but the corresponding markers have the `ESpawnType::Hub` type.
+
+### Weapons
+
+Use file search (Packages - Search) to find files by name. Most object properties are in the GameLite/GameData directory.
+
+* Item descriptions use `*Prototypes.cfg`, akin to YAML but nested, parse it line by line ([scripts](https://github.com/joric/stalker/tree/main/scripts)).
+* Base weapon descriptions are in `Content/GameLite/GameData/ItemPrototypes/WeaponPrototypes.cfg`.
+* Weapon shooting patterns use ordinary JSON files, search for ShootingPatterns. Shotgun uses 8 bullet patterns (apparently randomly selected, see [shotgun_pattern.html](https://gist.github.com/joric/c07e9c27dd7ab8067fdd908498eea8b9)).
+* There is csv about weapon properties `Exports\Stalker2\Content\GameLite\GameData\xls\WeaponPrototypes.csv`
+* Also a csv about faction relations: `Exports\Stalker2\Content\GameLite\GameData\Relations.csv`
+* Caliber upgrade, see ChangeCaliber045Effect in UpgradePrototypes.cfg
+* Weapon models are mostly in nanite format, there are no highres LODs.
 
 ## Quests
 
