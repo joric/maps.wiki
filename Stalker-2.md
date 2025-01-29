@@ -370,11 +370,12 @@ Examples:
 * `E01_MQ01` is the 1st quest ("sid_journal_E01_MQ01_Name": "There and Back Again")
 * `E02_MQ01` is the 2nd quest ("sid_journal_E02_MQ01_Name": "A Tough Awakening")
 
-Paths are relative to `Stalker2/Content/GameLite/GameData` for clarity.
-The `Scripts\OnGameLaunch\OnGameLaunchScripts.cfg` seem to have all the quest sequence but commented out.
+Further paths are relative to `Stalker2/Content/GameLite/GameData`.
 
-* Game launches `Scripts\OnGameLaunch\OnGameLaunchScripts.cfg` that runs `OnGameLaunchScripts_E01_MQ01.cfg`.
-* `OnGameLaunchScripts_E01_MQ01.cfg` runs `rootgraph_E01_MQ01` which is listed in `QuestNodePrototypes\rootgraph.cfg`.
+The `Scripts/OnGameLaunch/OnGameLaunchScripts.cfg` file seem to have all the quest sequence but commented out.
+
+* Game launches `Scripts/OnGameLaunch/OnGameLaunchScripts.cfg` that runs `OnGameLaunchScripts_E01_MQ01.cfg`.
+* `OnGameLaunchScripts_E01_MQ01.cfg` runs `rootgraph_E01_MQ01` which is listed in `QuestNodePrototypes/rootgraph.cfg`.
 * The output pin of `rootgraph_E01_MQ01` is `E01_MQ01_End` which is listed in `E01_MQ01.cfg`.
 * `E01_MQ01_End` runs `E01_MQ01_Finish` that has `JournalAction = EJournalAction::Finish`.
 * The output pin of `rootgraph_E02_MQ01` is `E02_MQ01_End` which is listed in `E02_MQ01.cfg`.
