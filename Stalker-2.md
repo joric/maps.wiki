@@ -34,18 +34,6 @@ There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
 
 "LD" in T_WorldMap_LDScheme.uasset possibly means "Low Detail". Or "Longer Days". Or "Last Day". Not sure.
 
-## Weapon
-
-Use file search (Packages - Search) to find files by name. Most object properties are in the GameLite/GameData directory.
-
-* Item descriptions use `*Prototypes.cfg`, akin to YAML but nested, parse it line by line ([scripts](https://github.com/joric/stalker/tree/main/scripts)).
-* Base weapon descriptions are in `Content/GameLite/GameData/ItemPrototypes/WeaponPrototypes.cfg`.
-* Weapon shooting patterns use ordinary JSON files, search for ShootingPatterns. Shotgun uses 8 bullet patterns (apparently randomly selected, see [shotgun_pattern.html](https://gist.github.com/joric/c07e9c27dd7ab8067fdd908498eea8b9)).
-* There is csv about weapon properties `Exports\Stalker2\Content\GameLite\GameData\xls\WeaponPrototypes.csv`
-* Also a csv about faction relations: `Exports\Stalker2\Content\GameLite\GameData\Relations.csv`
-* Caliber upgrade, see ChangeCaliber045Effect in UpgradePrototypes.cfg
-* Weapon models are mostly in nanite format, there are no highres LODs.
-
 ## Regions
 
 The region markers are in `/Stalker2/Content/GameLite/GameData/MarkerPrototypes.cfg`.
@@ -59,6 +47,8 @@ Geometry size is 8192x8192, it's virtually impossible to edit 100k+ units large 
 To calculate polygon centroid (NOT the average of polygon bounds) to place a label, leaflet polygons have `.getCenter()`, but the polygon has to be added to the map (I had to add/remove it on loading). To calculate if point is in polygon you can use either mouse events (which are not always usable), or the [Leaflet.PointInPolygon](https://github.com/hayeswise/Leaflet.PointInPolygon) plugin (for leaflet).
 
 ## Markers
+
+* The base export script is here: https://github.com/joric/stalker/blob/main/scripts/build_markers.py
 
 Stalker 2 uses UE5 blueprints with a proprietary plugin that stores all the metainfo in .cfg files. You don't have to read .umap, most of the data is in the .cfg files that are in the `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` folder.
 
@@ -81,13 +71,23 @@ If you look at `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` there's
 There are a few markers in MarkerPrototypes.cfg and probably SpawnActorPrototypes but the vast majority is probably still in umap as blueprints.
 It's just easier to use built in UE map layout rather than something else.
 
+### Weapons
+
+Use file search (Packages - Search) to find files by name. Most object properties are in the GameLite/GameData directory.
+
+* Item descriptions use `*Prototypes.cfg`, akin to YAML but nested, parse it line by line ([scripts](https://github.com/joric/stalker/tree/main/scripts)).
+* Base weapon descriptions are in `Content/GameLite/GameData/ItemPrototypes/WeaponPrototypes.cfg`.
+* Weapon shooting patterns use ordinary JSON files, search for ShootingPatterns. Shotgun uses 8 bullet patterns (apparently randomly selected, see [shotgun_pattern.html](https://gist.github.com/joric/c07e9c27dd7ab8067fdd908498eea8b9)).
+* There is csv about weapon properties `Exports\Stalker2\Content\GameLite\GameData\xls\WeaponPrototypes.csv`
+* Also a csv about faction relations: `Exports\Stalker2\Content\GameLite\GameData\Relations.csv`
+* Caliber upgrade, see ChangeCaliber045Effect in UpgradePrototypes.cfg
+* Weapon models are mostly in nanite format, there are no highres LODs.
+
 ### Personal Items
 
 CA_lie_bed contextual action determines a usable bed, but not player's. There are no player's beds or chests coordinates in cfg files.
 All those items are blueprint classes in .umap files, namely `BP_Bed_OnBed_C` and `BP_PlayerStash_C`.
 There are no references from .cfg files besides "PlayerStash" in `ItemContainerPrototypes.cfg` and multiple "AddToPlayerStash" flags.
-
-* Personal items export script: https://github.com/joric/stalker/blob/main/scripts/build_custom_markers.py
 
 E.g. `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP/_Generated_/MainGrid_L0_X6Y38_DL0`:
 
