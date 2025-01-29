@@ -3,13 +3,6 @@ The PDA tileset is from 1.0.3. Markers are from 1.1.3. There is no crowdsourcing
 * https://joric.github.io/stalker/ Maptalks OpenGL version (WIP)
 * https://github.com/joric/stalker/ Source code
 
-## Maptalks Issues
-
-* https://github.com/maptalks/maptalks.js/issues/2486 Altitude option
-* https://github.com/maptalks/maptalks.js/issues/2488 Markers depth
-* https://github.com/maptalks/maptalks.js/issues/2493 Vertical lines
-* https://github.com/maptalks/maptalks.js/issues/2495 Blurry popups
-
 ## Resources
 
 * Download [FModel](https://fmodel.app/), add undetected game, UE5_1 (you have to set the engine to 5.1, later versions are incompatible).
@@ -456,6 +449,13 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 5) Items with [0], [1], etc. these [0] or [] are not indexes but map keys or variable names. I mean that you can give them clear names and work with them as with fields, getting the possibility to inherit them. Inheritance via refkey of structures that have [0] or [] leads to errors, so it's better to use clear words.
 6) The ItemGenerator field will be overwritten, not expanded, with either method. The best way I have found is to extend the generator in the original file by adding your generator as a subgenerator. This is the best way to easily resolve mod conflicts afterward. 2 mods that overwrite the same generator, each in their own file, is bad. It's hard to resolve the conflict because it's hard to figure out who added what and who should be referencing who.
 7) if you add a subgenerator with a non-existing sid to a generator, it will just be ignored! No crash. This means that we can add all the subgenerators we need to the original file in one mod, and add implementations of these generators in other mods, and in an optional order. And it will work! And it's better if different modders have their own calls in the generators, rather than trying to override the same file.
+
+## Maptalks Issues
+
+* https://github.com/maptalks/maptalks.js/issues/2486 Altitude option
+* https://github.com/maptalks/maptalks.js/issues/2488 Markers depth
+* https://github.com/maptalks/maptalks.js/issues/2493 Vertical lines
+* https://github.com/maptalks/maptalks.js/issues/2495 Blurry popups
 
 ## References
 
