@@ -69,7 +69,7 @@ If you look at `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` there's
 ## Items
 
 There are a lot of markers in MarkerPrototypes, SpawnActorPrototypes and other cfg files but quite a few items are still in umap as blueprints.
-It's just easier to use built in UE map layout rather than something else.
+It's just easier to place an item on the UE map rather than in cfg files.
 
 ### Weapons
 
