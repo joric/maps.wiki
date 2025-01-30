@@ -363,6 +363,11 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 * Caliber upgrade, see ChangeCaliber045Effect in UpgradePrototypes.cfg
 * Weapon models are mostly in nanite format, there are no hires LODs.
 
+### Doors
+
+Similar to personal items, all doors are in umap files, namely `BP_DoorView_C` and `BP_Stalker2Door_C` classes (the latter is rare).
+They have `bIsLocked` flag. Could not figure out door uids just yet. Console commands are "XUnlockDoor DoorUID" or "XOpenDoor DoorUID".
+
 ## Quests
 
 Examples:
