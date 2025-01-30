@@ -462,7 +462,7 @@ Download and install UETools first: https://www.nexusmods.com/stalker2heartofcho
 
 I bind C to noclip in `Game.ini`. it's `AutoExecuteConsoleCommand_01=UETools_BindToggle C "XSetNoClipGSC true 1000" "XSetNoClipGSC false"`.
 
-To run `E07_MQ01` quest use `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
+When stuck in `E07_MQ01` quest use `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
 
 ## Maptalks Issues
 
