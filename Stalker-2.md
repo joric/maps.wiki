@@ -366,7 +366,10 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 ### Doors
 
 Similar to personal items, all doors are in umap files, namely `BP_DoorView_C` and `BP_Stalker2Door_C` classes (the latter is rare).
-They have `bIsLocked` flag. Could not figure out door uids just yet. Console commands are "XUnlockDoor DoorUID" or "XOpenDoor DoorUID".
+They have `bIsLocked` flag. Console commands are "XUnlockDoor DoorUID" or "XOpenDoor DoorUID".
+
+One of the doors opens with `North Checkpoint Key` (`sid_questItemprototypes_E02_MQ03_RihterNorthKey_name`).
+It's `BP_DoorView_C_UAID_D8BBC11C280D10D201_1504827848` in `Props_L0_X-2Y16_DL0`.
 
 ## Quests
 
