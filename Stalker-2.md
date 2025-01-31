@@ -375,6 +375,43 @@ It appears to be `BP_DoorView_C_UAID_18C04D7E659CAACD01_1306808572` in `Props_L0
 
 TODO: there's an interesting list of commands: https://gig-life.ru/4628-stalker-2-console-commands.html Namely, `SQ81_SendSignal_5_11_SQ81_BP_DoorView_garage2.UnlockDoorReceiver`, etc. Also something with quests.
 
+Sometimes there are two senders, e.g.
+
+```js
+  {
+    "Type": "SignalSenderComponent",
+    "Name": "OpenDoorSender",
+    "Outer": "BP_DoorView_C_UAID_D8BBC11C280D10D201_1504827848",
+    "Class": "UScriptClass'SignalSenderComponent'",
+    "Template": {
+      "ObjectName": "SignalSenderComponent'Default__BP_DoorView_C:OpenDoorSender'",
+      "ObjectPath": "/Game/GameLite/Blueprints/Interactable/Doors/BP_DoorView.46"
+    },
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "Guid": "2DD8D92C-4CC98D6B-AA4601A5-E563BFAA"
+    }
+  },
+```
+and
+
+```js
+  {
+    "Type": "SignalSenderComponent",
+    "Name": "UnlockDoorSender",
+    "Outer": "BP_DoorView_C_UAID_D8BBC11C280D10D201_1504827848",
+    "Class": "UScriptClass'SignalSenderComponent'",
+    "Template": {
+      "ObjectName": "SignalSenderComponent'Default__BP_DoorView_C:UnlockDoorSender'",
+      "ObjectPath": "/Game/GameLite/Blueprints/Interactable/Doors/BP_DoorView.48"
+    },
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "Guid": "951CA516-4B53DE48-D7431884-11A0F499"
+    }
+  },
+```
+
 
 ## Quests
 
