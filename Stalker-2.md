@@ -373,6 +373,12 @@ It appears to be `BP_DoorView_C_UAID_D8BBC11C280D10D201_1504827848` in `Props_L0
 * Keypad door to armory opens with code 8506. You get the code from `sid_notes_E11_MQ04_Protocol78_Instruction_body`.
 It appears to be `BP_DoorView_C_UAID_18C04D7E659CAACD01_1306808572` in `Props_L0_X-16Y17_DL0`.
 
+TODO: there's an interesting list of commands: https://gig-life.ru/4628-stalker-2-console-commands.html Namely, `SQ81_SendSignal_5_11_SQ81_BP_DoorView_garage2.UnlockDoorReceiver`, etc. Also something with quests.
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
+
 ## Quests
 
 Examples:
