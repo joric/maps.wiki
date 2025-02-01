@@ -80,6 +80,37 @@ You can speed up the scanning by looking items up in `WorldMap_WP.json` and only
 
 Umap files contain important items such as `BP_DoorView`, `BP_CodeLock`, and `BP_Cardlock`. You need those to complete the map.
 
+I use Blueprint Guid as sid for Blueprint items. E.g.
+
+```js
+  {
+    "Type": "BP_DoorView_C",
+    "Name": "BP_DoorView_C_UAID_00D861D9738DACC701_1632770753",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'/Game/GameLite/Blueprints/Interactable/Doors/BP_DoorView.BP_DoorView_C'",
+    "Template": {
+      "ObjectName": "BP_DoorView_C'Default__BP_DoorView_C'",
+      "ObjectPath": "/Game/GameLite/Blueprints/Interactable/Doors/BP_DoorView.4"
+    },
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "Guid": "989D3D6F-4331FA42-A247E2B8-52033976",
+```
+
+Will be exported as:
+
+```js
+     "properties": {
+        "sid": "989D3D6F4331FA42A247E2B852033976",
+        "outer": "BP_DoorView_C_UAID_00D861D9738DACC701_1632770753",
+        "type": "ESpawnType::CustomMarker",
+        "name": "EMarkerType::Door",
+        "cell": "Terrain_L0_X0Y4_DL0"
+      }
+```
+
+
+
 ### Personal Items
 
 CA_lie_bed contextual action determines a usable bed, but not player's. There are no player's beds or chests coordinates in cfg files.
