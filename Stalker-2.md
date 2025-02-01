@@ -414,6 +414,25 @@ and
 
 A good keypad door to investigate is `BP_DoorView_C_UAID_00D861D9738DACC701_1632770753` in `Terrain_L0_X0Y4_DL0`. The key code is `1268`. Teleport to door with `XTeleportTo 422465.97 656694.56 874.8045`.
 
+The only associated sender is this. It's not referenced in cfg files or in umap. Probably something scripted in an unknown source.
+
+```js
+  {
+    "Type": "SignalSenderComponent",
+    "Name": "UnlockDoorSender",
+    "Outer": "BP_DoorView_C_UAID_00D861D9738DACC701_1632770753",
+    "Class": "UScriptClass'SignalSenderComponent'",
+    "Template": {
+      "ObjectName": "SignalSenderComponent'Default__BP_DoorView_C:UnlockDoorSender'",
+      "ObjectPath": "/Game/GameLite/Blueprints/Interactable/Doors/BP_DoorView.48"
+    },
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "Guid": "B2EB9E96-48C160B0-7A4FA3B4-7B3F705F"
+    }
+  },
+```
+
 ## Quests
 
 Examples:
