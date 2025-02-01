@@ -440,7 +440,8 @@ It appears to be `BP_DoorView_C_UAID_18C04D7E659CAACD01_1306808572` in `Props_L0
 
 Note sometimes there are two signal senders that use the same guid, do don't deduplicate there.
 
-Quests (in CFG files) usually use UnlockDoorReceiver guid as a reference to a door (via "SignalReceiverGuid" property). E.g.
+Quests (in CFG files) usually use UnlockDoorReceiver guid as a reference to a door (via "SignalReceiverGuid" property).
+This is a quest section that opens the door with `North Checkpoint Key`. If you check string table it refers to `E02_MQ03_RihterNorthKey`.
 
 ```js
     "E02_MQ03_C05_SendSignal_KPP_NorthExit_Unlock": {
@@ -453,8 +454,7 @@ Quests (in CFG files) usually use UnlockDoorReceiver guid as a reference to a do
     },
 ```
 
-This is the door that opens with `North Checkpoint Key` (`sid_questItemprototypes_E02_MQ03_RihterNorthKey_name`).
-It is `BP_DoorView_C_UAID_D8BBC11C280D10D201_1504827848` in `Props_L0_X-2Y16_DL0`.
+The unlock guid `C151CEF94F982C95F2292FA661D3CC18` is directly linked to `BP_DoorView_C_UAID_D8BBC11C280D10D201_1504827848` in `Props_L0_X-2Y16_DL0`.
 
 ## Quests
 
