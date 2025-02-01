@@ -380,7 +380,7 @@ They have `bIsLocked` flag.
 
 Console commands are "XUnlockDoor DoorUID" or "XOpenDoor DoorUID". Those commands may be an obsolete, most of Stalker 1 commands simply don't work for Stalker 2. I couldn't make those commands work neigher for door guid not for signal receivers guids.
 
-Stalker 2 doors are controlled through signals there are tons of actors besides doors such as: OpenDoorReceiver, CloseDoorReceiver, LockDoorReceiver, UnlockDoorReceiver, PeekDoorReceiver, ForceOpenDoorReceiver, ReceiverOn (for bunker doors), etc. Each of those entities have its own guid. Quest usually use UnlockDoorReceiver guid.
+Stalker 2 doors are controlled through signals there are tons of actors besides doors such as: OpenDoorReceiver, CloseDoorReceiver, LockDoorReceiver, UnlockDoorReceiver, PeekDoorReceiver, ForceOpenDoorReceiver, ReceiverOn (for bunker doors), etc. Each of those entities have its own guid.
 
 * One of the doors opens with `North Checkpoint Key` (`sid_questItemprototypes_E02_MQ03_RihterNorthKey_name`).
 It appears to be `BP_DoorView_C_UAID_D8BBC11C280D10D201_1504827848` in `Props_L0_X-2Y16_DL0`.
@@ -393,7 +393,7 @@ A good keypad door to investigate is `BP_DoorView_C_UAID_00D861D9738DACC701_1632
 
 There are two classes BP_Cardlock and BP_CodeLock that are kind of interchangable, I guess the latter was added later as it sometimes uses Cardlock UAID naming. It's pretty easy, you just search for "CodeComponent" and there's a field `"CorrectCode": "1268"` or whatever. Namely, `MainGrid_L0_X2Y39_DL0.json`.
 
-E.g this door:
+I use Blueprint guid as sid (without dashes). E.g this door:
 
 ```js
   {
@@ -441,6 +441,8 @@ The unlock guid is picked from here:
   },
 
 ```
+
+Quests (in CFG files) usually use UnlockDoorReceiver guid as a reference to a door (via "SignalReceiverGuid" property).
 
 ## Quests
 
