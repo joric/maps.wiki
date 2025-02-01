@@ -435,7 +435,7 @@ The unlock guid is picked from here:
 
 There are two classes BP_Cardlock and BP_CodeLock that are kind of interchangable, I guess the latter was added later as it sometimes uses Cardlock UAID naming. They send unlock signals to doors using the door unlock guid.
 
-It's pretty easy, you just search for "CodeComponent" and there's a field `"CorrectCode": "1268"` or whatever. Namely, `MainGrid_L0_X2Y39_DL0.json`.
+To find the keycode you just search for "CodeComponent" and there's a field `"CorrectCode": "1268"` or whatever. E.g. see `MainGrid_L0_X2Y39_DL0.json`.
 
 A good keypad door to investigate is `BP_DoorView_C_UAID_00D861D9738DACC701_1632770753` in `Terrain_L0_X0Y4_DL0`. The key code is `1268`. Teleport to door with `XTeleportTo 422465.97 656694.56 874.8045`.
 
