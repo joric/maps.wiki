@@ -455,8 +455,7 @@ This is a quest section that opens the door with `North Checkpoint Key`. If you 
 ```
 
 The unlock guid `C151CEF94F982C95F2292FA661D3CC18` is directly linked to `BP_DoorView_C_UAID_D8BBC11C280D10D201_1504827848` in `Props_L0_X-2Y16_DL0`.
-
-If you trace this quest section (E02_MQ03_C05_SendSignal_KPP_NorthExit_Unlock) back to parent quest you will get how the keys work.
+Trace this quest section (E02_MQ03_C05_SendSignal_KPP_NorthExit_Unlock) back to parent quest to figure out how the keys work.
 
 ## Quests
 
