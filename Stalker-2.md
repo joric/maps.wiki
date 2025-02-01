@@ -433,9 +433,11 @@ The unlock guid is picked from here:
 
 ### Keypads
 
-A good keypad door to investigate is `BP_DoorView_C_UAID_00D861D9738DACC701_1632770753` in `Terrain_L0_X0Y4_DL0`. The key code is `1268`. Teleport to door with `XTeleportTo 422465.97 656694.56 874.8045`.
+There are two classes BP_Cardlock and BP_CodeLock that are kind of interchangable, I guess the latter was added later as it sometimes uses Cardlock UAID naming. They send unlock signals to doors using the door unlock guid.
 
-There are two classes BP_Cardlock and BP_CodeLock that are kind of interchangable, I guess the latter was added later as it sometimes uses Cardlock UAID naming. It's pretty easy, you just search for "CodeComponent" and there's a field `"CorrectCode": "1268"` or whatever. Namely, `MainGrid_L0_X2Y39_DL0.json`.
+It's pretty easy, you just search for "CodeComponent" and there's a field `"CorrectCode": "1268"` or whatever. Namely, `MainGrid_L0_X2Y39_DL0.json`.
+
+A good keypad door to investigate is `BP_DoorView_C_UAID_00D861D9738DACC701_1632770753` in `Terrain_L0_X0Y4_DL0`. The key code is `1268`. Teleport to door with `XTeleportTo 422465.97 656694.56 874.8045`.
 
 Keypad door to armory opens with code 8506. You get the code from `sid_notes_E11_MQ04_Protocol78_Instruction_body`.
 It appears to be `BP_DoorView_C_UAID_18C04D7E659CAACD01_1306808572` in `Props_L0_X-16Y17_DL0`. The unlock receiver there is `6BEF6BCA447D12A3111C5FBD18434A24` it appears in `Props_L0_X-16Y17_DL0.json` as `6BEF6BCA-447D12A3-111C5FBD-18434A24`.
