@@ -465,7 +465,7 @@ Trace this quest section (E02_MQ03_C05_SendSignal_KPP_NorthExit_Unlock) back to 
 
 ### Interactive Objects
 
-There are more interactive objects, such as BP_Lever, BP_Padlock, BP_Button, BP_Latch, BP_Valve. They use similar mechanics with signals and receivers.
+There are more interactive objects, such as BP_Lever, BP_Padlock, BP_Button, BP_Latch, BP_Valve. They use mechanics similar to keypads.
 
 ## Quests
 
