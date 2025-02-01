@@ -450,7 +450,6 @@ Quests (in CFG files) usually use UnlockDoorReceiver guid as a reference to a do
 
 There is a quest section that opens the door with `North Checkpoint Key`. If you check string table it refers to `E02_MQ03_RihterNorthKey`.
 The unlock guid `C151CEF94F982C95F2292FA661D3CC18` is directly linked to `BP_DoorView_C_UAID_D8BBC11C280D10D201_1504827848` in `Props_L0_X-2Y16_DL0`.
-Trace this section back to parent quest to figure out how the keys work.
 
 ```js
     "E02_MQ03_C05_SendSignal_KPP_NorthExit_Unlock": {
@@ -462,6 +461,8 @@ Trace this section back to parent quest to figure out how the keys work.
       "SignalReceiverGuid": "C151CEF94F982C95F2292FA661D3CC18"
     },
 ```
+
+You can trace this section back to parent quest to figure out how the keys work.
 
 ### Interactive Objects
 
