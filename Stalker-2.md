@@ -415,6 +415,7 @@ and
 A good keypad door to investigate is `BP_DoorView_C_UAID_00D861D9738DACC701_1632770753` in `Terrain_L0_X0Y4_DL0`. The key code is `1268`. Teleport to door with `XTeleportTo 422465.97 656694.56 874.8045`. Direct link to map: https://joric.github.io/stalker/#BP_DoorView_C_UAID_00D861D9738DACC701_1632770753
 
 The only associated sender is this. It's not referenced in cfg files or in umap. Probably something scripted in an unknown source.
+It must be somehow connected to the door keypad class.
 
 ```js
   {
