@@ -431,7 +431,7 @@ The unlock guid is picked from here:
 
 ```
 
-### Keycodes
+### Keypads
 
 There are two classes BP_Cardlock and BP_CodeLock that are kind of interchangable, I guess the latter was added later as it sometimes uses Cardlock UAID naming. They send unlock signals to doors using the door unlock guid.
 
