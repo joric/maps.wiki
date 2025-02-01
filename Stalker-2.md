@@ -447,6 +447,7 @@ Note sometimes there are two signal senders that use the same guid, do don't ded
 ### Keys
 
 Quests (in CFG files) usually use UnlockDoorReceiver guid as a reference to a door (via "SignalReceiverGuid" property).
+
 This is a quest section that opens the door with `North Checkpoint Key`. If you check string table it refers to `E02_MQ03_RihterNorthKey`.
 
 ```js
