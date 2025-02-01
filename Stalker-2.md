@@ -79,7 +79,7 @@ So we have two sources of items:
 You can speed up the scanning by looking items up in `WorldMap_WP.json` and only read individual cells. You still would have to export all of them, there's no way around it if you don't use scripting. There is about 70 Gb of data and it takes about a hour. 
 
 Umap files contain important items such as `BP_DoorView`, `BP_CodeLock`, and `BP_Cardlock`. You need those to complete the map.
-I use Blueprint Guid as sid for Blueprint items (without dashes).
+I use Blueprint Guid as sid for Blueprint items (without dashes) if Guid exists, otherwise it falls back to Blueprint UAID.
 
 ### Personal Items
 
