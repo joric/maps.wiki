@@ -389,7 +389,7 @@ It appears to be `BP_DoorView_C_UAID_18C04D7E659CAACD01_1306808572` in `Props_L0
 
 Note sometimes there are two signal senders that use the same guid, do don't deduplicate there.
 
-A good keypad door to investigate is `BP_DoorView_C_UAID_00D861D9738DACC701_1632770753` in `Terrain_L0_X0Y4_DL0`. The key code is `1268`. Teleport to door with `XTeleportTo 422465.97 656694.56 874.8045`. Direct link to map: [here](https://joric.github.io/stalker/#BP_DoorView_C_UAID_00D861D9738DACC701_1632770753).
+A good keypad door to investigate is `BP_DoorView_C_UAID_00D861D9738DACC701_1632770753` in `Terrain_L0_X0Y4_DL0`. The key code is `1268`. Teleport to door with `XTeleportTo 422465.97 656694.56 874.8045`.
 
 There are two classes BP_Cardlock and BP_CodeLock that are kind of interchangable, I guess the latter was added later as it sometimes uses Cardlock UAID naming. It's pretty easy, you just search for "CodeComponent" and there's a field `"CorrectCode": "1268"` or whatever. Namely, `MainGrid_L0_X2Y39_DL0.json`.
 
