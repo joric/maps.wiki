@@ -461,7 +461,7 @@ There is a quest section that opens the door with `North Checkpoint Key`. If you
     },
 ```
 
-You can trace this section back to parent quest to figure out how the keys work.
+You can trace this section back to parent quest to figure out how the keys work. Looks like the door opens the moment you pick up the key.
 
 ### Interactive Objects
 
