@@ -373,66 +373,11 @@ It appears to be `BP_DoorView_C_UAID_D8BBC11C280D10D201_1504827848` in `Props_L0
 * Keypad door to armory opens with code 8506. You get the code from `sid_notes_E11_MQ04_Protocol78_Instruction_body`.
 It appears to be `BP_DoorView_C_UAID_18C04D7E659CAACD01_1306808572` in `Props_L0_X-16Y17_DL0`. The unlock receiver there is `6BEF6BCA447D12A3111C5FBD18434A24` it appears in `Props_L0_X-16Y17_DL0.json` as `6BEF6BCA-447D12A3-111C5FBD-18434A24`.
 
-TODO: there's an interesting list of commands: https://gig-life.ru/4628-stalker-2-console-commands.html Namely, `SQ81_SendSignal_5_11_SQ81_BP_DoorView_garage2.UnlockDoorReceiver`, etc. Also something with quests.
+TODO: there's an interesting list of commands: https://gig-life.ru/4628-stalker-2-console-commands.html Namely, `SQ81_SendSignal_5_11_SQ81_BP_DoorView_garage2.UnlockDoorReceiver`, etc. Also something with quests. Note sometimes there are two senders that use the same guid, do don't deduplicate there.
 
-Sometimes there are two senders, e.g.
+A good keypad door to investigate is `BP_DoorView_C_UAID_00D861D9738DACC701_1632770753` in `Terrain_L0_X0Y4_DL0`. The key code is `1268`. Teleport to door with `XTeleportTo 422465.97 656694.56 874.8045`. Direct link to map: [here](https://joric.github.io/stalker/#BP_DoorView_C_UAID_00D861D9738DACC701_1632770753).
 
-```js
-  {
-    "Type": "SignalSenderComponent",
-    "Name": "OpenDoorSender",
-    "Outer": "BP_DoorView_C_UAID_D8BBC11C280D10D201_1504827848",
-    "Class": "UScriptClass'SignalSenderComponent'",
-    "Template": {
-      "ObjectName": "SignalSenderComponent'Default__BP_DoorView_C:OpenDoorSender'",
-      "ObjectPath": "/Game/GameLite/Blueprints/Interactable/Doors/BP_DoorView.46"
-    },
-    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      "Guid": "2DD8D92C-4CC98D6B-AA4601A5-E563BFAA"
-    }
-  },
-```
-and
-
-```js
-  {
-    "Type": "SignalSenderComponent",
-    "Name": "UnlockDoorSender",
-    "Outer": "BP_DoorView_C_UAID_D8BBC11C280D10D201_1504827848",
-    "Class": "UScriptClass'SignalSenderComponent'",
-    "Template": {
-      "ObjectName": "SignalSenderComponent'Default__BP_DoorView_C:UnlockDoorSender'",
-      "ObjectPath": "/Game/GameLite/Blueprints/Interactable/Doors/BP_DoorView.48"
-    },
-    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      "Guid": "951CA516-4B53DE48-D7431884-11A0F499"
-    }
-  },
-```
-
-A good keypad door to investigate is `BP_DoorView_C_UAID_00D861D9738DACC701_1632770753` in `Terrain_L0_X0Y4_DL0`. The key code is `1268`. Teleport to door with `XTeleportTo 422465.97 656694.56 874.8045`. Direct link to map: https://joric.github.io/stalker/#BP_DoorView_C_UAID_00D861D9738DACC701_1632770753
-
-The only associated sender is this. It's not referenced in cfg files or in umap. Probably something scripted in an unknown source.
-It must be somehow connected to the door keypad class.
-
-```js
-  {
-    "Type": "SignalSenderComponent",
-    "Name": "UnlockDoorSender",
-    "Outer": "BP_DoorView_C_UAID_00D861D9738DACC701_1632770753",
-    "Class": "UScriptClass'SignalSenderComponent'",
-    "Template": {
-      "ObjectName": "SignalSenderComponent'Default__BP_DoorView_C:UnlockDoorSender'",
-      "ObjectPath": "/Game/GameLite/Blueprints/Interactable/Doors/BP_DoorView.48"
-    },
-    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      "Guid": "B2EB9E96-48C160B0-7A4FA3B4-7B3F705F"
-    }
-  },
-```
+There are two classes BP_Cardlock and BP_CodeLock that are kind of interchangable, I guess the latter was added later as it sometimes uses Cardlock UAID naming. It's pretty easy, you just search for "CodeComponent" and there's a field `"CorrectCode": "1268"` or whatever.
 
 ## Quests
 
