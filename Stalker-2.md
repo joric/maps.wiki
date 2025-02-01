@@ -377,7 +377,18 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 Similar to personal items, all doors are in umap files, namely `BP_DoorView_C` and `BP_Stalker2Door_C` classes (the latter is rare).
 They have `bIsLocked` flag. Console commands are "XUnlockDoor DoorUID" or "XOpenDoor DoorUID".
 
-Frankly i don't know what is door UID in `XOpenDoor UID`, `XOpenDoor` may be an obsolete command, most of stalker commands simply don't work for stalker 2. Stalker 2 doors are controlled through signals there are tons of actors besides doors such as signal sender, signal receiver and whatnot.
+Frankly i don't know what is door UID in `XOpenDoor UID`, `XOpenDoor` may be an obsolete command, most of stalker commands simply don't work for stalker 2. Stalker 2 doors are controlled through signals there are tons of actors besides doors such as:
+
+* OpenDoorReceiver
+* CloseDoorReceiver
+* LockDoorReceiver
+* UnlockDoorReceiver
+* PeekDoorReceiver
+* ForceOpenDoorReceiver
+
+...
+
+Each of those entities have its own guid. Quest usually use the UnlockDoorReceiver.
 
 * One of the doors opens with `North Checkpoint Key` (`sid_questItemprototypes_E02_MQ03_RihterNorthKey_name`).
 It appears to be `BP_DoorView_C_UAID_D8BBC11C280D10D201_1504827848` in `Props_L0_X-2Y16_DL0`.
