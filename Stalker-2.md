@@ -382,15 +382,6 @@ Console commands are "XUnlockDoor DoorUID" or "XOpenDoor DoorUID". Those command
 
 Stalker 2 doors are controlled through signals there are tons of actors besides doors such as: OpenDoorReceiver, CloseDoorReceiver, LockDoorReceiver, UnlockDoorReceiver, PeekDoorReceiver, ForceOpenDoorReceiver, ReceiverOn (for bunker doors), etc. Each of those entities have its own guid.
 
-* Keypad door to armory opens with code 8506. You get the code from `sid_notes_E11_MQ04_Protocol78_Instruction_body`.
-It appears to be `BP_DoorView_C_UAID_18C04D7E659CAACD01_1306808572` in `Props_L0_X-16Y17_DL0`. The unlock receiver there is `6BEF6BCA447D12A3111C5FBD18434A24` it appears in `Props_L0_X-16Y17_DL0.json` as `6BEF6BCA-447D12A3-111C5FBD-18434A24`.
-
-Note sometimes there are two signal senders that use the same guid, do don't deduplicate there.
-
-A good keypad door to investigate is `BP_DoorView_C_UAID_00D861D9738DACC701_1632770753` in `Terrain_L0_X0Y4_DL0`. The key code is `1268`. Teleport to door with `XTeleportTo 422465.97 656694.56 874.8045`.
-
-There are two classes BP_Cardlock and BP_CodeLock that are kind of interchangable, I guess the latter was added later as it sometimes uses Cardlock UAID naming. It's pretty easy, you just search for "CodeComponent" and there's a field `"CorrectCode": "1268"` or whatever. Namely, `MainGrid_L0_X2Y39_DL0.json`.
-
 I use Blueprint guid as sid (without dashes). E.g this door:
 
 ```js
@@ -439,6 +430,15 @@ The unlock guid is picked from here:
   },
 
 ```
+
+A good keypad door to investigate is `BP_DoorView_C_UAID_00D861D9738DACC701_1632770753` in `Terrain_L0_X0Y4_DL0`. The key code is `1268`. Teleport to door with `XTeleportTo 422465.97 656694.56 874.8045`.
+
+There are two classes BP_Cardlock and BP_CodeLock that are kind of interchangable, I guess the latter was added later as it sometimes uses Cardlock UAID naming. It's pretty easy, you just search for "CodeComponent" and there's a field `"CorrectCode": "1268"` or whatever. Namely, `MainGrid_L0_X2Y39_DL0.json`.
+
+Keypad door to armory opens with code 8506. You get the code from `sid_notes_E11_MQ04_Protocol78_Instruction_body`.
+It appears to be `BP_DoorView_C_UAID_18C04D7E659CAACD01_1306808572` in `Props_L0_X-16Y17_DL0`. The unlock receiver there is `6BEF6BCA447D12A3111C5FBD18434A24` it appears in `Props_L0_X-16Y17_DL0.json` as `6BEF6BCA-447D12A3-111C5FBD-18434A24`.
+
+Note sometimes there are two signal senders that use the same guid, do don't deduplicate there.
 
 Quests (in CFG files) usually use UnlockDoorReceiver guid as a reference to a door (via "SignalReceiverGuid" property). E.g.
 
