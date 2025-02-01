@@ -373,7 +373,7 @@ It appears to be `BP_DoorView_C_UAID_D8BBC11C280D10D201_1504827848` in `Props_L0
 * Keypad door to armory opens with code 8506. You get the code from `sid_notes_E11_MQ04_Protocol78_Instruction_body`.
 It appears to be `BP_DoorView_C_UAID_18C04D7E659CAACD01_1306808572` in `Props_L0_X-16Y17_DL0`. The unlock receiver there is `6BEF6BCA447D12A3111C5FBD18434A24` it appears in `Props_L0_X-16Y17_DL0.json` as `6BEF6BCA-447D12A3-111C5FBD-18434A24`.
 
-TODO: there's an interesting list of commands: https://gig-life.ru/4628-stalker-2-console-commands.html Namely, `SQ81_SendSignal_5_11_SQ81_BP_DoorView_garage2.UnlockDoorReceiver`, etc. Also something with quests. Note sometimes there are two senders that use the same guid, do don't deduplicate there.
+Note sometimes there are two signal senders that use the same guid, do don't deduplicate there.
 
 A good keypad door to investigate is `BP_DoorView_C_UAID_00D861D9738DACC701_1632770753` in `Terrain_L0_X0Y4_DL0`. The key code is `1268`. Teleport to door with `XTeleportTo 422465.97 656694.56 874.8045`. Direct link to map: [here](https://joric.github.io/stalker/#BP_DoorView_C_UAID_00D861D9738DACC701_1632770753).
 
