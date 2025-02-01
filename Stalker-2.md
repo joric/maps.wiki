@@ -382,8 +382,6 @@ Console commands are "XUnlockDoor DoorUID" or "XOpenDoor DoorUID". Those command
 
 Stalker 2 doors are controlled through signals there are tons of actors besides doors such as: OpenDoorReceiver, CloseDoorReceiver, LockDoorReceiver, UnlockDoorReceiver, PeekDoorReceiver, ForceOpenDoorReceiver, ReceiverOn (for bunker doors), etc. Each of those entities have its own guid.
 
-* One of the doors opens with `North Checkpoint Key` (`sid_questItemprototypes_E02_MQ03_RihterNorthKey_name`).
-It appears to be `BP_DoorView_C_UAID_D8BBC11C280D10D201_1504827848` in `Props_L0_X-2Y16_DL0`.
 * Keypad door to armory opens with code 8506. You get the code from `sid_notes_E11_MQ04_Protocol78_Instruction_body`.
 It appears to be `BP_DoorView_C_UAID_18C04D7E659CAACD01_1306808572` in `Props_L0_X-16Y17_DL0`. The unlock receiver there is `6BEF6BCA447D12A3111C5FBD18434A24` it appears in `Props_L0_X-16Y17_DL0.json` as `6BEF6BCA-447D12A3-111C5FBD-18434A24`.
 
@@ -442,7 +440,21 @@ The unlock guid is picked from here:
 
 ```
 
-Quests (in CFG files) usually use UnlockDoorReceiver guid as a reference to a door (via "SignalReceiverGuid" property).
+Quests (in CFG files) usually use UnlockDoorReceiver guid as a reference to a door (via "SignalReceiverGuid" property). E.g.
+
+```js
+    "E02_MQ03_C05_SendSignal_KPP_NorthExit_Unlock": {
+      "SID": "E02_MQ03_C05_SendSignal_KPP_NorthExit_Unlock",
+      "NodePrototypeVersion": 2,
+      "QuestSID": "E02_MQ03_C05",
+      "NodeType": "EQuestNodeType::SendSignal",
+      "Launchers": null,
+      "SignalReceiverGuid": "C151CEF94F982C95F2292FA661D3CC18"
+    },
+```
+
+This is the door that opens with `North Checkpoint Key` (`sid_questItemprototypes_E02_MQ03_RihterNorthKey_name`).
+It is `BP_DoorView_C_UAID_D8BBC11C280D10D201_1504827848` in `Props_L0_X-2Y16_DL0`.
 
 ## Quests
 
