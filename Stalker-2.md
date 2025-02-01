@@ -79,37 +79,7 @@ So we have two sources of items:
 You can speed up the scanning by looking items up in `WorldMap_WP.json` and only read individual cells. You still would have to export all of them, there's no way around it if you don't use scripting. There is about 70 Gb of data and it takes about a hour. 
 
 Umap files contain important items such as `BP_DoorView`, `BP_CodeLock`, and `BP_Cardlock`. You need those to complete the map.
-
-I use Blueprint Guid as sid for Blueprint items. E.g.
-
-```js
-  {
-    "Type": "BP_DoorView_C",
-    "Name": "BP_DoorView_C_UAID_00D861D9738DACC701_1632770753",
-    "Outer": "PersistentLevel",
-    "Class": "BlueprintGeneratedClass'/Game/GameLite/Blueprints/Interactable/Doors/BP_DoorView.BP_DoorView_C'",
-    "Template": {
-      "ObjectName": "BP_DoorView_C'Default__BP_DoorView_C'",
-      "ObjectPath": "/Game/GameLite/Blueprints/Interactable/Doors/BP_DoorView.4"
-    },
-    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      "Guid": "989D3D6F-4331FA42-A247E2B8-52033976",
-```
-
-Will be exported as:
-
-```js
-     "properties": {
-        "sid": "989D3D6F4331FA42A247E2B852033976",
-        "outer": "BP_DoorView_C_UAID_00D861D9738DACC701_1632770753",
-        "type": "ESpawnType::CustomMarker",
-        "name": "EMarkerType::Door",
-        "cell": "Terrain_L0_X0Y4_DL0"
-      }
-```
-
-
+I use Blueprint Guid as sid for Blueprint items (without dashes).
 
 ### Personal Items
 
@@ -422,6 +392,55 @@ Note sometimes there are two signal senders that use the same guid, do don't ded
 A good keypad door to investigate is `BP_DoorView_C_UAID_00D861D9738DACC701_1632770753` in `Terrain_L0_X0Y4_DL0`. The key code is `1268`. Teleport to door with `XTeleportTo 422465.97 656694.56 874.8045`. Direct link to map: [here](https://joric.github.io/stalker/#BP_DoorView_C_UAID_00D861D9738DACC701_1632770753).
 
 There are two classes BP_Cardlock and BP_CodeLock that are kind of interchangable, I guess the latter was added later as it sometimes uses Cardlock UAID naming. It's pretty easy, you just search for "CodeComponent" and there's a field `"CorrectCode": "1268"` or whatever. Namely, `MainGrid_L0_X2Y39_DL0.json`.
+
+E.g this door:
+
+```js
+  {
+    "Type": "BP_DoorView_C",
+    "Name": "BP_DoorView_C_UAID_00D861D9738DACC701_1632770753",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'/Game/GameLite/Blueprints/Interactable/Doors/BP_DoorView.BP_DoorView_C'",
+    "Template": {
+      "ObjectName": "BP_DoorView_C'Default__BP_DoorView_C'",
+      "ObjectPath": "/Game/GameLite/Blueprints/Interactable/Doors/BP_DoorView.4"
+    },
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "Guid": "989D3D6F-4331FA42-A247E2B8-52033976",
+
+```
+
+Will be exported as:
+
+```js
+      "properties": {
+        "sid": "989D3D6F4331FA42A247E2B852033976",
+        "outer": "BP_DoorView_C_UAID_00D861D9738DACC701_1632770753",
+        "type": "ESpawnType::CustomMarker",
+        "name": "EMarkerType::Door",
+        "cell": "Terrain_L0_X0Y4_DL0",
+        "locked": true,
+        "unlock": "F9D31E94422EE7118FE314A925B14526"
+      }
+```
+
+The unlock guid is picked from here:
+
+```js
+  {
+    "Type": "SignalReceiverComponent",
+    "Name": "UnlockDoorReceiver",
+    "Outer": "BP_DoorView_C_UAID_00D861D9738DACC701_1632770753",
+    // ...
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      // ...
+      "Guid": "F9D31E94-422EE711-8FE314A9-25B14526"
+    }
+  },
+
+```
 
 ## Quests
 
