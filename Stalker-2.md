@@ -433,7 +433,7 @@ The unlock guid is picked from here:
 
 ```
 
-There are more door types, namely:
+There are more door types, namely (this is a list of prefixes, class naming may vary):
 
 ```python
     'BP_InteractableDoor': 'EMarkerType::Door',
