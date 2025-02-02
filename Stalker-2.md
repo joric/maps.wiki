@@ -1,4 +1,4 @@
-The PDA tileset is from 1.0.3. Markers are from 1.1.3. There is no crowdsourcing, all export scripts are in the [scripts](https://github.com/joric/stalker/tree/main/scripts) folder.
+The PDA tileset is from 1.0.3. Markers are from 1.1.4. There is no crowdsourcing, all export scripts are in the [scripts](https://github.com/joric/stalker/tree/main/scripts) folder.
 
 * https://joric.github.io/stalker/ Maptalks OpenGL version (WIP)
 * https://github.com/joric/stalker/ Source code
