@@ -444,7 +444,7 @@ There are more door types, namely:
     'BP_Stalker2PhysicsDoor': 'EMarkerType::Door',
     'BP_gen_security_door_': 'EMarkerType::Door',
     'BP_TrainDoor': 'EMarkerType::Door',
-    'BP_DynamicObject_2states_final': 'EMarkerType::Door', # cargo door at BP_CodeLock_C_UAID_00D861D9738D06F901_1800936926
+    'BP_DynamicObject_2states_final': 'EMarkerType::Door', # see BP_CodeLock_C_UAID_00D861D9738D06F901_1800936926
 ```
 
 ### Keypads
