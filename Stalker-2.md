@@ -433,6 +433,20 @@ The unlock guid is picked from here:
 
 ```
 
+There are more door types, namely:
+
+```python
+    'BP_InteractableDoor': 'EMarkerType::Door',
+    'BP_BunkerDoor': 'EMarkerType::Door',
+    'BP_TrainDoor': 'EMarkerType::Door',
+    'BP_Stalker2Padlock': 'EMarkerType::PadLock',
+    'BP_Stalker2Door': 'EMarkerType::Door',
+    'BP_Stalker2PhysicsDoor': 'EMarkerType::Door',
+    'BP_gen_security_door_': 'EMarkerType::Door',
+    'BP_TrainDoor': 'EMarkerType::Door',
+    'BP_DynamicObject_2states_final': 'EMarkerType::Door', # cargo door at BP_CodeLock_C_UAID_00D861D9738D06F901_1800936926
+```
+
 ### Keypads
 
 There are two classes BP_Cardlock and BP_CodeLock that are kind of interchangable, I guess the latter was added later as it sometimes uses Cardlock UAID naming. They send unlock signals to doors using the door unlock guid.
