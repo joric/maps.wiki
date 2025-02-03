@@ -452,7 +452,7 @@ There are more door types, namely (this is a list of prefixes, class naming may 
     'BP_DynamicObject_2states_final': 'EMarkerType::Door', # see BP_CodeLock_C_UAID_00D861D9738D06F901_1800936926
 ```
 
-### Keypads
+#### Keypads
 
 There are two classes BP_Cardlock and BP_CodeLock that are kind of interchangable, I guess the latter was added later as it sometimes uses Cardlock UAID naming. They send unlock signals to doors using the door unlock guid.
 
@@ -465,7 +465,7 @@ It appears to be `BP_DoorView_C_UAID_18C04D7E659CAACD01_1306808572` in `Props_L0
 
 Note sometimes there are two signal senders that use the same guid, do don't deduplicate there.
 
-### Keys
+#### Keys
 
 Quests (in CFG files) usually use UnlockDoorReceiver guid as a reference to a door (via "SignalReceiverGuid" property).
 
@@ -484,7 +484,7 @@ There is a quest section that opens the door with `North Checkpoint Key`. If you
 
 You can trace this section back to parent quest to figure out how the keys work. Looks like the door opens the moment you pick up the key.
 
-### Interactive Objects
+#### Interactive Objects
 
 There are more interactive objects, such as BP_Lever, BP_Padlock, BP_Button, BP_Latch, BP_Valve. They use mechanics similar to keypads.
 
