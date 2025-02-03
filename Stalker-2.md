@@ -84,7 +84,88 @@ You can speed up the scanning by looking items up in `WorldMap_WP.json` and only
 Umap files contain important items such as `BP_DoorView`, `BP_CodeLock`, and `BP_Cardlock`. You need those to complete the map.
 I use Blueprint Guid as sid for Blueprint items (without dashes) if Guid exists, otherwise it falls back to Blueprint UAID.
 
-### Personal Items
+### CFG Items
+
+#### NPCs
+
+Usually spawned as ESpawnType::Obj. Generally, there is a ton of `BP_NPC_*` classes in `WorldMap_WP.json` but their references to .cfg files are yet to find. Sidorovich seem to linked via `// BP_NPC_Sidorovich` comment in `50D530D64ECEC8C5C8499C95EA5BA59B.cfg`, there's a single reference to a blueprint in WorldMap.uasset.
+
+```json
+        {
+          "Key": "BP_NPC_Sidorovich_3217c273e24247d6",
+          "Value": "NavigationDataChunks_L0_X7Y48_DL0"
+        },
+```
+
+It also has `SpawnedPrototypeSID = Sidorovich` field. It's overlapped with a lot of other markers. The location is precise though, the underground bunker path really goes there and makes an U-turn. If you teleport to his marker's location (`XTeleportTo 443589.238372 654426.936737 -3010.04712`) you'll land precisely on his head.
+
+### Teleports
+
+There are blueprint classes `BP_Teleport_Portal_Bubble_C` (in .umap) that work as teleports.
+The teleports have EndPoint property, that is the target (uses relative coordinates): 
+
+```js
+  {
+    "Type": "BP_Teleport_Portal_Bubble_C",
+    "Name": "BP_Teleport_Portal_Bubble_C_UAID_30D042F7BCC8A5F901_1359435754",
+    // ...
+      "EndPoint": {
+        "Translation": {
+          "X": -5273.8975,
+          "Y": -5.0,
+          "Z": 312.0
+        }
+      },
+```
+
+There are also `BP_TeleportPlaceholder_C` classes, but they don't seem to have any representation in the world tiles. There are references to teleport placeholders, e.g. `B29F394A4F431CD6BD7FB7A1D6CBC683` refers to `BP_TeleportPointPlaceholder_C_UAID_2CF05D9D9CF6A6E501_1235471597`, but the exact 
+mechanics is yet unclear.
+
+The teleport target `BP_Teleport_Portal_Bubble_C_UAID_30D042F7BCC8A5F901_1538757755` (near the elevator, `927C1F97416A55D00195298B60BBE3B1`) seems off,
+it should be on the roof above the pillow anomaly (`1E5622954B9C4C06EBAE87882B1EAA92`). Currently there are no placeholders or other markers nearby. Maybe the target translation is relative to something else. Rotation does not fix it.
+
+### Stashes
+
+Stashes use generators to generate random items. Some things are completely scripted, e.g. the stash on top of the water tower (with SID `7E0BEBD44F766B65C019A1AF34907893`) does not have a generator, it's is filled in `QuestNodePrototypes\SQ01.cfg`:
+
+```cfg
+   Conditions : struct.begin
+      [0] : struct.begin
+         [0] : struct.begin
+            ConditionType = EQuestConditionType::ItemInContainer
+            ConditionComparance = EConditionComparance::Equal
+            TargetItemContainer = 7E0BEBD44F766B65C019A1AF34907893
+            ItemPrototypeSID : struct.begin
+               VariableType = EGlobalVariableType::String
+               VariableValue = RU_X4Scope_1
+            struct.end
+            ItemsCount : struct.begin
+               VariableType = EGlobalVariableType::Int
+               VariableValue = 0
+            struct.end
+         struct.end
+      struct.end
+```
+
+### Hubs
+
+Hub is basically a building that closes the doors on attack. There are may be multiple hubs per location (e.g. Zalissya has a main building and a side building). Game map seem to deduplicate those hubs (same location hubs have the same `MarkerSID` but different `SID`), use average coordinates and `CloseDoorRadius` for the hub radius (orange color). They are actually "bases" on the game map but the corresponding markers have the `ESpawnType::Hub` type.
+
+### Weapons
+
+Use file search (Packages - Search) to find files by name. Most object properties are in the GameLite/GameData directory.
+
+* Item descriptions use `*Prototypes.cfg`, akin to YAML but nested, parse it line by line ([scripts](https://github.com/joric/stalker/tree/main/scripts)).
+* Base weapon descriptions are in `Content/GameLite/GameData/ItemPrototypes/WeaponPrototypes.cfg`.
+* Weapon shooting patterns use ordinary JSON files, search for ShootingPatterns. Shotgun uses 8 bullet patterns (apparently randomly selected, see [shotgun_pattern.html](https://gist.github.com/joric/c07e9c27dd7ab8067fdd908498eea8b9)).
+* There is csv about weapon properties `Exports\Stalker2\Content\GameLite\GameData\xls\WeaponPrototypes.csv`
+* Also a csv about faction relations: `Exports\Stalker2\Content\GameLite\GameData\Relations.csv`
+* Caliber upgrade, see ChangeCaliber045Effect in UpgradePrototypes.cfg
+* Weapon models are mostly in nanite format, there are no hires LODs.
+
+### Blueprint Items
+
+#### Personal Items
 
 CA_lie_bed contextual action determines a usable bed, but not player's. There are no player's beds or chests coordinates in cfg files.
 All those items are blueprint classes in .umap files, namely `BP_Bed_OnBed_C` and `BP_PlayerStash_C`.
@@ -170,7 +251,7 @@ Levels in grid cells can vary from L0 to L6 (there are just 4 L6 cells), but mos
 
 Teleporting to items: https://www.reddit.com/r/stalker/comments/1h16xl0/uetools_teleportation_coordinates_for_personal/
 
-### Scanners
+#### Scanners
 
 Scanners are about the same as personal items, there are no scanner locations in .cfg files, only in .umap. Scanner classes found in maps are: `{'BP_TopazScanner_Overworld_C': 10, 'BP_TopazScanner_Prologue_C': 3, 'BP_TopazScanner_Broken_C': 2}`.
 
@@ -232,7 +313,7 @@ Looks like grid offsets are off by one, probably grid dimensions are wrong (it's
 The nearby scanner in cell MainGrid_L0_X-8Y8 is calculated correctly with cell size 128 though.
 Either the cell size is different or the grids may be shifted relative to each other.
 
-### Triggers
+#### Triggers
 
 Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. This seems important:
 
@@ -299,82 +380,6 @@ It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes
     },
 ```
 
-### NPCs
-
-Usually spawned as ESpawnType::Obj. Generally, there is a ton of `BP_NPC_*` classes in `WorldMap_WP.json` but their references to .cfg files are yet to find. Sidorovich seem to linked via `// BP_NPC_Sidorovich` comment in `50D530D64ECEC8C5C8499C95EA5BA59B.cfg`, there's a single reference to a blueprint in WorldMap.uasset.
-
-```json
-        {
-          "Key": "BP_NPC_Sidorovich_3217c273e24247d6",
-          "Value": "NavigationDataChunks_L0_X7Y48_DL0"
-        },
-```
-
-It also has `SpawnedPrototypeSID = Sidorovich` field. It's overlapped with a lot of other markers. The location is precise though, the underground bunker path really goes there and makes an U-turn. If you teleport to his marker's location (`XTeleportTo 443589.238372 654426.936737 -3010.04712`) you'll land precisely on his head.
-
-### Teleports
-
-There are blueprint classes `BP_Teleport_Portal_Bubble_C` (in .umap) that work as teleports.
-The teleports have EndPoint property, that is the target (uses relative coordinates): 
-
-```js
-  {
-    "Type": "BP_Teleport_Portal_Bubble_C",
-    "Name": "BP_Teleport_Portal_Bubble_C_UAID_30D042F7BCC8A5F901_1359435754",
-    // ...
-      "EndPoint": {
-        "Translation": {
-          "X": -5273.8975,
-          "Y": -5.0,
-          "Z": 312.0
-        }
-      },
-```
-
-There are also `BP_TeleportPlaceholder_C` classes, but they don't seem to have any representation in the world tiles. There are references to teleport placeholders, e.g. `B29F394A4F431CD6BD7FB7A1D6CBC683` refers to `BP_TeleportPointPlaceholder_C_UAID_2CF05D9D9CF6A6E501_1235471597`, but the exact 
-mechanics is yet unclear.
-
-The teleport target `BP_Teleport_Portal_Bubble_C_UAID_30D042F7BCC8A5F901_1538757755` (near the elevator, `927C1F97416A55D00195298B60BBE3B1`) seems off,
-it should be on the roof above the pillow anomaly (`1E5622954B9C4C06EBAE87882B1EAA92`). Currently there are no placeholders or other markers nearby. Maybe the target translation is relative to something else. Rotation does not fix it.
-
-### Stashes
-
-Stashes use generators to generate random items. Some things are completely scripted, e.g. the stash on top of the water tower (with SID `7E0BEBD44F766B65C019A1AF34907893`) does not have a generator, it's is filled in `QuestNodePrototypes\SQ01.cfg`:
-
-```cfg
-   Conditions : struct.begin
-      [0] : struct.begin
-         [0] : struct.begin
-            ConditionType = EQuestConditionType::ItemInContainer
-            ConditionComparance = EConditionComparance::Equal
-            TargetItemContainer = 7E0BEBD44F766B65C019A1AF34907893
-            ItemPrototypeSID : struct.begin
-               VariableType = EGlobalVariableType::String
-               VariableValue = RU_X4Scope_1
-            struct.end
-            ItemsCount : struct.begin
-               VariableType = EGlobalVariableType::Int
-               VariableValue = 0
-            struct.end
-         struct.end
-      struct.end
-```
-
-### Hubs
-
-Hub is basically a building that closes the doors on attack. There are may be multiple hubs per location (e.g. Zalissya has a main building and a side building). Game map seem to deduplicate those hubs (same location hubs have the same `MarkerSID` but different `SID`), use average coordinates and `CloseDoorRadius` for the hub radius (orange color). They are actually "bases" on the game map but the corresponding markers have the `ESpawnType::Hub` type.
-
-### Weapons
-
-Use file search (Packages - Search) to find files by name. Most object properties are in the GameLite/GameData directory.
-
-* Item descriptions use `*Prototypes.cfg`, akin to YAML but nested, parse it line by line ([scripts](https://github.com/joric/stalker/tree/main/scripts)).
-* Base weapon descriptions are in `Content/GameLite/GameData/ItemPrototypes/WeaponPrototypes.cfg`.
-* Weapon shooting patterns use ordinary JSON files, search for ShootingPatterns. Shotgun uses 8 bullet patterns (apparently randomly selected, see [shotgun_pattern.html](https://gist.github.com/joric/c07e9c27dd7ab8067fdd908498eea8b9)).
-* There is csv about weapon properties `Exports\Stalker2\Content\GameLite\GameData\xls\WeaponPrototypes.csv`
-* Also a csv about faction relations: `Exports\Stalker2\Content\GameLite\GameData\Relations.csv`
-* Caliber upgrade, see ChangeCaliber045Effect in UpgradePrototypes.cfg
-* Weapon models are mostly in nanite format, there are no hires LODs.
 
 ### Doors
 
