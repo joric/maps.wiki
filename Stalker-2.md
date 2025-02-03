@@ -83,7 +83,7 @@ You can speed up the scanning by looking items up in `WorldMap_WP.json` and only
 Umap files contain important items such as `BP_DoorView`, `BP_CodeLock`, and `BP_Cardlock`. You need those to complete the map.
 I use Blueprint Guid as sid for Blueprint items (without dashes) if Guid exists, otherwise it falls back to Blueprint UAID.
 
-You can find cell name by BP UAID in `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP.json`.
+You can find cell name by Blueprint UAID in `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP.json`.
 
 ### Personal Items
 
