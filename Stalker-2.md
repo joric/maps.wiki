@@ -584,6 +584,10 @@ I bind C to noclip in `Game.ini`. it's `AutoExecuteConsoleCommand_01=UETools_Bin
 
 When stuck in `E07_MQ01` quest use `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
 
+## TODO
+
+* Figure out how `BP_Safe_Big_C_UAID_E89C257C530B840102_1462079556` gets filled with loot. No references found so far.
+
 ## Maptalks Issues
 
 * https://github.com/maptalks/maptalks.js/issues/2486 Altitude option
