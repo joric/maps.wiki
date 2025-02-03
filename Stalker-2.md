@@ -72,7 +72,7 @@ If you look at `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` there's
 
 There are a lot of markers in MarkerPrototypes, SpawnActorPrototypes and other cfg files but quite a few items are still in umap as blueprints.
 
-So we have two sources of items:
+Consequently, there are two sources of items:
 
 1. CFG files (custom GSC plugin). It'a pretty straightforward, you just scan all of them and collect coordinates. You can extract them in bulk as raw data, there is about 300 megs of CFG files.
 
