@@ -99,32 +99,7 @@ Usually spawned as ESpawnType::Obj. Generally, there is a ton of `BP_NPC_*` clas
 
 It also has `SpawnedPrototypeSID = Sidorovich` field. It's overlapped with a lot of other markers. The location is precise though, the underground bunker path really goes there and makes an U-turn. If you teleport to his marker's location (`XTeleportTo 443589.238372 654426.936737 -3010.04712`) you'll land precisely on his head.
 
-### Teleports
-
-There are blueprint classes `BP_Teleport_Portal_Bubble_C` (in .umap) that work as teleports.
-The teleports have EndPoint property, that is the target (uses relative coordinates): 
-
-```js
-  {
-    "Type": "BP_Teleport_Portal_Bubble_C",
-    "Name": "BP_Teleport_Portal_Bubble_C_UAID_30D042F7BCC8A5F901_1359435754",
-    // ...
-      "EndPoint": {
-        "Translation": {
-          "X": -5273.8975,
-          "Y": -5.0,
-          "Z": 312.0
-        }
-      },
-```
-
-There are also `BP_TeleportPlaceholder_C` classes, but they don't seem to have any representation in the world tiles. There are references to teleport placeholders, e.g. `B29F394A4F431CD6BD7FB7A1D6CBC683` refers to `BP_TeleportPointPlaceholder_C_UAID_2CF05D9D9CF6A6E501_1235471597`, but the exact 
-mechanics is yet unclear.
-
-The teleport target `BP_Teleport_Portal_Bubble_C_UAID_30D042F7BCC8A5F901_1538757755` (near the elevator, `927C1F97416A55D00195298B60BBE3B1`) seems off,
-it should be on the roof above the pillow anomaly (`1E5622954B9C4C06EBAE87882B1EAA92`). Currently there are no placeholders or other markers nearby. Maybe the target translation is relative to something else. Rotation does not fix it.
-
-### Stashes
+#### Stashes
 
 Stashes use generators to generate random items. Some things are completely scripted, e.g. the stash on top of the water tower (with SID `7E0BEBD44F766B65C019A1AF34907893`) does not have a generator, it's is filled in `QuestNodePrototypes\SQ01.cfg`:
 
@@ -147,11 +122,11 @@ Stashes use generators to generate random items. Some things are completely scri
       struct.end
 ```
 
-### Hubs
+#### Hubs
 
 Hub is basically a building that closes the doors on attack. There are may be multiple hubs per location (e.g. Zalissya has a main building and a side building). Game map seem to deduplicate those hubs (same location hubs have the same `MarkerSID` but different `SID`), use average coordinates and `CloseDoorRadius` for the hub radius (orange color). They are actually "bases" on the game map but the corresponding markers have the `ESpawnType::Hub` type.
 
-### Weapons
+#### Weapons
 
 Use file search (Packages - Search) to find files by name. Most object properties are in the GameLite/GameData directory.
 
@@ -380,8 +355,32 @@ It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes
     },
 ```
 
+#### Teleports
 
-### Doors
+There are blueprint classes `BP_Teleport_Portal_Bubble_C` (in .umap) that work as teleports.
+The teleports have EndPoint property, that is the target (uses relative coordinates): 
+
+```js
+  {
+    "Type": "BP_Teleport_Portal_Bubble_C",
+    "Name": "BP_Teleport_Portal_Bubble_C_UAID_30D042F7BCC8A5F901_1359435754",
+    // ...
+      "EndPoint": {
+        "Translation": {
+          "X": -5273.8975,
+          "Y": -5.0,
+          "Z": 312.0
+        }
+      },
+```
+
+There are also `BP_TeleportPlaceholder_C` classes, but they don't seem to have any representation in the world tiles. There are references to teleport placeholders, e.g. `B29F394A4F431CD6BD7FB7A1D6CBC683` refers to `BP_TeleportPointPlaceholder_C_UAID_2CF05D9D9CF6A6E501_1235471597`, but the exact 
+mechanics is yet unclear.
+
+The teleport target `BP_Teleport_Portal_Bubble_C_UAID_30D042F7BCC8A5F901_1538757755` (near the elevator, `927C1F97416A55D00195298B60BBE3B1`) seems off,
+it should be on the roof above the pillow anomaly (`1E5622954B9C4C06EBAE87882B1EAA92`). Currently there are no placeholders or other markers nearby. Maybe the target translation is relative to something else. Rotation does not fix it.
+
+#### Doors
 
 Similar to personal items, all doors are in umap files, namely `BP_DoorView_C` and `BP_Stalker2Door_C` classes (the latter is rare).
 They have `bIsLocked` flag. 
