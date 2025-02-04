@@ -50,7 +50,7 @@ Every region is different color. It's not very web friendly because it needs pix
 
 ## Markers
 
-Stalker 2 uses UE5 blueprints with a proprietary plugin that stores all the metainfo in .cfg files. You don't have to read .umap, most of the data is in the .cfg files that are in the `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` folder.
+Stalker 2 uses UE5 blueprints with a proprietary plugin that stores all the metainfo in .cfg files. Most of the marker data is in the .cfg files that are in the `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` folder.
 
 * The base export script is here: https://github.com/joric/stalker/blob/main/scripts/build_markers.py
 
