@@ -587,7 +587,7 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 
 Download and install UETools first: https://www.nexusmods.com/stalker2heartofchornobyl/mods/64
 
-* Bind C to noclip, `Game.ini`:`AutoExecuteConsoleCommand_01=UETools_BindToggle C "XSetNoClipGSC true 1000" "XSetNoClipGSC false"`.
+* `AutoExecuteConsoleCommand_01=UETools_BindToggle C "XSetNoClipGSC true 1000" "XSetNoClipGSC false"` in `Game.ini` bind C to noclip.
 * Use `XStartQuestNodeBySID` with door references to open, e.g. `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
 
 ## TODO
