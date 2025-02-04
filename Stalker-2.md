@@ -75,7 +75,7 @@ so there are two sources of items, CFG files and UMAP files.
 
 ### CFG Items
 
-They are exported from CFG files (created by a proprietary GSC plugin). It'a pretty straightforward, you just scan all of them and collect coordinates. You can extract them in bulk as raw data, there is about 300 megs of CFG files. Subdirectories:
+They are exported from CFG files (created by a proprietary GSC plugin). It'a pretty straightforward, you just scan all of them and collect coordinates. You can extract them in bulk as raw data (uasset), there is about 300 megs of CFG files.
 
 * `Exports/Stalker2/Content/GameLite/GameData`
 * `Exports/Stalker2/Content/GameLite/DLCGameData`
