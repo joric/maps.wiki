@@ -75,11 +75,9 @@ so there are two sources of items:
 
 1. CFG files (custom GSC plugin). It'a pretty straightforward, you just scan all of them and collect coordinates. You can extract them in bulk as raw data, there is about 300 megs of CFG files.
 
-2. Umap files (standard UE5 maps). Extracting items from umap files is a little bit more complicated you export umap binaries as json files (e.g. in FModel).
+2. Umap files (standard UE5 maps). Extracting items from umap files is a little bit more complicated you export umap binaries as json files (e.g. in FModel). There is about 70 GB of cell data in json overall, if exported from FModel.
 
 You can find cell name by Blueprint UAID in `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP.json`.
-
-You can speed up the scanning by looking items up in `WorldMap_WP.json` and only read individual cells. You still would have to export all of them, there's no way around it if you don't use scripting. There is about 70 Gb of data and it takes about a hour. 
 
 Umap files contain important items such as `BP_DoorView`, `BP_CodeLock`, and `BP_Cardlock`. You need those to complete the map.
 I use Blueprint Guid as sid for Blueprint items (without dashes) if Guid exists, otherwise it falls back to Blueprint UAID.
