@@ -75,7 +75,10 @@ so there are two sources of items, CFG files and UMAP files.
 
 ### CFG Items
 
-They are exported from CFG files (created by a proprietary GSC plugin). It'a pretty straightforward, you just scan all of them and collect coordinates. You can extract them in bulk as raw data, there is about 300 megs of CFG files.
+They are exported from CFG files (created by a proprietary GSC plugin). It'a pretty straightforward, you just scan all of them and collect coordinates. You can extract them in bulk as raw data, there is about 300 megs of CFG files. Subdirectories:
+
+* `Exports/Stalker2/Content/GameLite/GameData`
+* `Exports/Stalker2/Content/GameLite/DLCGameData`
 
 #### NPCs
 
@@ -131,13 +134,17 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 
 ### Blueprint Items
 
-They are exported from Umap files (standard UE5 maps). Extracting items from umap files is a little bit more complicated you export umap binaries as json files (e.g. in FModel). There is about 70 GB map cell data in json overall, if exported from FModel.
+They are exported from Umap files (standard UE5 maps). Extracting items from umap files is a little bit more complicated you export umap binaries as json files (e.g. in FModel). There is about 70 GB map cell data in json overall, if exported from FModel. Subdirectories:
+
+* `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap`
 
 You can export individual cells (`_Generated_` folder), but you need them all for the complete map anyway.
 You can find cell name by Blueprint UAID in `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP.json`.
 
 Umap files contain important items such as `BP_DoorView`, `BP_CodeLock`, and `BP_Cardlock`. You need those to complete the map.
 I use Blueprint Guid as sid for Blueprint items (without dashes) if Guid exists, otherwise it falls back to Blueprint UAID.
+
+Blueprint UAID looks like `BP_PlayerStash_C_UAID_00D861D9738D0AC601_1932023010`, it's unique for every blueprint instance.
 
 #### Personal Items
 
