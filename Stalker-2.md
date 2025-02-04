@@ -77,7 +77,7 @@ so there are two sources of items:
 
 2. Umap files (standard UE5 maps). Extracting items from umap files is a little bit more complicated you export umap binaries as json files (e.g. in FModel). There is about 70 GB map cell data in json overall, if exported from FModel.
 
-You can export individual cells, but you will need them all for the complete map anyway.
+You can export individual cells (`_Generated_` folder), but you need them all for the complete map anyway.
 You can find cell name by Blueprint UAID in `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP.json`.
 
 Umap files contain important items such as `BP_DoorView`, `BP_CodeLock`, and `BP_Cardlock`. You need those to complete the map.
