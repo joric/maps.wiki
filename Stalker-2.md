@@ -131,10 +131,8 @@ Generators refer to item prototypes that have their own `LocalizationSID`, e.g. 
 
 And finally in the string table there are two records related to `GunM860_Upgrade_Attachment_Mag`:
 
-```json
-  "sid_upgrades_GunM860_Upgrade_Attachment_Mag_name": "Magazine Feed",
-  "sid_upgrades_GunM860_Upgrade_Attachment_Mag_description": "The addition of a magazine feed allows for markedly faster reloading.",
-```
+*  "sid_upgrades_GunM860_Upgrade_Attachment_Mag_name": "Magazine Feed",
+*  "sid_upgrades_GunM860_Upgrade_Attachment_Mag_description": "The addition of a magazine feed allows for markedly faster reloading.",
 
 #### Hubs
 
