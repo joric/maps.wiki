@@ -134,7 +134,7 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 
 ### Blueprint Items
 
-They are exported from Umap files (standard UE5 maps). Extracting items from umap files is a little bit more complicated you export umap binaries as json files (e.g. in FModel). There is about 70 GB map cell data in json overall, if exported from FModel.
+They are exported from Umap files (standard UE5 maps). Extracting items from umap files is a little bit more complicated you export umap binaries as json files (e.g. in FModel). There is about 70 GB map cell data in json.
 
 * `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap`
 * `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP/_Generated_`
