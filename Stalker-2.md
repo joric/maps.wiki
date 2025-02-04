@@ -116,6 +116,26 @@ Stashes use generators to generate random items. Some things are completely scri
       struct.end
 ```
 
+Generators refer to item prototypes that have their own `LocalizationSID`, e.g. `Stash_Blueprint_M860_Upgrade_1` generator refers to `ItemGeneratorPrototypes.cfg` and `Blueprint_M860_Upgrade_1` that refers to the `BlueprintPrototypes.cfg` record:
+
+```json
+    "Blueprint_M860_Upgrade_1": {
+      "refkey": "BlueprintTemplate",
+      "SID": "Blueprint_M860_Upgrade_1",
+      "LocalizationSID": "GunM860_Upgrade_Attachment_Mag",
+      "FittingWeaponsSIDs": {
+        "[0]": "GunM860_SG"
+      }
+    },
+```
+
+And finally in the string table there are two records related to `GunM860_Upgrade_Attachment_Mag`:
+
+```json
+  "sid_upgrades_GunM860_Upgrade_Attachment_Mag_name": "Magazine Feed",
+  "sid_upgrades_GunM860_Upgrade_Attachment_Mag_description": "The addition of a magazine feed allows for markedly faster reloading.",
+```
+
 #### Hubs
 
 Hub is basically a building that closes the doors on attack. There are may be multiple hubs per location (e.g. Zalissya has a main building and a side building). Game map seem to deduplicate those hubs (same location hubs have the same `MarkerSID` but different `SID`), use average coordinates and `CloseDoorRadius` for the hub radius (orange color). They are actually "bases" on the game map but the corresponding markers have the `ESpawnType::Hub` type.
