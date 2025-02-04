@@ -587,9 +587,8 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 
 Download and install UETools first: https://www.nexusmods.com/stalker2heartofchornobyl/mods/64
 
-I bind C to noclip in `Game.ini`. it's `AutoExecuteConsoleCommand_01=UETools_BindToggle C "XSetNoClipGSC true 1000" "XSetNoClipGSC false"`.
-
-When stuck in `E07_MQ01` quest use `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
+* Bind C to noclip in `Game.ini`. it's `AutoExecuteConsoleCommand_01=UETools_BindToggle C "XSetNoClipGSC true 1000" "XSetNoClipGSC false"`.
+* Use `XStartQuestNodeBySID` with door references to open the door, e.g. `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
 
 ## TODO
 
