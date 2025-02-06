@@ -559,7 +559,7 @@ The `EQ110_HermitPDA` is added to `06FA06464829ACE48D0D6CBBD1962021` backpack (t
     },
 ```
 
-The `SQ03_SendSignal_OpenHouse` subquest that opens a 2-state object (removes floor debris and opens the cave entrance) is opened by a series of events related to a "Subbota" character, i.e. `SQ03_Technical_SubbotaTalked`, `SQ03_AddNote_Subbota` when you get `MaksSubbotaPDANote`. You can try it using `XStartQuestNodeBySID SQ03_AddNote_Subbota` or you can spawn the character using `XStartQuestNodeBySID SQ03_P_SpawnObjectNPCMonster_MaksSubbota` but he doesn't have the note on him, you get it during Subbota-related quests.
+The `SQ03_SendSignal_OpenHouse` subquest that opens a 2-state object (removes floor debris and opens the cave entrance) is opened by a series of events related to a "Subbota" character, i.e. `SQ03_Technical_SubbotaTalked`, `SQ03_AddNote_Subbota` when you get `MaksSubbotaPDANote`. You can trigger it using `XStartQuestNodeBySID SQ03_AddNote_Subbota` or you can spawn the character using `XStartQuestNodeBySID SQ03_P_SpawnObjectNPCMonster_MaksSubbota` but he doesn't have the note on him, you get it during Subbota-related quests.
 
 ## Misc
 
