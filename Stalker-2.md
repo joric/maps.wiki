@@ -9,7 +9,8 @@ There is no crowdsourcing, all export scripts are in the [scripts](https://githu
 
 * Use search to find stuff (searches in current language across all fields).
 * Use crosshair icon in the item popup to copy item location and paste it into game console to teleport to item.
-* Use chain icon to copy backlink address to clipboard.
+* Use chain icon to copy backlink map address to clipboard.
+* Click on wikipedia icon to jump to official stalker 2 wiki and read/create articles about items.
 * Click on list items to copy console commands to execute quest parts related to items.
 
 ## Resources
