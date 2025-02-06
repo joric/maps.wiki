@@ -70,8 +70,7 @@ If you look at `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` there's
 
 ## Items
 
-There are a lot of markers in MarkerPrototypes, SpawnActorPrototypes and other cfg files but quite a few items are still in umap as blueprints,
-so there are two sources of items, CFG files and UMAP files.
+There are a lot of markers in MarkerPrototypes, SpawnActorPrototypes and other cfg files but quite a few items are still in the standard Unreal Engine maps as blueprints, so there are two sources of items, CFG files and UMAP files.
 
 ### CFG Items
 
