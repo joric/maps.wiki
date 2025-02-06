@@ -5,6 +5,13 @@ The PDA tileset is from 1.0.3. Markers were updated to 1.1.4.
 
 There is no crowdsourcing, all export scripts are in the [scripts](https://github.com/joric/stalker/tree/main/scripts) folder.
 
+## Usage
+
+* Use search to find stuff (searches in current language across all fields).
+* Use crosshair icon in the item popup to copy item location and paste it into game console to teleport to item.
+* Use chain icon to copy backlink address to clipboard.
+* Click on list items to copy console commands to execute quest parts related to items.
+
 ## Resources
 
 * Download [FModel](https://fmodel.app/), add undetected game, UE5_1 (you have to set the engine to 5.1, later versions are incompatible).
