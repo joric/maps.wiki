@@ -47,9 +47,7 @@ There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
 See `Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset` it's a texture that marks regions. Every region is different color. It's not very web friendly because it needs pixel access. The exported png file is just 20 kb though.
 
 Regions were autotraced to SVG https://joric.github.io/stalker/scripts/T_Regions_Map.svg, edited to match `T_GLOBAL_MAP_BASE.uasset` and exported to geojson with [svg2geojson](https://github.com/Phrogz/svg2geojson).
-Geometry size is 8192x8192 (it's virtually impossible to edit SVG's in 65536x65536 resolution, so you have to scale it on the client).
-
-To calculate polygon centroid (NOT the average of polygon bounds) to place a label, leaflet polygons have `.getCenter()`, but the polygon has to be added to the map (I had to add/remove it on loading). To calculate if point is in polygon you can use either mouse events (which are not always usable), or the [Leaflet.PointInPolygon](https://github.com/hayeswise/Leaflet.PointInPolygon) plugin (for leaflet).
+Geometry size is 8192x8192, because it's virtually impossible to edit SVG's in 65536x65536 resolution, so you have to scale it on the client.
 
 ## Markers
 
