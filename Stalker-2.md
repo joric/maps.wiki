@@ -632,6 +632,7 @@ Download and install UETools first: https://www.nexusmods.com/stalker2heartofcho
 ## References
 
 * https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
+* https://www.reddit.com/r/stalker/comments/1ihnm0l/full_map_and_i_mean_full/
 * https://rentry.org/TravesS2moddingBible
 * https://github.com/Dmgvol/UE_Modding UE4/5 modding guides
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/262 A Monolith's Guide to Replacing Virtual Textures
