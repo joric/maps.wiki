@@ -8,7 +8,7 @@ There is no crowdsourcing, all export scripts are in the [scripts](https://githu
 ## Usage
 
 * Use search to find stuff (searches in current language across all fields).
-* Use crosshair icon in the item popup to copy item location and paste it into game console to teleport to item.
+* Use crosshair icon in the item popup to copy item location and paste it into game console to teleport to the item.
 * Click on wikipedia icon in the popup to jump to the [fandom stalker wiki](https://stalker.fandom.com/wiki/) item page.
 * Click on list items to copy console commands to execute quest parts related to items.
 * Use chain icon to copy backlink map address to clipboard to share with everyone.
