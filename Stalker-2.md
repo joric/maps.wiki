@@ -44,7 +44,7 @@ There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
 
 ## Regions
 
-See `Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset` it's a texture that marks regions. Every region is different color. It's not very web friendly because it needs pixel access. The exported 2048x2048 png file is just 20 kb though. Regions were autotraced to SVG https://joric.github.io/stalker/scripts/T_Regions_Map.svg, edited to match `T_GLOBAL_MAP_BASE.uasset` scaled into 8192x8192 and exported to geojson with [svg2geojson](https://github.com/Phrogz/svg2geojson). It's virtually impossible to edit SVG's in 65536x65536 resolution, so you'd have to scale it up on the client one more time.
+See `Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset` it's a texture that marks regions. Every region is different color. It's not very web friendly because it needs pixel access. The exported 2048x2048 png file is just 20 kb though. Regions were autotraced to SVG https://joric.github.io/stalker/scripts/T_Regions_Map.svg, edited to match `T_GLOBAL_MAP_BASE.uasset` scaled into 8192x8192 and exported to geojson with [svg2geojson](https://github.com/Phrogz/svg2geojson). It's virtually impossible to edit SVG's in map's native 65536x65536 resolution, so you'd have to scale it up on the client one more time.
 
 ## Markers
 
