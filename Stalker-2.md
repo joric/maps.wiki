@@ -86,7 +86,7 @@ They are exported from CFG files (created by a proprietary GSC plugin). It'a pre
 * `Exports/Stalker2/Content/GameLite/GameData`
 * `Exports/Stalker2/Content/GameLite/DLCGameData`
 
-CFG files do NOT mirror all items, the game kind of fallbacks to the conventional UE map making halfway, I guess because it was easier.
+CFG files do not have all items, the game fallbacks to the conventional UE map making halfway, I guess because it was easier.
 
 #### NPCs
 
