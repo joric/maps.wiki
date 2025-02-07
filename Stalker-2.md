@@ -614,14 +614,14 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 * Better search with dropdown list, categories and layers.
 * Stash generators UI with player rank selector.
 
-## Maptalks Issues
+## References
+
+### Maptalks Issues
 
 * https://github.com/maptalks/maptalks.js/issues/2486 Altitude option
 * https://github.com/maptalks/maptalks.js/issues/2488 Markers depth
 * https://github.com/maptalks/maptalks.js/issues/2493 Vertical lines
 * https://github.com/maptalks/maptalks.js/issues/2495 Blurry popups
-
-## References
 
 ### Reddit
 
