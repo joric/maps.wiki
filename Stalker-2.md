@@ -612,6 +612,8 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 ## TODO
 
 * Figure out how `BP_Safe_Big_C_UAID_E89C257C530B840102_1462079556` gets filled with loot. No references found so far.
+* Better search with dropdown list, categories and layers.
+* Stash generators UI
 
 ## Maptalks Issues
 
