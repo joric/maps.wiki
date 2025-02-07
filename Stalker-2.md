@@ -13,9 +13,9 @@ The PDA tileset is from 1.0.3. Markers were updated to 1.1.4.
 
 ## Cheats
 
-Download and install UETools first: https://www.nexusmods.com/stalker2heartofchornobyl/mods/64
+Install UETools first: https://www.nexusmods.com/stalker2heartofchornobyl/mods/64
 
-* `AutoExecuteConsoleCommand_01=UETools_BindToggle C "XSetNoClipGSC true 1000" "XSetNoClipGSC false"` in `Game.ini` binds "C" to noclip.
+* Bind "C" to noclip, `AutoExecuteConsoleCommand_01=UETools_BindToggle C "XSetNoClipGSC true 1000" "XSetNoClipGSC false"` in `Game.ini`.
 * Use `XStartQuestNodeBySID` with door references to open, e.g. `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
 
 ## Resources
