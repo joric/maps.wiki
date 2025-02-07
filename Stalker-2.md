@@ -613,7 +613,7 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 
 * Better search with dropdown list, categories and layers.
 * Stash generators UI with player rank selector.
-* Figure out how `BP_Safe_Big_C_UAID_E89C257C530B840102_1462079556` (keycode 1861) gets filled with loot. No references found.
+* Figure out how `BP_Safe_Big_C_UAID_E89C257C530B840102_1462079556` (keycode 1861) filled with loot. No known references.
 
 ## Maptalks Issues
 
