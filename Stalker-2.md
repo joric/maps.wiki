@@ -26,9 +26,7 @@ The PDA tileset is from 1.0.3. Markers were updated to 1.1.4.
 * Select all packages (pack, utoc, etc), press "Load". The game directory tree appears in "Folders".
 * For binary resources in the object root (e.g. cfg files) select object in the tree, press packages.
 * Use "export Raw Data" to save. Exported resources appear in the "Exports" directory by default.
-* See https://rentry.org/TravesS2moddingBible for details.
-
-Half of the items come from umap files rather than cfg files, see [[Blueprint items|Stalker-2#blueprint-items]].
+* Half of the items come from umap files rather than cfg files, see [[Blueprint items|Stalker-2#blueprint-items]].
 
 ## Localization
 
