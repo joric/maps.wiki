@@ -623,15 +623,23 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 
 ## References
 
+### Reddit
+
 * https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
 * https://www.reddit.com/r/stalker/comments/1ihnm0l/full_map_and_i_mean_full/
+
+### Modding
+
 * https://rentry.org/TravesS2moddingBible
 * https://github.com/Dmgvol/UE_Modding UE4/5 modding guides
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/262 A Monolith's Guide to Replacing Virtual Textures
 * https://github.com/CnRJay/Stalker-2-Dump-Files all cfg files from all patches
 * [S2GUITools Items Creator](https://discord.com/channels/912320241713958912/1309182885756145685/13200940259691724900) ([invite](https://discord.gg/8qg377vE54)) ([image](https://github.com/user-attachments/assets/98487841-c0ee-45e8-86ea-da63a14477d1)) a new tool for creating consumables (in progress)
+* https://www.nexusmods.com/stalker2heartofchornobyl/mods/1179 Stalker 2 Desolation Mod
+
+### My maps
+
 * https://github.com/joric/stalker2_tileset/wiki
 * https://github.com/joric/maps/wiki/Fallout-London/
 * https://joric.github.io/supraland/3d/
 * https://joric.github.io/stalker/ Live map
-* https://www.nexusmods.com/stalker2heartofchornobyl/mods/1179 Stalker 2 Desolation Mod
