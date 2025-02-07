@@ -79,14 +79,14 @@ If you look at `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` there's
 
 There are a lot of markers in MarkerPrototypes, SpawnActorPrototypes and other cfg files but quite a few items are still in the standard Unreal Engine maps as blueprints, so there are two sources of items, CFG files and UMAP files.
 
+CFG files do not have all items, the game fallbacks to the conventional UE map making halfway, I guess because it was easier.
+
 ### CFG Items
 
 They are exported from CFG files (created by a proprietary GSC plugin). It'a pretty straightforward, you just scan all of them and collect coordinates. You can extract them in bulk as raw data (uasset), there is about 300 megs of CFG files.
 
 * `Exports/Stalker2/Content/GameLite/GameData`
 * `Exports/Stalker2/Content/GameLite/DLCGameData`
-
-CFG files do not have all items, the game fallbacks to the conventional UE map making halfway, I guess because it was easier.
 
 #### NPCs
 
