@@ -639,7 +639,7 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 
 ### My maps
 
-* https://github.com/joric/stalker2_tileset/wiki
+* https://github.com/joric/stalker2_tileset/wiki/
 * https://github.com/joric/maps/wiki/Fallout-London/
 * https://joric.github.io/supraland/3d/
-* https://joric.github.io/stalker/ Live map
+* https://joric.github.io/stalker/
