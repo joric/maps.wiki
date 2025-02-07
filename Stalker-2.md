@@ -7,7 +7,7 @@ The PDA tileset is from 1.0.3. Markers were updated to 1.1.4.
 
 * Use search to find stuff (searches in current language across all fields).
 * Use crosshair icon in the item popup to copy item location and paste it into game console to teleport to the item.
-* Click on wikipedia icon in the popup to jump to the [fandom wiki](https://stalker.fandom.com/wiki/) page.
+* Click on wikipedia icon in the popup to jump to the [fandom wiki](https://stalker.fandom.com/wiki/) page about the selected item.
 * Click on list items to copy console commands to execute quest parts related to items.
 * Use chain icon to copy backlink map address to clipboard to share with everyone.
 
