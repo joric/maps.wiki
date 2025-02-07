@@ -86,6 +86,8 @@ They are exported from CFG files (created by a proprietary GSC plugin). It'a pre
 * `Exports/Stalker2/Content/GameLite/GameData`
 * `Exports/Stalker2/Content/GameLite/DLCGameData`
 
+CFG files do NOT mirror all items, the game kind of fallbacks to the conventional UE map making halfway, I guess because it was easier.
+
 #### NPCs
 
 Usually spawned as ESpawnType::Obj. Generally, there is a ton of `BP_NPC_*` classes in `WorldMap_WP.json` but their references to .cfg files are yet to find. Sidorovich seem to linked via `// BP_NPC_Sidorovich` comment in `50D530D64ECEC8C5C8499C95EA5BA59B.cfg`, there's a single reference to a blueprint in WorldMap.uasset.
@@ -158,7 +160,7 @@ Use file search (Packages - Search) to find files by name. Most object propertie
 
 ### Blueprint Items
 
-They are exported from Umap files (standard UE5 maps). Extracting items from umap files is a little bit more complicated you export umap binaries as json files (e.g. in FModel). There is about 70 GB map cell data in json. CFG files do NOT mirror all items, the map is too large.
+They are exported from Umap files (standard UE5 maps). Extracting items from umap files is a little bit more complicated you export umap binaries as json files (e.g. in FModel). There is about 70 GB map cell data in json.
 
 * `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap`
 * `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP/_Generated_`
