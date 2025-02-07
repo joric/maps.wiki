@@ -28,6 +28,8 @@ The PDA tileset is from 1.0.3. Markers were updated to 1.1.4.
 * Use "export Raw Data" to save. Exported resources appear in the "Exports" directory by default.
 * See https://rentry.org/TravesS2moddingBible for details.
 
+Half of the items come from umap files rather than cfg files, see [[Blueprint items|Stalker-2#blueprint-items]].
+
 ## Localization
 
 The localization asset is `Stalker2/Content/_Stalker_2/Localization/LocalizationDB.uasset` it is in `pakchunk29-Windows.utoc`. Extract it as raw data in FModel, you get .ubulk file. You may need [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON and vice-versa. (To get the pak name for the asset, load everything in FModel and then search by asset name, it shows the pak. The pak name may change in the future as they just use sequential numbering.)
