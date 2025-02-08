@@ -75,7 +75,13 @@ Some markers appear out of bounds. Markers at the top left corner are partially 
 
 If you look at `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` there's plenty of maps: `map_P_TeleportHouse_01`, `Skif_Home Underground_Base`, `StuffTestMap`, etc. Partially they are cutscene footage, partially test maps, some of them must be "interior cells" accessible via triggers.
 
-## Cells
+## Items
+
+There are a lot of markers in MarkerPrototypes, SpawnActorPrototypes and other cfg files but quite a few items are still in the standard Unreal Engine maps as blueprints, so there are two sources of items, CFG files and UMAP files.
+
+CFG files do not have all items, about half of the game uses conventional UE map making, I guess because it was faster/easier.
+
+### Cells
 
 Cells only matter for Blueprint items, extracted from UMAP assets.
 
@@ -185,12 +191,6 @@ E.g. calculated main grid coordinates for this scanner are MainGrid_L0_X-3Y5 but
 Looks like grid offsets are off by one, probably grid dimensions are wrong (it's rather 147 than 128 for the navigation chunks).
 The nearby scanner in cell MainGrid_L0_X-8Y8 is calculated correctly with cell size 128 though.
 Either the cell size is different or the grids may be shifted relative to each other.
-
-## Items
-
-There are a lot of markers in MarkerPrototypes, SpawnActorPrototypes and other cfg files but quite a few items are still in the standard Unreal Engine maps as blueprints, so there are two sources of items, CFG files and UMAP files.
-
-CFG files do not have all items, about half of the game uses conventional UE map making, I guess because it was faster/easier.
 
 ### CFG Items
 
