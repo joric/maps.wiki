@@ -77,6 +77,8 @@ If you look at `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` there's
 
 ## Cells
 
+Cells only matter for Blueprint items, extracted from UMAP assets.
+
 The MainGrid cell may be calculated from latlng of the marker. The global L0 grid is 256x256 cells ranged from -128 to 128.
 
 ```js
