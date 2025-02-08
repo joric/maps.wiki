@@ -75,6 +75,57 @@ Some markers appear out of bounds. Markers at the top left corner are partially 
 
 If you look at `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` there's plenty of maps: `map_P_TeleportHouse_01`, `Skif_Home Underground_Base`, `StuffTestMap`, etc. Partially they are cutscene footage, partially test maps, some of them must be "interior cells" accessible via triggers.
 
+## Cells
+
+The cell of the grid may be calculated from latlng of the marker. The global L0 grid is 256x256 cells ranged from -128 to 128.
+
+```js
+  let latlng = e.target.getLatLng();
+  let w = getMapSize(mapId); // 8129000
+  let x = Math.floor((latlng.lng / w - 0.5) * 128);
+  let y = Math.floor((latlng.lat / w - 0.5) * 128);
+  console.log(`marker cell: MainGrid_L0_X${x}Y${y}_DL0`)
+```
+
+Levels in grid cells can vary from L0 to L6 (there are just 4 L6 cells), but most items are in L0.
+
+Some personal items are in those strange DLxxx cells, e.g. the Wild Island bed:
+
+```json
+        {
+          "Key": "BP_Bed_OnBed_C_UAID_00D861FD685406C601_2144311330",
+          "Value": "MainGrid_L0_X12Y17_DL6ABA6B9"
+        },
+```
+
+The nearby locker is in the ordinary DL0 cell though:
+
+```json
+        {
+          "Key": "BP_PlayerStash_C_UAID_00D861FD685406C601_2081831329",
+          "Value": "MainGrid_L0_X12Y17_DL0"
+        },
+```
+
+Looks L0 is static but DL changes e.g. `MainGrid_L0_X12Y17_DL6ABA6B9`. That must be an update or a revision of the cell.
+
+It looks like different item types are located in different cell types. Entity number by cell type (from `WorldMap_WP.json`):
+
+```
+MainGrid 9370
+Architecture 6253
+Props 13387
+Terrain 1110
+TreesEnv 4553
+NavigationDataChunks 721
+RainShadowGrid 16129
+BakedFoliageGrid 1024
+BakedFoliageGridNonDistantTrees 1024
+HLOD 12918
+```
+
+Cell types seem interchangeable, e.g. BP_DoorView may be both in Props and in Terrain, but padlocks, levers and buttons are usually in MainGrid, and BP_DoorView is mostly in Terrain.
+
 ## Items
 
 There are a lot of markers in MarkerPrototypes, SpawnActorPrototypes and other cfg files but quite a few items are still in the standard Unreal Engine maps as blueprints, so there are two sources of items, CFG files and UMAP files.
@@ -230,38 +281,6 @@ To find items you look for the partition section in the global map, e.g.
 Then you look for the skeletal or static mesh component in the `MainGrid_L0_X12Y17_DL0` partition in the `_Generated_` folder.
 
 See the map location here: https://github.com/joric/stalker (it's Rookie Village, in Cordon region).
-
-Some personal items are in those strange DLxxx cells, e.g. the Wild Island bed:
-
-```json
-        {
-          "Key": "BP_Bed_OnBed_C_UAID_00D861FD685406C601_2144311330",
-          "Value": "MainGrid_L0_X12Y17_DL6ABA6B9"
-        },
-```
-
-The nearby locker is in the ordinary DL0 cell though:
-
-```json
-        {
-          "Key": "BP_PlayerStash_C_UAID_00D861FD685406C601_2081831329",
-          "Value": "MainGrid_L0_X12Y17_DL0"
-        },
-```
-
-Looks L0 is static but DL changes e.g. `MainGrid_L0_X12Y17_DL6ABA6B9`. That must be an update or a revision of the cell.
-
-The cell of the grid may be calculated from latlng of the marker. The global L0 grid is 256x256 cells ranged from -128 to 128.
-
-```js
-  let latlng = e.target.getLatLng();
-  let w = getMapSize(mapId); // 8129000
-  let x = Math.floor((latlng.lng / w - 0.5) * 128);
-  let y = Math.floor((latlng.lat / w - 0.5) * 128);
-  console.log(`marker cell: MainGrid_L0_X${x}Y${y}_DL0`)
-```
-
-Levels in grid cells can vary from L0 to L6 (there are just 4 L6 cells), but most items are in L0.
 
 Teleporting to items: https://www.reddit.com/r/stalker/comments/1h16xl0/uetools_teleportation_coordinates_for_personal/
 
