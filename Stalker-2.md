@@ -424,6 +424,8 @@ There are more door types, namely (this is a list of prefixes, class naming may 
     'BP_DynamicObject_2states_final': 'EMarkerType::Door', # see BP_CodeLock_C_UAID_00D861D9738D06F901_1800936926
 ```
 
+There's still an issue with the component that is responsible for the doors that open with grenades. I checked every signal receiver for `BP_DoorView_C_UAID_E89C255E1016C20202_2004590303` (the infamous chimera door in pripyat) but there are no references to the "explosive" component. It's cell `Terrain_L0_X-3Y-6_DL0.json`. It may be ForceOpenDoorReceiver or it may be another blueprint that actually sends the signal akin to levers/keypads.
+
 #### Keypads
 
 There are two classes BP_Cardlock and BP_CodeLock that are kind of interchangable, I guess the latter was added later as it sometimes uses Cardlock UAID naming. They send unlock signals to doors using the door unlock guid.
