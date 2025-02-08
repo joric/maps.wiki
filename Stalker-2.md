@@ -77,7 +77,7 @@ If you look at `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` there's
 
 ## Cells
 
-The cell of the grid may be calculated from latlng of the marker. The global L0 grid is 256x256 cells ranged from -128 to 128.
+The MainGrid cell may be calculated from latlng of the marker. The global L0 grid is 256x256 cells ranged from -128 to 128.
 
 ```js
   let latlng = e.target.getLatLng();
