@@ -323,70 +323,9 @@ Either the cell size is different or the grids may be shifted relative to each o
 
 #### Triggers
 
-Looks like even with 60k markers the map lacks quite a lot of stuff. E.g. in Rookie Village. This seems important:
+There's a trigger volume `48716F37408178733ECBE58FB6F4613B` in the basement that has references from other files, e.g. `Content/GameLite/GameData/SpawnActorPrototypes/WorldMap_WP/46E399AC4C52E90CC5AA0CA869E16653.cfg` (ESpawnType::Shelter) it's referred as one of 5 "volumes" that are probably a list of shelters, scattered around the village. The "RestrictorVolume" doesn't appear in .cfg files. The trigger next to the player's bed in Zalissya (CD0767DC4762AD400AE9C695678C180C) appears to be a door trigger. It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes\Zalesie_Hub.cfg`:
 
-* Content/GameLite/GameData/ContextualActionBlueprintPrototypes/CA_Quest_Hub_Survey_PDA.cfg
-* Content/GameLite/GameData/ContextualActionNodePrototypes/CA_Quest_Hub_Survey_PDA.cfg
-
-There's a trigger volume 48716F37408178733ECBE58FB6F4613B in the basement that has references from other files, e.g. Content/GameLite/GameData/SpawnActorPrototypes/WorldMap_WP/46E399AC4C52E90CC5AA0CA869E16653.cfg (ESpawnType::Shelter) it's referred as one of 5 "volumes" that are probably a list of shelters, scattered around the village:
-
-```js
-            "[5]": {
-              "data": {
-                "Volume": "48716F37408178733ECBE58FB6F4613B",
-                "ShowMarker": "true",
-                "NumOfContextualActions": 0,
-                "RestrictorVolume": "0E1EBF084B4DC5EF59FC55A3366ED8D1"
-              }
-            }
-```
-
-The "RestrictorVolume" doesn't appear in .cfg files either.
-
-The trigger next to the player's bed in Zalissya (CD0767DC4762AD400AE9C695678C180C) appears to be a door trigger.
-
-Looks like it's not a chest, but rather a door. The chest marker coordinates appear to be elsewhere, not in cfg files.
-
-```js
-  "SpawnActorPrototypes/WorldMap_WP/Zalesie_Hub_LogicLevel_WP/CD0767DC4762AD400AE9C695678C180C.cfg": {
-    "CD0767DC4762AD400AE9C695678C180C": {
-      "comment": "BP_TriggerPlaceholder_C_UAID_F02F748759C804E201_1557333093",
-      "data": {
-        "SID": "CD0767DC4762AD400AE9C695678C180C",
-        "NodePrototypeVersion": 10,
-        "SpawnOnStart": "false",
-        "LevelName": "WorldMap_WP/Zalesie_Hub_LogicLevel_WP",
-        "PlaceholderActorGuid": "AG76FBPJFAK1U6BDF139727E2",
-        "PlaceholderMapPath": "/Game/_Stalker_2/maps/_Stalker2_WorldMap/QuestLevels/Zalesie_Hub_LogicLevel_WP",
-        "SpawnType": "ESpawnType::Trigger",
-        "TriggerShape": "ETriggerShape::Cylinder"
-      }
-    }
-  },
-```
-
-It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes\Zalesie_Hub.cfg`:
-
-```js
-    "Zalesie_Hub_OnTriggerExitEvent_5": {
-      "data": {
-        "SID": "Zalesie_Hub_OnTriggerExitEvent_5",
-        "NodePrototypeVersion": 1,
-        "Repeatable": "true",
-        "QuestSID": "Zalesie_Hub",
-        "NodeType": "EQuestNodeType::Trigger",
-        "LaunchOnQuestStart": "true",
-        "EventType": "EQuestEventType::OnTriggerExit",
-        "TrackBeforeActive": "false",
-        "TargetQuestGuid": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-        "TriggerQuestGuid": "CD0767DC4762AD400AE9C695678C180C",
-        "bTriggersByAnybody": "false",
-        "TriggerAction": 1,
-        "RequiredSquadMembers": "ERequiredSquadMembers::AnyMember",
-        "ReactType": "ETriggerReact::ReactOnAlive"
-      }
-    },
-```
+A notable thing in the game is "point of not return". It is trigger `D02A946045E08A6276CC6FAC8F89CE3F` that references `GDTQ02_BP_OnTriggerEnterEvent_Path_*` that is a part of `GDTQ02_BP_ShowTutorialWidget_PointOfNoReturn` node.
 
 #### Teleports
 
@@ -522,8 +461,6 @@ E.g. the `SQ03_SendSignal_OpenHouse` subquest that opens a 2-state object (remov
 #### Interactive Objects
 
 There are more interactive objects, such as BP_Lever, BP_Padlock, BP_Button, BP_Latch, BP_Valve. They use mechanics similar to keypads.
-
-A notable thing in the game is "point of not return". It is trigger `D02A946045E08A6276CC6FAC8F89CE3F` that references `GDTQ02_BP_OnTriggerEnterEvent_Path_*` that is a part of `GDTQ02_BP_ShowTutorialWidget_PointOfNoReturn` node.
 
 ## Quests
 
