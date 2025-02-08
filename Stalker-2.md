@@ -146,6 +146,12 @@ And finally in the string table there are two records related to `GunM860_Upgrad
 
 Hub is basically a building that closes the doors on attack. There are may be multiple hubs per location (e.g. Zalissya has a main building and a side building). Game map seem to deduplicate those hubs (same location hubs have the same `MarkerSID` but different `SID`), use average coordinates and `CloseDoorRadius` for the hub radius (orange color). They are actually "bases" on the game map but the corresponding markers have the `ESpawnType::Hub` type.
 
+#### Triggers
+
+There's a trigger volume `48716F37408178733ECBE58FB6F4613B` in the basement that has references from other files, e.g. `Content/GameLite/GameData/SpawnActorPrototypes/WorldMap_WP/46E399AC4C52E90CC5AA0CA869E16653.cfg` (ESpawnType::Shelter) it's referred as one of 5 "volumes" that are probably a list of shelters, scattered around the village. The "RestrictorVolume" doesn't appear in .cfg files. The trigger next to the player's bed in Zalissya (CD0767DC4762AD400AE9C695678C180C) appears to be a door trigger. It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes\Zalesie_Hub.cfg`:
+
+A notable thing in the game is "point of not return". It is trigger `D02A946045E08A6276CC6FAC8F89CE3F` that references `GDTQ02_BP_OnTriggerEnterEvent_Path_*` that is a part of `GDTQ02_BP_ShowTutorialWidget_PointOfNoReturn` node. It shows a message with language id `sid_tutorial_tutorial_pointofnoreturn_head`.
+
 #### Weapons
 
 Use file search (Packages - Search) to find files by name. Most object properties are in the GameLite/GameData directory.
@@ -320,12 +326,6 @@ E.g. calculated main grid coordinates for this scanner are MainGrid_L0_X-3Y5 but
 Looks like grid offsets are off by one, probably grid dimensions are wrong (it's rather 147 than 128 for the navigation chunks).
 The nearby scanner in cell MainGrid_L0_X-8Y8 is calculated correctly with cell size 128 though.
 Either the cell size is different or the grids may be shifted relative to each other.
-
-#### Triggers
-
-There's a trigger volume `48716F37408178733ECBE58FB6F4613B` in the basement that has references from other files, e.g. `Content/GameLite/GameData/SpawnActorPrototypes/WorldMap_WP/46E399AC4C52E90CC5AA0CA869E16653.cfg` (ESpawnType::Shelter) it's referred as one of 5 "volumes" that are probably a list of shelters, scattered around the village. The "RestrictorVolume" doesn't appear in .cfg files. The trigger next to the player's bed in Zalissya (CD0767DC4762AD400AE9C695678C180C) appears to be a door trigger. It is cross-referenced in a quest `Content\GameLite\GameData\QuestNodePrototypes\Zalesie_Hub.cfg`:
-
-A notable thing in the game is "point of not return". It is trigger `D02A946045E08A6276CC6FAC8F89CE3F` that references `GDTQ02_BP_OnTriggerEnterEvent_Path_*` that is a part of `GDTQ02_BP_ShowTutorialWidget_PointOfNoReturn` node. It shows a message with language id `sid_tutorial_tutorial_pointofnoreturn_head`.
 
 #### Teleports
 
