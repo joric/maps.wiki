@@ -380,7 +380,7 @@ E.g. the `SQ03_SendSignal_OpenHouse` subquest that opens a 2-state object (remov
 There are more interactive objects, such as BP_Lever, BP_Padlock, BP_Button, BP_Latch, BP_Valve. They use mechanics similar to keypads.
 
 
-### Cells
+## Cells
 
 Cells only matter for Blueprint items, extracted from UMAP assets. All Blueprint items are mapped to cells via `WorldMap_WP.json`.
 
