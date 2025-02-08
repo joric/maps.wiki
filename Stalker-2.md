@@ -88,7 +88,7 @@ CFG files do not have all items, about half of the game uses conventional UE map
 
 ### Cells
 
-Cells only matter for Blueprint items, extracted from UMAP assets.
+Cells only matter for Blueprint items, extracted from UMAP assets. All Blueprint items are mapped to cells via `WorldMap_WP.json`.
 
 The MainGrid cell may be calculated from latlng of the marker. The global L0 grid is 256x256 cells ranged from -128 to 128.
 
