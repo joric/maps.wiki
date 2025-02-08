@@ -86,117 +86,6 @@ There are a lot of markers in MarkerPrototypes, SpawnActorPrototypes and other c
 
 CFG files do not have all items, about half of the game uses conventional UE map making, looks like it was made in a rush.
 
-### Cells
-
-Cells only matter for Blueprint items, extracted from UMAP assets. All Blueprint items are mapped to cells via `WorldMap_WP.json`.
-
-The MainGrid cell may be calculated from latlng of the marker. The global L0 grid is 256x256 cells ranged from -128 to 128.
-
-```js
-  let latlng = e.target.getLatLng();
-  let w = getMapSize(mapId); // 8129000
-  let x = Math.floor((latlng.lng / w - 0.5) * 128);
-  let y = Math.floor((latlng.lat / w - 0.5) * 128);
-  console.log(`marker cell: MainGrid_L0_X${x}Y${y}_DL0`)
-```
-
-Levels in grid cells can vary from L0 to L6 (there are just 4 L6 cells), but most items are in L0.
-
-Some personal items are in those strange DLxxx cells, e.g. the Wild Island bed:
-
-```json
-        {
-          "Key": "BP_Bed_OnBed_C_UAID_00D861FD685406C601_2144311330",
-          "Value": "MainGrid_L0_X12Y17_DL6ABA6B9"
-        },
-```
-
-The nearby locker is in the ordinary DL0 cell though:
-
-```json
-        {
-          "Key": "BP_PlayerStash_C_UAID_00D861FD685406C601_2081831329",
-          "Value": "MainGrid_L0_X12Y17_DL0"
-        },
-```
-
-Looks L0 is static but DL changes e.g. `MainGrid_L0_X12Y17_DL6ABA6B9`. That must be an update or a revision of the cell.
-
-It looks like different item types are located in different cell types. Entity number by cell type (from `WorldMap_WP.json`):
-
-```
-MainGrid 9370
-Architecture 6253
-Props 13387
-Terrain 1110
-TreesEnv 4553
-NavigationDataChunks 721
-RainShadowGrid 16129
-BakedFoliageGrid 1024
-BakedFoliageGridNonDistantTrees 1024
-HLOD 12918
-```
-
-Cell types seem interchangeable, e.g. BP_DoorView may be both in Props and in Terrain, but MOSTLY in Terrain, padlocks, levers and buttons are usually in MainGrid.
-
-Some scanners are not in MainGrid cells but in NavigationDataChunks that also apparently have different grid size and geometry.
-
-E.g. calculated main grid coordinates for this scanner are MainGrid_L0_X-3Y5 but it is in another cell:
-
-`markers_custom.json` (calculated grid cell is `MainGrid_L0_X-3Y5`):
-
-```json
-{
-  "type": "Feature",
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      388559.34,
-      439655.5,
-      -76.96184
-    ]
-  },
-  "properties": {
-    "title": "BP_TopazScanner_Broken_C",
-    "description": "Custom::CustomItems",
-    "sid": "BP_TopazScanner_Broken_C_UAID_E8F40804416421EB01_1830797462_f978980b22bbf712",
-    "cell": "NavigationDataChunks_L0_X-4Y6_DL0"
-  }
-}
-```
-
-`NavigationDataChunks_L0_X-4Y6_DL0.json`:
-
-```json
-  {
-    "Type": "SceneComponent",
-    "Name": "RootComponent",
-    "Outer": "BP_TopazScanner_Broken_C_UAID_E8F40804416421EB01_1830797462_f978980b22bbf712",
-    "Class": "UScriptClass'SceneComponent'",
-    "Template": {
-      "ObjectName": "SceneComponent'Default__BP_TopazScanner_Broken_C:RootComponent'",
-      "ObjectPath": "/Game/_STALKER2/GameDesign/InteractiveObjects/TopazScanner/BP_TopazScanner_Broken.9"
-    },
-    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      "RelativeLocation": {
-        "X": 388559.34,
-        "Y": 439655.5,
-        "Z": -76.96184
-      },
-      "RelativeRotation": {
-        "Pitch": 0.0,
-        "Yaw": -196.34575,
-        "Roll": 0.0
-      }
-    }
-  },
-```
-
-Looks like grid offsets are off by one, probably grid dimensions are wrong (it's rather 147 than 128 for the navigation chunks).
-The nearby scanner in cell MainGrid_L0_X-8Y8 is calculated correctly with cell size 128 though.
-Either the cell size is different or the grids may be shifted relative to each other.
-
 ### CFG Items
 
 They are exported from CFG files (created by a proprietary GSC plugin). It'a pretty straightforward, you just scan all of them and collect coordinates. You can extract them in bulk as raw data (uasset), there is about 300 megs of CFG files.
@@ -489,6 +378,118 @@ E.g. the `SQ03_SendSignal_OpenHouse` subquest that opens a 2-state object (remov
 #### Interactive Objects
 
 There are more interactive objects, such as BP_Lever, BP_Padlock, BP_Button, BP_Latch, BP_Valve. They use mechanics similar to keypads.
+
+
+### Cells
+
+Cells only matter for Blueprint items, extracted from UMAP assets. All Blueprint items are mapped to cells via `WorldMap_WP.json`.
+
+The MainGrid cell may be calculated from latlng of the marker. The global L0 grid is 256x256 cells ranged from -128 to 128.
+
+```js
+  let latlng = e.target.getLatLng();
+  let w = getMapSize(mapId); // 8129000
+  let x = Math.floor((latlng.lng / w - 0.5) * 128);
+  let y = Math.floor((latlng.lat / w - 0.5) * 128);
+  console.log(`marker cell: MainGrid_L0_X${x}Y${y}_DL0`)
+```
+
+Levels in grid cells can vary from L0 to L6 (there are just 4 L6 cells), but most items are in L0.
+
+Some personal items are in those strange DLxxx cells, e.g. the Wild Island bed:
+
+```json
+        {
+          "Key": "BP_Bed_OnBed_C_UAID_00D861FD685406C601_2144311330",
+          "Value": "MainGrid_L0_X12Y17_DL6ABA6B9"
+        },
+```
+
+The nearby locker is in the ordinary DL0 cell though:
+
+```json
+        {
+          "Key": "BP_PlayerStash_C_UAID_00D861FD685406C601_2081831329",
+          "Value": "MainGrid_L0_X12Y17_DL0"
+        },
+```
+
+Looks L0 is static but DL changes e.g. `MainGrid_L0_X12Y17_DL6ABA6B9`. That must be an update or a revision of the cell.
+
+It looks like different item types are located in different cell types. Entity number by cell type (from `WorldMap_WP.json`):
+
+```
+MainGrid 9370
+Architecture 6253
+Props 13387
+Terrain 1110
+TreesEnv 4553
+NavigationDataChunks 721
+RainShadowGrid 16129
+BakedFoliageGrid 1024
+BakedFoliageGridNonDistantTrees 1024
+HLOD 12918
+```
+
+Cell types seem interchangeable, e.g. BP_DoorView may be both in Props and in Terrain, but MOSTLY in Terrain, padlocks, levers and buttons are usually in MainGrid.
+
+Some scanners are not in MainGrid cells but in NavigationDataChunks that also apparently have different grid size and geometry.
+
+E.g. calculated main grid coordinates for this scanner are MainGrid_L0_X-3Y5 but it is in another cell:
+
+`markers_custom.json` (calculated grid cell is `MainGrid_L0_X-3Y5`):
+
+```json
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      388559.34,
+      439655.5,
+      -76.96184
+    ]
+  },
+  "properties": {
+    "title": "BP_TopazScanner_Broken_C",
+    "description": "Custom::CustomItems",
+    "sid": "BP_TopazScanner_Broken_C_UAID_E8F40804416421EB01_1830797462_f978980b22bbf712",
+    "cell": "NavigationDataChunks_L0_X-4Y6_DL0"
+  }
+}
+```
+
+`NavigationDataChunks_L0_X-4Y6_DL0.json`:
+
+```json
+  {
+    "Type": "SceneComponent",
+    "Name": "RootComponent",
+    "Outer": "BP_TopazScanner_Broken_C_UAID_E8F40804416421EB01_1830797462_f978980b22bbf712",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__BP_TopazScanner_Broken_C:RootComponent'",
+      "ObjectPath": "/Game/_STALKER2/GameDesign/InteractiveObjects/TopazScanner/BP_TopazScanner_Broken.9"
+    },
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "RelativeLocation": {
+        "X": 388559.34,
+        "Y": 439655.5,
+        "Z": -76.96184
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -196.34575,
+        "Roll": 0.0
+      }
+    }
+  },
+```
+
+Looks like grid offsets are off by one, probably grid dimensions are wrong (it's rather 147 than 128 for the navigation chunks).
+The nearby scanner in cell MainGrid_L0_X-8Y8 is calculated correctly with cell size 128 though.
+Either the cell size is different or the grids may be shifted relative to each other.
 
 ## Quests
 
