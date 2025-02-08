@@ -84,7 +84,7 @@ If you look at `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` there's
 
 There are a lot of markers in MarkerPrototypes, SpawnActorPrototypes and other cfg files but quite a few items are still in the standard Unreal Engine maps as blueprints, so there are two sources of items, CFG files and UMAP files.
 
-CFG files do not have all items, about half of the game uses conventional UE map making, I guess because it was faster/easier.
+CFG files do not have all items, about half of the game uses conventional UE map making, I guess because it was made in a rush.
 
 ### Cells
 
