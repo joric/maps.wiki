@@ -523,6 +523,8 @@ E.g. the `SQ03_SendSignal_OpenHouse` subquest that opens a 2-state object (remov
 
 There are more interactive objects, such as BP_Lever, BP_Padlock, BP_Button, BP_Latch, BP_Valve. They use mechanics similar to keypads.
 
+A notable thing in the game is "point of not return". It is trigger `D02A946045E08A6276CC6FAC8F89CE3F` that references `GDTQ02_BP_OnTriggerEnterEvent_Path_*` that is a part of `GDTQ02_BP_ShowTutorialWidget_PointOfNoReturn` node.
+
 ## Quests
 
 Examples:
