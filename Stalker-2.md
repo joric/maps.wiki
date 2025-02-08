@@ -124,7 +124,7 @@ BakedFoliageGridNonDistantTrees 1024
 HLOD 12918
 ```
 
-Cell types seem interchangeable, e.g. BP_DoorView may be both in Props and in Terrain, but padlocks, levers and buttons are usually in MainGrid, and BP_DoorView is mostly in Terrain.
+Cell types seem interchangeable, e.g. BP_DoorView may be both in Props and in Terrain, but MOSTLY in Terrain, padlocks, levers and buttons are usually in MainGrid.
 
 Some scanners are not in MainGrid cells but in NavigationDataChunks that also apparently have different grid size and geometry.
 
