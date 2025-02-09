@@ -386,70 +386,7 @@ They have `bIsLocked` flag.
 
 Console commands are "XUnlockDoor DoorUID" or "XOpenDoor DoorUID". Those commands may be an obsolete, most of Stalker 1 commands simply don't work for Stalker 2. I couldn't make those commands work neigher for door guid not for signal receivers guids.
 
-Stalker 2 doors are controlled through signals there are tons of actors besides doors such as: OpenDoorReceiver, CloseDoorReceiver, LockDoorReceiver, UnlockDoorReceiver, PeekDoorReceiver, ForceOpenDoorReceiver, ReceiverOn (for bunker doors), etc. Each of those entities have its own guid.
-
-I use Blueprint guid as sid (without dashes). E.g this door:
-
-```js
-  {
-    "Type": "BP_DoorView_C",
-    "Name": "BP_DoorView_C_UAID_00D861D9738DACC701_1632770753",
-    "Outer": "PersistentLevel",
-    "Class": "BlueprintGeneratedClass'/Game/GameLite/Blueprints/Interactable/Doors/BP_DoorView.BP_DoorView_C'",
-    "Template": {
-      "ObjectName": "BP_DoorView_C'Default__BP_DoorView_C'",
-      "ObjectPath": "/Game/GameLite/Blueprints/Interactable/Doors/BP_DoorView.4"
-    },
-    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      "Guid": "989D3D6F-4331FA42-A247E2B8-52033976",
-
-```
-
-Will be exported as:
-
-```js
-      "properties": {
-        "sid": "989D3D6F4331FA42A247E2B852033976",
-        "outer": "BP_DoorView_C_UAID_00D861D9738DACC701_1632770753",
-        "type": "ESpawnType::CustomMarker",
-        "name": "EMarkerType::Door",
-        "cell": "Terrain_L0_X0Y4_DL0",
-        "locked": true,
-        "unlock": "F9D31E94422EE7118FE314A925B14526"
-      }
-```
-
-The unlock guid is picked from here:
-
-```js
-  {
-    "Type": "SignalReceiverComponent",
-    "Name": "UnlockDoorReceiver",
-    "Outer": "BP_DoorView_C_UAID_00D861D9738DACC701_1632770753",
-    // ...
-    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      // ...
-      "Guid": "F9D31E94-422EE711-8FE314A9-25B14526"
-    }
-  },
-
-```
-
-There are more door types, namely (this is a list of prefixes, class naming may vary):
-
-```python
-    'BP_InteractableDoor': 'EMarkerType::Door',
-    'BP_BunkerDoor': 'EMarkerType::Door',
-    'BP_TrainDoor': 'EMarkerType::Door',
-    'BP_Stalker2Padlock': 'EMarkerType::PadLock',
-    'BP_Stalker2Door': 'EMarkerType::Door',
-    'BP_Stalker2PhysicsDoor': 'EMarkerType::Door',
-    'BP_gen_security_door_': 'EMarkerType::Door',
-    'BP_TrainDoor': 'EMarkerType::Door',
-    'BP_DynamicObject_2states_final': 'EMarkerType::Door', # see BP_CodeLock_C_UAID_00D861D9738D06F901_1800936926
-```
+Stalker 2 doors are controlled through signal components, mostly UnlockDoorReceiver and ReceiverOn (for bunker doors). Each of those signal components have its own guid. GFG files use Guid without dashes, e.g. `106B18EA-46E5BA51-380B878E6-ABB99DC` is mentioned in cfg files as `"SignalReceiverGuid": "106B18EA46E5BA51380B878E6ABB99DC"`. Some signals are connected internaly in UMAP files through buttons, levers and destructible padlocks.
 
 There's still an issue with the component that is responsible for the doors that open with grenades. I checked every signal receiver for `BP_DoorView_C_UAID_E89C255E1016C20202_2004590303` cell `Terrain_L0_X-3Y-6_DL0` (the infamous chimera door in pripyat). I could not find the "explosive" component. It may be ForceOpenDoorReceiver or it may be another blueprint that actually sends the signal akin to levers/keypads.
 
