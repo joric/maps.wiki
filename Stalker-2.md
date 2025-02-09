@@ -200,23 +200,7 @@ The MainGrid cell may be calculated from latlng of the marker. The global L0 gri
 
 Levels in grid cells can vary from L0 to L6 (there are just 4 L6 cells), but most items are in L0.
 
-Some personal items are in those strange DLxxx cells, e.g. the Wild Island bed:
-
-```json
-        {
-          "Key": "BP_Bed_OnBed_C_UAID_00D861FD685406C601_2144311330",
-          "Value": "MainGrid_L0_X12Y17_DL6ABA6B9"
-        },
-```
-
-The nearby locker is in the ordinary DL0 cell though:
-
-```json
-        {
-          "Key": "BP_PlayerStash_C_UAID_00D861FD685406C601_2081831329",
-          "Value": "MainGrid_L0_X12Y17_DL0"
-        },
-```
+Some personal items are in those strange DLxxx cells, e.g. the Wild Island bed `BP_Bed_OnBed_C_UAID_00D861FD685406C601_2144311330` is in `MainGrid_L0_X12Y17_DL6ABA6B9`. The nearby locker `BP_PlayerStash_C_UAID_00D861FD685406C601_2081831329` is in the ordinary DL0 cell though: `MainGrid_L0_X12Y17_DL0`.
 
 Looks L0 is static but DL changes e.g. `MainGrid_L0_X12Y17_DL6ABA6B9`. That must be an update or a revision of the cell.
 
