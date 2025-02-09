@@ -97,55 +97,13 @@ They are exported from CFG files (created by a proprietary GSC plugin). It'a pre
 
 Usually spawned as ESpawnType::Obj. Generally, there is a ton of `BP_NPC_*` classes in `WorldMap_WP.json` but their references to .cfg files are yet to find. Sidorovich seem to linked via `// BP_NPC_Sidorovich` comment in `50D530D64ECEC8C5C8499C95EA5BA59B.cfg`, there's a single reference to a blueprint in WorldMap.uasset.
 
-```json
-        {
-          "Key": "BP_NPC_Sidorovich_3217c273e24247d6",
-          "Value": "NavigationDataChunks_L0_X7Y48_DL0"
-        },
-```
-
 It also has `SpawnedPrototypeSID = Sidorovich` field. It's overlapped with a lot of other markers. The location is precise though, the underground bunker path really goes there and makes an U-turn. If you teleport to his marker's location (`XTeleportTo 443589.238372 654426.936737 -3010.04712`) you'll land precisely on his head.
 
 #### Stashes
 
 Stashes use generators to generate random items. Some things are completely scripted, e.g. the stash on top of the water tower (with SID `7E0BEBD44F766B65C019A1AF34907893`) does not have a generator, it's is filled in `QuestNodePrototypes\SQ01.cfg`:
 
-```cfg
-   Conditions : struct.begin
-      [0] : struct.begin
-         [0] : struct.begin
-            ConditionType = EQuestConditionType::ItemInContainer
-            ConditionComparance = EConditionComparance::Equal
-            TargetItemContainer = 7E0BEBD44F766B65C019A1AF34907893
-            ItemPrototypeSID : struct.begin
-               VariableType = EGlobalVariableType::String
-               VariableValue = RU_X4Scope_1
-            struct.end
-            ItemsCount : struct.begin
-               VariableType = EGlobalVariableType::Int
-               VariableValue = 0
-            struct.end
-         struct.end
-      struct.end
-```
-
-Generators refer to item prototypes that have their own `LocalizationSID`, e.g. `Stash_Blueprint_M860_Upgrade_1` generator refers to `ItemGeneratorPrototypes.cfg` and `Blueprint_M860_Upgrade_1` that refers to the `BlueprintPrototypes.cfg` record:
-
-```json
-    "Blueprint_M860_Upgrade_1": {
-      "refkey": "BlueprintTemplate",
-      "SID": "Blueprint_M860_Upgrade_1",
-      "LocalizationSID": "GunM860_Upgrade_Attachment_Mag",
-      "FittingWeaponsSIDs": {
-        "[0]": "GunM860_SG"
-      }
-    },
-```
-
-And finally in the string table there are two records related to `GunM860_Upgrade_Attachment_Mag`:
-
-*  "sid_upgrades_GunM860_Upgrade_Attachment_Mag_name": "Magazine Feed"
-*  "sid_upgrades_GunM860_Upgrade_Attachment_Mag_description": "The addition of a magazine feed allows for markedly faster reloading."
+Generators refer to item prototypes that have their own `LocalizationSID`, e.g. `Stash_Blueprint_M860_Upgrade_1` generator refers to `ItemGeneratorPrototypes.cfg` and `Blueprint_M860_Upgrade_1` that refers to the `BlueprintPrototypes.cfg` record, and finally in the string table there are two records related to `GunM860_Upgrade_Attachment_Mag`.
 
 #### Hubs
 
