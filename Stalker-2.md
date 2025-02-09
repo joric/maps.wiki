@@ -382,9 +382,7 @@ it should be on the roof above the pillow anomaly (`1E5622954B9C4C06EBAE87882B1E
 #### Doors
 
 Similar to personal items, all doors are in umap files, namely `BP_DoorView_C` and `BP_Stalker2Door_C` classes (the latter is rare).
-They have `bIsLocked` flag. 
-
-Console commands are "XUnlockDoor DoorUID" or "XOpenDoor DoorUID". Those commands may be an obsolete, most of Stalker 1 commands simply don't work for Stalker 2. I couldn't make those commands work neigher for door guid not for signal receivers guids.
+They have `bIsLocked` flag. `XUnlockDoor DoorUID` or `XOpenDoor DoorUID` don't seem to work on stalker 2 doors.
 
 Stalker 2 doors are controlled through signal components, mostly UnlockDoorReceiver and ReceiverOn (for bunker doors). Each of those signal components have its own guid. GFG files use Guid without dashes, e.g. `106B18EA-46E5BA51-380B878E6-ABB99DC` is mentioned in cfg files as `"SignalReceiverGuid": "106B18EA46E5BA51380B878E6ABB99DC"`. Some signals are connected internaly in UMAP files through buttons, levers and destructible padlocks.
 
