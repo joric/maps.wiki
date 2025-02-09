@@ -302,53 +302,11 @@ CA_lie_bed contextual action determines a usable bed, but not player's. There ar
 All those items are blueprint classes in .umap files, namely `BP_Bed_OnBed_C` and `BP_PlayerStash_C`.
 There are no references from .cfg files besides "PlayerStash" in `ItemContainerPrototypes.cfg` and multiple "AddToPlayerStash" flags.
 
-E.g. `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP/_Generated_/MainGrid_L0_X6Y38_DL0`:
-
-```json
-  {
-    "Type": "SkeletalMeshComponent",
-    "Name": "SkeletalMeshComponent",
-    "Outer": "BP_PlayerStash_C_UAID_00D861D9738D0AC601_1932023010",
-    "Class": "UScriptClass'SkeletalMeshComponent'",
-    "Template": {
-      "ObjectName": "SkeletalMeshComponent'Default__BP_PlayerStash_C:SkeletalMeshComponent'",
-      "ObjectPath": "/Game/GameLite/Blueprints/Interactable/ItemContainers/BP_PlayerStash.12"
-    },
-    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      "RelativeLocation": {
-        "X": 447012.34,
-        "Y": 653230.0,
-        "Z": -2798.65
-      },
-      "RelativeRotation": {
-        "Pitch": 0.0,
-        "Yaw": 94.08129,
-        "Roll": 0.0
-      },
-      "PrimaryComponentTick": {
-        "EndTickGroup": "ETickingGroup::TG_PostPhysics"
-      }
-    }
-  },
-```
-
-To find items you look for the partition section in the global map, e.g.
-
-* `/Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP.umap`:
-
-```json
-        {
-          "Key": "BP_PlayerStash_C_UAID_00D861FD685406C601_2081831329",
-          "Value": "MainGrid_L0_X12Y17_DL0"
-        },
-```
+To find items you look for the partition section in the global map (WorldMap_WP.umap).
 
 Then you look for the skeletal or static mesh component in the `MainGrid_L0_X12Y17_DL0` partition in the `_Generated_` folder.
 
-See the map location here: https://github.com/joric/stalker (it's Rookie Village, in Cordon region).
-
-Teleporting to items: https://www.reddit.com/r/stalker/comments/1h16xl0/uetools_teleportation_coordinates_for_personal/
+See the example map location here: https://github.com/joric/stalker (it's Rookie Village, in Cordon region).
 
 #### Scanners
 
@@ -357,21 +315,7 @@ Scanners are about the same as personal items, there are no scanner locations in
 #### Teleports
 
 There are blueprint classes `BP_Teleport_Portal_Bubble_C` (in .umap) that work as teleports.
-The teleports have EndPoint property, that is the target (uses relative coordinates): 
-
-```js
-  {
-    "Type": "BP_Teleport_Portal_Bubble_C",
-    "Name": "BP_Teleport_Portal_Bubble_C_UAID_30D042F7BCC8A5F901_1359435754",
-    // ...
-      "EndPoint": {
-        "Translation": {
-          "X": -5273.8975,
-          "Y": -5.0,
-          "Z": 312.0
-        }
-      },
-```
+The teleport blueprint has EndPoint property, that is the target (uses relative coordinates).
 
 There are also `BP_TeleportPlaceholder_C` classes, but they don't seem to have any representation in the world tiles. There are references to teleport placeholders, e.g. `B29F394A4F431CD6BD7FB7A1D6CBC683` refers to `BP_TeleportPointPlaceholder_C_UAID_2CF05D9D9CF6A6E501_1235471597`, but the exact 
 mechanics is yet unclear.
