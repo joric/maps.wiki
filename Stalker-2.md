@@ -186,7 +186,7 @@ Blueprint UAID looks like `BP_PlayerStash_C_UAID_00D861D9738D0AC601_1932023010`,
 
 #### Cells
 
-Cells only matter for Blueprint items, extracted from UMAP assets. All Blueprint items are mapped to cells via `WorldMap_WP.json`.
+Cells only matter for Blueprint items, extracted from UMAP assets. Blueprint items are mapped to cells in `WorldMap_WP.json`.
 
 The MainGrid cell may be calculated from latlng of the marker. The global L0 grid is 256x256 cells ranged from -128 to 128.
 
