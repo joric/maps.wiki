@@ -16,7 +16,7 @@ The PDA tileset is from 1.0.3. Markers were updated to 1.1.4.
 * Type `uetools_god` for god mode (needs UETools, https://www.nexusmods.com/stalker2heartofchornobyl/mods/64).
 * Bind C to noclip, `UETools_BindToggle C "XSetNoClipGSC true 1000" "XSetNoClipGSC false"`.
 * Use `XTeleportTo <x> <y> <z>` to jump to location, e.g. `XTeleportTo 446880 654920 -2150` (Rookie Village).
-* Use `XStartQuestNodeBySID` with door references to open, e.g. `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
+* Use quest references to doors to open doors, `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
 
 ## TODO
 
