@@ -165,7 +165,7 @@ Looks L0 is static but DL changes e.g. `MainGrid_L0_X12Y17_DL6ABA6B9`. That must
 It looks like different item types are located in different cell types. Entity number by cell type (from `WorldMap_WP.json`):
 
 Cell Type | Objects
----|---
+---|---:
 MainGrid| 9370
 Architecture| 6253
 Props| 13387
