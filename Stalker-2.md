@@ -22,6 +22,7 @@ The PDA tileset is from 1.0.3. Markers were updated to 1.1.4.
 
 * Better search with dropdown list, categories and layers.
 * Stash generators UI with player rank selector.
+* Quest graph highlighting on hover.
 
 ## Extracting Resources
 
