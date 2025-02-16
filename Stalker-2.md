@@ -141,6 +141,7 @@ Generators:
   "ERank::Master":{"max":0.8,"items":{"A045D":{"max":7,"weight":1,"min":3}},"min":0.1},
   "ERank::Experienced":{"max":0.8,"items":{"A045D":{"max":7,"weight":1,"min":3}},"min":0.1}
 },
+// refers to Cordon_MilitaryCheckpoint_StashGenerator1_C1EEB89C4D27EE16CAC1A2BC85378947
 "GamePass_Stash_ItemGenerator_Cheap": {
   "Sausage": {"max":2,"chance":0,"min":1},
   "Energetic":{"max":1,"weight":1,"min":1},
