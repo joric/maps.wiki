@@ -121,7 +121,7 @@ Comparing generators and real stuff:
   "spawns": [
     "StashMedicine_Smart",
     "Stash_Ammo_Smart_CommonRare",
-    "Master:Cordon_MilitaryCheckpoint_StashGenerator1_C1EEB89C4D27EE16CAC1A2BC85378947"
+    "Veteran:Cordon_MilitaryCheckpoint_StashGenerator1_C1EEB89C4D27EE16CAC1A2BC85378947"
   ]
 }
 ```
