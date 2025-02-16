@@ -247,16 +247,15 @@ E.g. the `SQ03_SendSignal_OpenHouse` subquest that opens a 2-state object (remov
 
 There are more interactive objects, such as BP_Lever, BP_Padlock, BP_Button, BP_Latch, BP_Valve. They use mechanics similar to keypads.
 
-
-
 ## Quests
+
+Quest names start from episode name then M for main quests, S for side quests.
 
 Examples:
 
 * `E01_MQ01` is the 1st quest ("sid_journal_E01_MQ01_Name": "There and Back Again")
 * `E02_MQ01` is the 2nd quest ("sid_journal_E02_MQ01_Name": "A Tough Awakening")
-
-Further paths are relative to `Stalker2/Content/GameLite/GameData`.
+* `E02_SQ01` is the side quest ("Zhorik" quests, no name in the string list)
 
 The `Scripts/OnGameLaunch/OnGameLaunchScripts.cfg` file seem to have all the quest sequence but commented out.
 
