@@ -273,7 +273,7 @@ The proper thing to do is to add quest references to items, akin to [[Fallout-Lo
 
 #### Quest Items
 
-Some items are tied to guests and added to stashed during quests via 
+Some items are tied to guests and added to stashed during quests via `EQuestNodeType::ItemAdd` nodes.
 
 The `EQ110_HermitPDA` is added to `06FA06464829ACE48D0D6CBBD1962021` backpack (that already has `EQ110_QSBIG_OtshelnikStash`) via quest connector `EQ110_P.cfg`. The action is `EQ110_P_ItemAdd_EQ110_HermitPDA` it has `NodeType = EQuestNodeType::ItemAdd` and `TargetQuestGuid = 06FA06464829ACE48D0D6CBBD1962021`.
 
