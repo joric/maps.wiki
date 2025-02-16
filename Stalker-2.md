@@ -128,7 +128,6 @@ Comparing generators and real stuff:
 }
 ```
 
-You can switch player rank with `XSwitchPlayerRank [Newbie|Veteran|Master|Experienced]`.
 
 Generators:
 
@@ -222,6 +221,11 @@ Generators:
 ```
 
 ![image](https://github.com/user-attachments/assets/3865674e-b765-4e7a-9ea5-d3ea3507793e)
+
+Looks like there's a discrepancy, GrenadeRGD5 only can obtained by Veteran but we get it from the beginning of the game always.
+Either rank in `ItemGeneratorSettings` doesn't really check for rank or it checks in reverse.
+
+You can switch player rank with `XSwitchPlayerRank [Newbie|Veteran|Master|Experienced]`.
 
 #### Hubs
 
