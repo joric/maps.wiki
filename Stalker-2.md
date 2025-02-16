@@ -19,6 +19,8 @@ The PDA tileset is from 1.0.3. Markers were updated to 1.1.4.
 * Use quest references to doors to open doors, e.g. `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
 * Start quests with `XStartQuest` (`XStartQuest E08_MQ03`), finish with `XDKFinishQuest` (`XDKFinishQuest E08_MQ01 true`).
 
+More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
+
 ## TODO
 
 * Better search with autocomplete, categories and layers.
