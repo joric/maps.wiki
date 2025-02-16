@@ -152,6 +152,7 @@ Generators:
     "ArmyMedkit":{"min":1,"max":1,"weight":1},
     "Bandage":{"min":1,"max":2,"weight":1},
     "Antirad":{"min":1,"max":1,"weight":5}}}},
+
 "Stash_Ammo_Smart_CommonRare":{
   "ERank::Newbie":{"min":0.1,"max":0.8,"items":{
     "A012D":{"min":1,"max":3,"weight":1},
