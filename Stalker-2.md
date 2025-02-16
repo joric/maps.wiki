@@ -222,8 +222,7 @@ Generators:
 
 ![image](https://github.com/user-attachments/assets/3865674e-b765-4e7a-9ea5-d3ea3507793e)
 
-Looks like there's a discrepancy, GrenadeRGD5 only can obtained by Veteran but we get it from the beginning of the game.
-Either rank in `ItemGeneratorSettings` doesn't really check for rank or it checks in reverse. Also it may check either hidden player rank or game difficulty level. You can switch player rank with `XSwitchPlayerRank [Newbie|Veteran|Master|Experienced]` and separately set game difficulty in menu at any time.
+Looks like GrenadeRGD5 only can be obtained by Veteran. It's unclear either rank in `ItemGeneratorSettings` checks for the hidden player rank or it checks for the game difficulty level. You can switch player rank with `XSwitchPlayerRank [Newbie|Veteran|Master|Experienced]` and separately set game difficulty in menu at any time.
 
 #### Hubs
 
