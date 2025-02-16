@@ -132,19 +132,9 @@ You can switch player rank with `XSwitchPlayerRank [Newbie|Veteran|Master|Experi
 
 Generators:
 
+`{"StashMedicine_Smart":{"ERank::Newbie":{"count":5,"min":0.1,"max":0.7,"items":{"Medkit":{"min":1,"max":1,"weight":1},"Bandage":{"min":1,"max":2,"weight":1}}},"ERank::Experienced":{"count":2,"min":0.1,"max":0.7,"items":{"Medkit":{"min":1,"max":1,"weight":1},"Bandage":{"min":1,"max":2,"weight":1},"Antirad":{"min":1,"max":1,"weight":1}}},"ERank::Veteran":{"count":3,"min":0.1,"max":0.7,"items":{"Medkit":{"min":1,"max":1,"weight":5},"ArmyMedkit":{"min":1,"max":1,"weight":1},"Bandage":{"min":2,"max":3,"weight":1},"Antirad":{"min":1,"max":1,"weight":1}}},"ERank::Master":{"count":3,"min":0.1,"max":0.7,"items":{"Medkit":{"min":1,"max":1,"weight":4},"ArmyMedkit":{"min":1,"max":1,"weight":1},"Bandage":{"min":1,"max":2,"weight":1},"Antirad":{"min":1,"max":1,"weight":5}}}},"Stash_Ammo_Smart_CommonRare":{"ERank::Newbie":{"min":0.1,"max":0.8,"items":{"A012D":{"min":1,"max":3,"weight":1},"A545D":{"min":10,"max":15,"weight":1},"A919D":{"min":10,"max":15,"weight":1},"A045D":{"min":3,"max":7,"weight":1}}},"ERank::Experienced":{"min":0.1,"max":0.8,"items":{"A012D":{"min":1,"max":3,"weight":1},"A545D":{"min":10,"max":15,"weight":1},"A919D":{"min":10,"max":15,"weight":1},"A556D":{"min":10,"max":15,"weight":1},"A045D":{"min":3,"max":7,"weight":1}}},"ERank::Veteran":{"min":0.1,"max":0.8,"items":{"A918D":{"min":10,"max":15,"weight":1},"A545D":{"min":10,"max":15,"weight":5},"A545A":{"min":10,"max":15,"weight":0},"A762SniperD":{"min":5,"max":7,"weight":5},"A762SniperA":{"min":5,"max":7,"weight":0},"A762SniperS":{"min":5,"max":7,"weight":0},"A012D":{"min":4,"max":5,"weight":10},"A012A":{"min":4,"max":5,"weight":0},"A012E":{"min":3,"max":4,"weight":0},"A762D":{"min":10,"max":15,"weight":5},"A762A":{"min":10,"max":15,"weight":0},"A762E":{"min":10,"max":15,"weight":0},"A556D":{"min":10,"max":15,"weight":1},"A045D":{"min":3,"max":7,"weight":1}}},"ERank::Master":{"min":0.1,"max":0.8,"items":{"A918D":{"min":10,"max":15,"weight":5},"A918A":{"min":10,"max":15,"weight":1},"A545D":{"min":10,"max":15,"weight":5},"A545A":{"min":10,"max":15,"weight":0},"A545E":{"min":10,"max":15,"weight":0},"A939D":{"min":10,"max":15,"weight":5},"A939A":{"min":10,"max":15,"weight":0},"A939S":{"min":10,"max":15,"weight":1},"A939E":{"min":10,"max":15,"weight":0},"A762SniperD":{"min":4,"max":7,"weight":5},"A762SniperA":{"min":4,"max":7,"weight":0},"A762SniperS":{"min":4,"max":7,"weight":0},"A012D":{"min":3,"max":4,"weight":5},"A012A":{"min":3,"max":4,"weight":1},"A012E":{"min":3,"max":4,"weight":0},"A762D":{"min":20,"max":25,"weight":5},"A762A":{"min":20,"max":25,"weight":0},"A762E":{"min":20,"max":25,"weight":0},"A556D":{"min":10,"max":15,"weight":1},"A045D":{"min":3,"max":7,"weight":1}}}}}`
+
 ```
-"StashMedicine_Smart":{
-  "ERank::Newbie":{"count":5,"max":0.7,"items":{"Bandage":{"max":2,"weight":1,"min":1}},"min":0.1},
-  "ERank::Veteran":{"count":3,"max":0.7,"items":{"Antirad":{"max":1,"weight":1,"min":1}},"min":0.1},
-  "ERank::Master":{"count":3,"max":0.7,"items":{"Antirad":{"max":1,"weight":5,"min":1}},"min":0.1},
-  "ERank::Experienced":{"count":2,"max":0.7,"items":{"Antirad":{"max":1,"weight":1,"min":1}},"min":0.1}
-},
-"Stash_Ammo_Smart_CommonRare": {
-  "ERank::Newbie":{"max":0.8,"items":{"A045D":{"max":7,"weight":1,"min":3}},"min":0.1},
-  "ERank::Veteran":{"max":0.8,"items":{"A045D":{"max":7,"weight":1,"min":3}},"min":0.1},
-  "ERank::Master":{"max":0.8,"items":{"A045D":{"max":7,"weight":1,"min":3}},"min":0.1},
-  "ERank::Experienced":{"max":0.8,"items":{"A045D":{"max":7,"weight":1,"min":3}},"min":0.1}
-},
 // refers to Cordon_MilitaryCheckpoint_StashGenerator1_C1EEB89C4D27EE16CAC1A2BC85378947
 "GamePass_Stash_ItemGenerator_Cheap": {
   "Sausage": {"max":2,"chance":0,"min":1},
