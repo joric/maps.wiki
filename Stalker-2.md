@@ -121,17 +121,42 @@ Comparing generators and real stuff:
   "spawns": [
     "StashMedicine_Smart",
     "Stash_Ammo_Smart_CommonRare",
-    "2:Cordon_MilitaryCheckpoint_StashGenerator1_C1EEB89C4D27EE16CAC1A2BC85378947"
+    "Master:Cordon_MilitaryCheckpoint_StashGenerator1_C1EEB89C4D27EE16CAC1A2BC85378947"
   ]
 }
 ```
 
+Generators:
+
 ```
-{
-  "GamePass_Stash_ItemGenerator_Cheap":{"Sausage":{"max":2,"chance":0,"min":1},"Energetic":{"max":1,"weight":1,"min":1},"CannedFood":{"max":1,"weight":3,"min":1},"Vodka":{"max":1,"chance":0.3,"min":1},"A918D":{"max":3,"weight":40,"min":2},"A919D":{"max":7,"weight":30,"min":5},"Water":{"max":1,"weight":4,"min":1},"Bandage":{"max":2,"chance":0.2,"min":1},"GrenadeRGD5":{"max":1,"chance":0.1,"min":1},"Medkit":{"max":1,"chance":0.3,"min":1},"A012D":{"max":3,"weight":30,"min":2},"Milk":{"max":1,"weight":1,"min":1},"Bread":{"max":2,"chance":0,"min":1}},
-"Stash_Ammo_Smart_CommonRare":{"ERank::Newbie":{"max":0.8,"items":{"A045D":{"max":7,"weight":1,"min":3}},"min":0.1},"ERank::Veteran":{"max":0.8,"items":{"A045D":{"max":7,"weight":1,"min":3}},"min":0.1},"ERank::Master":{"max":0.8,"items":{"A045D":{"max":7,"weight":1,"min":3}},"min":0.1},"ERank::Experienced":{"max":0.8,"items":{"A045D":{"max":7,"weight":1,"min":3}},"min":0.1}},
-"StashMedicine_Smart":{"ERank::Newbie":{"count":5,"max":0.7,"items":{"Bandage":{"max":2,"weight":1,"min":1}},"min":0.1},"ERank::Veteran":{"count":3,"max":0.7,"items":{"Antirad":{"max":1,"weight":1,"min":1}},"min":0.1},"ERank::Master":{"count":3,"max":0.7,"items":{"Antirad":{"max":1,"weight":5,"min":1}},"min":0.1},"ERank::Experienced":{"count":2,"max":0.7,"items":{"Antirad":{"max":1,"weight":1,"min":1}},"min":0.1}}
-}
+"StashMedicine_Smart":{
+  "ERank::Newbie":{"count":5,"max":0.7,"items":{"Bandage":{"max":2,"weight":1,"min":1}},"min":0.1},
+  "ERank::Veteran":{"count":3,"max":0.7,"items":{"Antirad":{"max":1,"weight":1,"min":1}},"min":0.1},
+  "ERank::Master":{"count":3,"max":0.7,"items":{"Antirad":{"max":1,"weight":5,"min":1}},"min":0.1},
+  "ERank::Experienced":{"count":2,"max":0.7,"items":{"Antirad":{"max":1,"weight":1,"min":1}},"min":0.1}
+},
+"Stash_Ammo_Smart_CommonRare": {
+  "ERank::Newbie":{"max":0.8,"items":{"A045D":{"max":7,"weight":1,"min":3}},"min":0.1},
+  "ERank::Veteran":{"max":0.8,"items":{"A045D":{"max":7,"weight":1,"min":3}},"min":0.1},
+  "ERank::Master":{"max":0.8,"items":{"A045D":{"max":7,"weight":1,"min":3}},"min":0.1},
+  "ERank::Experienced":{"max":0.8,"items":{"A045D":{"max":7,"weight":1,"min":3}},"min":0.1}
+},
+"GamePass_Stash_ItemGenerator_Cheap": {
+  "Sausage": {"max":2,"chance":0,"min":1},
+  "Energetic":{"max":1,"weight":1,"min":1},
+  "CannedFood":{"max":1,"weight":3,"min":1},
+  "Vodka":{"max":1,"chance":0.3,"min":1},
+  "A918D":{"max":3,"weight":40,"min":2},
+  "A919D":{"max":7,"weight":30,"min":5},
+  "Water":{"max":1,"weight":4,"min":1},
+  "Bandage":{"max":2,"chance":0.2,"min":1},
+  "GrenadeRGD5":{"max":1,"chance":0.1,"min":1},
+  "Medkit":{"max":1,"chance":0.3,"min":1},
+  "A012D":{"max":3,"weight":30,"min":2},
+  "Milk":{"max":1,"weight":1,"min":1},
+  "Bread":{"max":2,"chance":0,"min":1}
+},
+
 ```
 
 ![image](https://github.com/user-attachments/assets/3865674e-b765-4e7a-9ea5-d3ea3507793e)
