@@ -128,6 +128,8 @@ Comparing generators and real stuff:
 }
 ```
 
+You can switch player rank with `XSwitchPlayerRank [Newbie|Veteran|Master|Experienced]`.
+
 Generators:
 
 ```
