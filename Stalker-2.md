@@ -249,13 +249,15 @@ There are more interactive objects, such as BP_Lever, BP_Padlock, BP_Button, BP_
 
 ## Quests
 
-Quest names start from episode name then M for main quests, S for side quests.
+Quest names start from episode name then M for main quests, S for side quests. There are orphaned quests, such as `EQ14`.
 
 Examples:
 
 * `E01_MQ01` is the 1st quest ("sid_journal_E01_MQ01_Name": "There and Back Again")
 * `E02_MQ01` is the 2nd quest ("sid_journal_E02_MQ01_Name": "A Tough Awakening")
 * `E02_SQ01` is the side quest ("Zhorik" quests, no name in the string list)
+
+There are two folders, `QuestPrototypes` contains name definitions, `QuestNodePrototypes` contains quest graph.
 
 The `Scripts/OnGameLaunch/OnGameLaunchScripts.cfg` file seem to have all the quest sequence but commented out.
 
