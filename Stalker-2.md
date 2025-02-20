@@ -1,7 +1,6 @@
 The PDA tileset is from 1.0.3. Markers were updated to 1.1.4. 
 
-* https://joric.github.io/stalker/ Maptalks OpenGL version (WIP)
-* https://github.com/joric/stalker/ Source code
+* https://joric.github.io/stalker/ Maptalks OpenGL version (from https://github.com/joric/stalker/)
 
 ## Usage
 
