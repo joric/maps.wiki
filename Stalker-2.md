@@ -310,7 +310,7 @@ To find items you look for the partition section in the global map (WorldMap_WP.
 
 Then you look for the skeletal or static mesh component in the `MainGrid_L0_X12Y17_DL0` partition in the `_Generated_` folder.
 
-See the example map location here: https://github.com/joric/stalker (it's Rookie Village, in Cordon region).
+See example player bed (`BP_Bed_OnBed_C_UAID_00D861D9738D0AC601_1977297011`) and player stash (`BP_PlayerStash_C_UAID_00D861D9738D0AC601_1932023010`) in Rookie Village, Cordon region.
 
 #### Scanners
 
