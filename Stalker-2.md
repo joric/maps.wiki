@@ -3,7 +3,7 @@ The PDA tileset is from 1.0.3. Markers were updated to 1.1.4.
 * Live map (Maptalks-GL version): https://joric.github.io/stalker/
 * Source code: https://github.com/joric/stalker/
 
-### Maptalks Issues
+## Maptalks Issues
 
 * https://github.com/maptalks/maptalks.js/issues/2486 Altitude option
 * https://github.com/maptalks/maptalks.js/issues/2488 Markers depth (closed)
