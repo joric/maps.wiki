@@ -442,9 +442,9 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 ### Maptalks Issues
 
 * https://github.com/maptalks/maptalks.js/issues/2486 Altitude option
-* https://github.com/maptalks/maptalks.js/issues/2488 Markers depth
+* https://github.com/maptalks/maptalks.js/issues/2488 Markers depth (closed)
 * https://github.com/maptalks/maptalks.js/issues/2493 Vertical lines
-* https://github.com/maptalks/maptalks.js/issues/2495 Blurry popups
+* https://github.com/maptalks/maptalks.js/issues/2495 Blurry popups (closed)
 * https://github.com/maptalks/maptalks.js/issues/2506 Mobile issues
 
 ### Reddit
