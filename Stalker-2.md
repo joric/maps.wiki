@@ -3,6 +3,14 @@ The PDA tileset is from 1.0.3. Markers were updated to 1.1.4.
 * Live map (Maptalks-GL version): https://joric.github.io/stalker/
 * Source code: https://github.com/joric/stalker/
 
+### Maptalks Issues
+
+* https://github.com/maptalks/maptalks.js/issues/2486 Altitude option
+* https://github.com/maptalks/maptalks.js/issues/2488 Markers depth (closed)
+* https://github.com/maptalks/maptalks.js/issues/2493 Vertical lines
+* https://github.com/maptalks/maptalks.js/issues/2495 Blurry popups (closed)
+* https://github.com/maptalks/maptalks.js/issues/2506 Mobile issues
+
 ## Usage
 
 * Use search to find stuff (searches in currently selected language across all fields).
@@ -438,14 +446,6 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 7) if you add a subgenerator with a non-existing sid to a generator, it will just be ignored! No crash. This means that we can add all the subgenerators we need to the original file in one mod, and add implementations of these generators in other mods, and in an optional order. And it will work! And it's better if different modders have their own calls in the generators, rather than trying to override the same file.
 
 ## References
-
-### Maptalks Issues
-
-* https://github.com/maptalks/maptalks.js/issues/2486 Altitude option
-* https://github.com/maptalks/maptalks.js/issues/2488 Markers depth (closed)
-* https://github.com/maptalks/maptalks.js/issues/2493 Vertical lines
-* https://github.com/maptalks/maptalks.js/issues/2495 Blurry popups (closed)
-* https://github.com/maptalks/maptalks.js/issues/2506 Mobile issues
 
 ### Reddit
 
