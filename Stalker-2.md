@@ -115,6 +115,8 @@ It also has `SpawnedPrototypeSID = Sidorovich` field. It's overlapped with a lot
 
 Stashes use generators to generate random items. Some things are completely scripted, e.g. the stash on top of the water tower (with SID `7E0BEBD44F766B65C019A1AF34907893`) does not have a generator, it's is filled in `QuestNodePrototypes\SQ01.cfg`:
 
+##### Generators
+
 Generators refer to item prototypes that have their own `LocalizationSID`, e.g. `Stash_Blueprint_M860_Upgrade_1` generator refers to `ItemGeneratorPrototypes.cfg` and `Blueprint_M860_Upgrade_1` that refers to the `BlueprintPrototypes.cfg` record, and finally in the string table there are two records related to `GunM860_Upgrade_Attachment_Mag`.
 
 Comparing generators and real stuff:
