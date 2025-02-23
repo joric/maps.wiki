@@ -371,8 +371,9 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 * [S2GUITools Items Creator](https://discord.com/channels/912320241713958912/1309182885756145685/13200940259691724900) ([invite](https://discord.gg/8qg377vE54)) ([image](https://github.com/user-attachments/assets/98487841-c0ee-45e8-86ea-da63a14477d1)) a new tool for creating consumables (in progress)
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/1179 Stalker 2 Desolation Mod
 
-### My maps
+### Related maps
 
+* https://mapgenie.io/stalker-2-heart-of-chornobyl/maps/the-zone/
 * https://github.com/joric/stalker2_tileset/wiki/
 * https://github.com/joric/maps/wiki/Fallout-London/
 * https://joric.github.io/supraland/3d/
