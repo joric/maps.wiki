@@ -113,9 +113,9 @@ It also has `SpawnedPrototypeSID = Sidorovich` field. It's overlapped with a lot
 
 #### Stashes
 
-Stashes use generators to generate random items. Some things are completely scripted, e.g. the stash on top of the water tower (with SID `7E0BEBD44F766B65C019A1AF34907893`) does not have a generator, it's is filled in `QuestNodePrototypes\SQ01.cfg`:
+Stashes use generators to generate random items. Some things are completely scripted, e.g. the stash on top of the water tower (with SID `7E0BEBD44F766B65C019A1AF34907893`) does not have a generator, it's is filled in `QuestNodePrototypes\SQ01.cfg`.
 
-##### Generators
+#### Generators
 
 Comparing generators and real stuff:
 
