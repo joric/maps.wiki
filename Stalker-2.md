@@ -117,8 +117,6 @@ Stashes use generators to generate random items. Some things are completely scri
 
 ##### Generators
 
-Generators refer to item prototypes that have their own `LocalizationSID`, e.g. `Stash_Blueprint_M860_Upgrade_1` generator refers to `ItemGeneratorPrototypes.cfg` and `Blueprint_M860_Upgrade_1` that refers to the `BlueprintPrototypes.cfg` record, and finally in the string table there are two records related to `GunM860_Upgrade_Attachment_Mag`.
-
 Comparing generators and real stuff:
 
 ```js
@@ -141,6 +139,10 @@ Comparing generators and real stuff:
 ![image](https://github.com/user-attachments/assets/3865674e-b765-4e7a-9ea5-d3ea3507793e)
 
 Looks like GrenadeRGD5 only can be obtained by Veteran. Rank in `ItemGeneratorSettings` supposed to check for the player rank (which is NOT shown in the game). Game difficulty is given separately in the generator 'Diff' field, it does not affect the player rank. You can switch player rank with `XSwitchPlayerRank [Newbie|Veteran|Master|Experienced]` and separately set game difficulty in menu at any time.
+
+#### Upgrades
+
+Upgrades refer to item prototypes that have their own `LocalizationSID`, e.g. `Stash_Blueprint_M860_Upgrade_1` generator refers to `ItemGeneratorPrototypes.cfg` and `Blueprint_M860_Upgrade_1` that refers to the `BlueprintPrototypes.cfg` record, and finally in the string table there are two records related to `GunM860_Upgrade_Attachment_Mag`.
 
 #### Hubs
 
