@@ -374,7 +374,7 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 * https://joric.github.io/supraland/3d/
 * https://joric.github.io/stalker/
 
-## Maptalks Issues
+### Maptalks Issues
 
 * https://github.com/maptalks/maptalks.js/issues/2486 Altitude option
 * https://github.com/maptalks/maptalks.js/issues/2488 Markers depth (closed)
