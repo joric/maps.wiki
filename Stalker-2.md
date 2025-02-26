@@ -381,4 +381,4 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 * https://github.com/maptalks/maptalks.js/issues/2493 Vertical lines
 * https://github.com/maptalks/maptalks.js/issues/2495 Blurry popups (closed)
 * https://github.com/maptalks/maptalks.js/issues/2506 Mobile issues
-* https://github.com/maptalks/maptalks.js/issues/2509 Mouse pics wrong marker
+* https://github.com/maptalks/maptalks.js/issues/2509 Mouse picks wrong marker
