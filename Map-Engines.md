@@ -146,7 +146,7 @@ Proprietary commercial license, wants your credit card for the API key.
 
 * https://github.com/maplibre/maplibre-gl-js/
 
-Tough API. Doesn't seem to support CRS customization.
+Tough API. Doesn't seem to support CRS customization ([#3890](https://github.com/maplibre/maplibre-gl-js/issues/3890)).
 
 ## References
 
