@@ -5,12 +5,12 @@ The PDA tileset is from 1.0.3. Markers were updated to 1.1.4.
 
 ## Maptalks Issues
 
-* https://github.com/maptalks/maptalks.js/issues/2486 Altitude option (closed)
 * https://github.com/maptalks/maptalks.js/issues/2488 Markers depth (closed)
 * https://github.com/maptalks/maptalks.js/issues/2493 Vertical lines disappear
 * https://github.com/maptalks/maptalks.js/issues/2495 Blurry popups (closed)
 * https://github.com/maptalks/maptalks.js/issues/2506 Mobile issues
 * https://github.com/maptalks/maptalks.js/issues/2509 Wrong marker in mouse events
+* https://github.com/maptalks/maptalks.js/issues/2510 enableAltitude option
 
 ## Usage
 
