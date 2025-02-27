@@ -10,7 +10,7 @@ The PDA tileset is from 1.0.3. Markers were updated to 1.1.4.
 * https://github.com/maptalks/maptalks.js/issues/2495 Blurry popups (closed)
 * https://github.com/maptalks/maptalks.js/issues/2506 Mobile issues
 * https://github.com/maptalks/maptalks.js/issues/2509 Wrong marker
-* https://github.com/maptalks/maptalks.js/issues/2510 enableAltitude option
+* https://github.com/maptalks/maptalks.js/issues/2510 Altitude option
 
 ## Usage
 
