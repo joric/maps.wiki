@@ -290,7 +290,7 @@ There are more interactive objects, such as BP_Lever, BP_Padlock, BP_Button, BP_
 
 ### Photos
 
-Developer photos are located in umap as BP_Photos blueprints (there are 256 of them). Use texture maps in `Stalker2/Content/_Stalker_2/props/posters/Materials/` and textures in `Stalker2/Content/_Stalker_2/props/posters/Textures` (you can export them in FModel). Photos seem unmarked and untitled, just the material and the image index in the texture atlas. There are two 4096x4096 textures that use 14x7 grid, calculating image position in the atlas is trivial. See https://joric.github.io/stalker#F43BD864B6C0502702_1495178811 for the Grigorovich photo.
+Developer photos are located in umap as BP_Photos blueprints. Textures are in `Stalker2/Content/_Stalker_2/props/posters/Textures` (you can export them in FModel). Photos seem unmarked and untitled, just the material and the image index in the texture atlas. There are two 4096x4096 textures that use 14x7 grid, calculating image position in the atlas is trivial. See https://joric.github.io/stalker#F43BD864B6C0502702_1495178811 for the Grigorovich photo.
 
 ## Quests
 
