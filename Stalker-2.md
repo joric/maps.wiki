@@ -286,9 +286,11 @@ E.g. the `SQ03_SendSignal_OpenHouse` subquest that opens a 2-state object (remov
 
 There are more interactive objects, such as BP_Lever, BP_Padlock, BP_Button, BP_Latch, BP_Valve. They use mechanics similar to keypads.
 
-#### Photos
+## Easter Eggs
 
-Developer photos are easter eggs (you can check them out on the Mapgenie map). Located on the map as BP_Photos blueprints (there are 256 of them). Use texture maps in `Stalker2/Content/_Stalker_2/props/posters/Materials/` and textures in `Stalker2/Content/_Stalker_2/props/posters/Textures` (you can export them in FModel). Photos seem unmarked and untitled, just the material and the image index in the texture atlas. There are two 4096x4096 textures that use 14x7 grid, calculating image position in the atlas is trivial. See https://joric.github.io/stalker#F43BD864B6C0502702_1495178811 for the Grigorovich junior photo. Photos are not labeled, unfortnately.
+### Photos
+
+Developer photos are easter eggs (you can check them out on the Mapgenie map). Located in umap as BP_Photos blueprints (there are 256 of them). Use texture maps in `Stalker2/Content/_Stalker_2/props/posters/Materials/` and textures in `Stalker2/Content/_Stalker_2/props/posters/Textures` (you can export them in FModel). Photos seem unmarked and untitled, just the material and the image index in the texture atlas. There are two 4096x4096 textures that use 14x7 grid, calculating image position in the atlas is trivial. See https://joric.github.io/stalker#F43BD864B6C0502702_1495178811 for the Grigorovich junior photo. Photos are not labeled, unfortnately.
 
 ## Quests
 
