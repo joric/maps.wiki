@@ -47,7 +47,13 @@ I've benchmarked a bunch of mods that speed up the game. This test runs on a "ho
 
 It's also recommended to disable weapon debris (you can do it in the graphics settings of the Fallout 4 launcher).
 
-## Misc
+## Development
+
+### TL;DR
+
+* Put `Export Markers.fo4pas` into FO4Edit scripts directory
+* Run FO4Edit, Press Ctrl+D to export markers
+* To add entities, see the script source
 
 ### Images
 
