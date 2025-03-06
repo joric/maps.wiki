@@ -385,6 +385,10 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 * https://mapgenie.io/stalker-2-heart-of-chornobyl/maps/the-zone/
 * https://stalker-map.online/map/hoc
 * https://gamevlg.com/stalker-2/maps
+* https://www.gamerguides.com/stalker-2-heart-of-chornobyl/maps/the-zone-map
+
+### My maps
+
 * https://github.com/joric/stalker2_tileset/wiki/
 * https://github.com/joric/maps/wiki/Fallout-London/
 * https://joric.github.io/supraland/3d/
