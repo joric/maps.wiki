@@ -53,7 +53,7 @@ It's also recommended to disable weapon debris (you can do it in the graphics se
 
 * Put `Export Markers.fo4pas` into FO4Edit scripts directory
 * Run FO4Edit, Press Ctrl+D to export markers
-* To find entities, run the game, use `player.moveto <ref_id>` to teleport, click on item, see item id
+* To find entities, run the game, use `player.moveto <ref_id>` to teleport, open console, click item, see id
 * To add entities, search for item id in FO4Edit, see the script source
 
 ### Images
