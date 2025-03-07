@@ -23,7 +23,7 @@ The map was updated to Fallout London 1.02 (2024-10-18).
 
 Fallout 4 has console commands, allowing to travel (press <kbd>`</kbd> in the game to open console).
 
-* Use `tgm` for god mode, `sgtm <multiplier>` to speed up time and skip cutscenes, `set gamehour to <int>` to set day time.
+* Use `tgm` for god mode, `sgtm <multiplier>` to fast forward cutscenes, `set gamehour to <hour>` to set day time.
 * Teleport to any marker (or the item) with `player.moveto <RefID>` (click crosshair icon in the popup to copy RefID).
 * If RefID doesn't work when you're trying to jump to the item, get close to the location, so the item spawns first.
 * Get items with `player.additem <FormID> <Quantity>` or `player.placeatme <FormID>` (click # icon to copy FormID).
