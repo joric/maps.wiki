@@ -14,6 +14,8 @@ An advanced graphical module editor for Bethesda Games. Written in Delphi and us
 
 * https://github.com/matortheeternal/TES5EditScripts (mator's xEdit scripts collection)
 
+(Fallout 4 version is called [FO4Edit](https://www.nexusmods.com/fallout4/mods/2737))
+
 ### zEdit
 
 * https://github.com/z-edit
