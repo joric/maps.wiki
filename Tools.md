@@ -6,15 +6,13 @@ Tools for Creation Engine used in Bethesda games (Skyrim, Fallout 4, Fallout Lon
 
 ### xEdit
 
-* https://github.com/TES5Edit/TES5Edit
+* https://github.com/TES5Edit/TES5Edit (Fallout 4 version is called [FO4Edit](https://www.nexusmods.com/fallout4/mods/2737))
 * https://tes5edit.github.io (Documentation)
 * https://www.nexusmods.com/fallout4/mods/2737/ (xEdit on Nexus Mods, bundled with tools)
 
 An advanced graphical module editor for Bethesda Games. Written in Delphi and uses Pascal scripting.
 
 * https://github.com/matortheeternal/TES5EditScripts (mator's xEdit scripts collection)
-
-(Fallout 4 version is called [FO4Edit](https://www.nexusmods.com/fallout4/mods/2737))
 
 ### zEdit
 
