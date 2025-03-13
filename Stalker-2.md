@@ -3,15 +3,6 @@ The PDA tileset is from 1.0.3. Markers were updated to 1.1.4.
 * Live map: https://joric.github.io/stalker/
 * Source: https://github.com/joric/stalker/
 
-## Maptalks Issues
-
-* https://github.com/maptalks/maptalks.js/issues/2488 Markers depth (closed)
-* https://github.com/maptalks/maptalks.js/issues/2493 Vertical lines
-* https://github.com/maptalks/maptalks.js/issues/2495 Blurry popups (closed)
-* https://github.com/maptalks/maptalks.js/issues/2506 Mobile issues
-* https://github.com/maptalks/maptalks.js/issues/2509 Wrong marker
-* https://github.com/maptalks/maptalks.js/issues/2510 Altitude option
-
 ## Usage
 
 * Use search to find stuff (searches in currently selected language across all fields).
@@ -393,3 +384,12 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 * https://github.com/joric/maps/wiki/Fallout-London/
 * https://joric.github.io/supraland/3d/
 * https://joric.github.io/stalker/
+
+### Maptalks Issues
+
+* https://github.com/maptalks/maptalks.js/issues/2488 Markers depth (closed)
+* https://github.com/maptalks/maptalks.js/issues/2493 Vertical lines
+* https://github.com/maptalks/maptalks.js/issues/2495 Blurry popups (closed)
+* https://github.com/maptalks/maptalks.js/issues/2506 Mobile issues
+* https://github.com/maptalks/maptalks.js/issues/2509 Wrong marker
+* https://github.com/maptalks/maptalks.js/issues/2510 Altitude option
