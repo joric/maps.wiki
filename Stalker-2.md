@@ -32,10 +32,12 @@ More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=33
 * Download [FModel](https://fmodel.app/), add undetected game, UE5_1 (you have to set the engine to 5.1, later versions are incompatible).
 * Add AES key (Directory - AES): `0x33A604DF49A07FFD4A4C919962161F5C35A134D37EFA98DB37A34F6450D7D386`
 * Add mapping (Settings - General - Local Mapping File): [.usmap Mappings file](https://www.nexusmods.com/stalker2heartofchornobyl/mods/116).
-* Select all packages (pack, utoc, etc), press "Load". The game directory tree appears in "Folders".
-* For binary resources in the object root (e.g. cfg files) select object in the tree, press packages.
-* Use "export Raw Data" to save. Exported resources appear in the "Exports" directory by default.
-* Half of the items are in umap files rather than in cfg files, see [[Blueprint items|Stalker-2#blueprint-items]].
+* Select all packages (pack, utoc, etc), press "Load". The game directory tree appears in "Folders", use mouse context menu.
+* Export Stalker2/Content/GameLite/GameData (as raw data)
+* Export Stalker2/Content/GameLite/DLCGameData (as raw data)
+* Export Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap (as json)
+* Export Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures (as textures)
+* Run `build_markers.py` to build markers, `build_sprites.py` to build sprites.
 
 ## Localization
 
