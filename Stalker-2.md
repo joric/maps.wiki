@@ -27,7 +27,7 @@ More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=33
 * Stash generators UI with player rank selector.
 * Quests graph.
 
-## Extracting Resources
+## Development
 
 * Download [FModel](https://fmodel.app/), add undetected game, UE5_1 (you have to set the engine to 5.1, later versions are incompatible).
 * Add AES key (Directory - AES): `0x33A604DF49A07FFD4A4C919962161F5C35A134D37EFA98DB37A34F6450D7D386`
