@@ -37,7 +37,7 @@ More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=33
 * Export Stalker2/Content/GameLite/DLCGameData (as raw data/uasset)
 * Export Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap (as json, may take a while)
 * Export Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures (as textures)
-* Run `build_markers.py` to build markers, `build_sprites.py` to build sprites.
+* Delete cache.json, run `build_markers.py` to build markers, `build_sprites.py` to build sprites.
 
 ## Localization
 
