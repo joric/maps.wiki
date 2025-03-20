@@ -33,10 +33,9 @@ More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=33
 * Add AES key (Directory - AES): `0x33A604DF49A07FFD4A4C919962161F5C35A134D37EFA98DB37A34F6450D7D386`
 * Add mapping (Settings - General - Local Mapping File): [.usmap Mappings file](https://www.nexusmods.com/stalker2heartofchornobyl/mods/116).
 * Select all packages (pack, utoc, etc), press "Load". The game directory tree appears in "Folders", use mouse context menu.
-* Export Stalker2/Content/GameLite/GameData (as raw data/uasset)
-* Export Stalker2/Content/GameLite/DLCGameData (as raw data/uasset)
-* Export Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap (as json, may take a while)
+* Export Stalker2/Content/GameLite/GameData and DLCGameData (as raw data/uasset)
 * Export Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures (as textures)
+* Export Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap (as json, may take a while)
 * Run `build_markers.py` to build markers (delete `cache.json` if exists), `build_sprites.py` to build sprites.
 
 ## Localization
