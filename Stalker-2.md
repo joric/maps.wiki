@@ -1,4 +1,4 @@
-The PDA tileset is from 1.0.3. Markers were updated to 1.3 (2025-03-19).
+The PDA tileset is from 1.0.3 (it doesn't seem to be updated in the game). Markers were updated to 1.3 (2025-03-19).
 
 * Live map: https://joric.github.io/stalker/
 * Source: https://github.com/joric/stalker/
