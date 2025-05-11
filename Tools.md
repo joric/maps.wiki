@@ -96,7 +96,7 @@ A tool designed for low-level examination and modification of Unreal Engine game
 
 ## Unity
 
-There are tools that allow decoding Unity save files in es3 format, e.g. [Blue Prince save files](https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2). They appear to be AES-encrypted JSON files.
+There are tools that allow decoding Unity save files in es3 format, e.g. [Blue Prince save files](https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2), i.e. EasySave3 format. They appear to be AES-encrypted JSON files.
 
 * https://github.com/alextusinean/es3-editor, https://es3.tusinean.ro/ (NodeJS-based, but server-side only)
 * https://github.com/BEMZ01/LethalCompanySaveEditor (Python)
