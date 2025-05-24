@@ -1,4 +1,4 @@
-The PDA tileset is from 1.0.3 (1.3 just makes CNPP pixelated, the seams are still there). Markers are from 1.3 (2025-03-19).
+The PDA tileset is from 1.0.3 (1.3 just makes CNPP pixelated, all the seams are still there). Markers are from 1.3 (2025-03-19).
 
 * Live map: https://joric.github.io/stalker/
 * Source: https://github.com/joric/stalker/
