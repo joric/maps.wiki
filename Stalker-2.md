@@ -358,11 +358,6 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 
 ## References
 
-### Reddit
-
-* https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
-* https://www.reddit.com/r/stalker/comments/1ihnm0l/full_map_and_i_mean_full/
-
 ### Modding
 
 * https://rentry.org/TravesS2moddingBible
@@ -394,3 +389,8 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 * https://github.com/maptalks/maptalks.js/issues/2506 Mobile issues
 * https://github.com/maptalks/maptalks.js/issues/2509 Wrong marker
 * https://github.com/maptalks/maptalks.js/issues/2510 Altitude option
+
+### Reddit
+
+* https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
+* https://www.reddit.com/r/stalker/comments/1ihnm0l/full_map_and_i_mean_full/
