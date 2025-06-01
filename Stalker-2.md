@@ -48,6 +48,7 @@ The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/Wor
 
 * Virtual Texture export script: https://github.com/joric/stalker/blob/main/scripts/vt_simple.py
 * Tileset repository wiki (download links): https://github.com/joric/stalker2_tileset/wiki/
+* Cutting tiles: https://github.com/joric/stalker/blob/main/scripts/gentiles.py
 
 ### Tileset Extras
 
