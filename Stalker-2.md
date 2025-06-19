@@ -11,16 +11,6 @@ The PDA tileset is from 1.0.3 (1.3 just makes CNPP pixelated, all the seams are 
 * Click on item properties in the list to copy console commands to run quests related to the item.
 * Use chain icon to copy map address to clipboard to share backlinks.
 
-## Cheats
-
-* Type `uetools_god` for god mode (needs UETools, https://www.nexusmods.com/stalker2heartofchornobyl/mods/64).
-* Bind C to noclip in console: `UETools_BindToggle C "XSetNoClipGSC true 1000" "XSetNoClipGSC false"`.
-* Use `XTeleportTo <x> <y> <z>` to jump to location, e.g. `XTeleportTo 446880 654920 -2150` (Rookie Village).
-* Use quest references to doors to open doors, e.g. `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
-* Start quests with `XStartQuest` (`XStartQuest E08_MQ03`), finish with `XDKFinishQuest` (`XDKFinishQuest E08_MQ01 true`).
-
-More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
-
 ## TODO
 
 * Better search with autocomplete, categories and layers.
@@ -356,6 +346,16 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 5) Items with [0], [1], etc. these [0] or [] are not indexes but map keys or variable names. I mean that you can give them clear names and work with them as with fields, getting the possibility to inherit them. Inheritance via refkey of structures that have [0] or [] leads to errors, so it's better to use clear words.
 6) The ItemGenerator field will be overwritten, not expanded, with either method. The best way I have found is to extend the generator in the original file by adding your generator as a subgenerator. This is the best way to easily resolve mod conflicts afterward. 2 mods that overwrite the same generator, each in their own file, is bad. It's hard to resolve the conflict because it's hard to figure out who added what and who should be referencing who.
 7) if you add a subgenerator with a non-existing sid to a generator, it will just be ignored! No crash. This means that we can add all the subgenerators we need to the original file in one mod, and add implementations of these generators in other mods, and in an optional order. And it will work! And it's better if different modders have their own calls in the generators, rather than trying to override the same file.
+
+## Cheats
+
+* Type `uetools_god` for god mode (needs UETools, https://www.nexusmods.com/stalker2heartofchornobyl/mods/64).
+* Bind C to noclip in console: `UETools_BindToggle C "XSetNoClipGSC true 1000" "XSetNoClipGSC false"`.
+* Use `XTeleportTo <x> <y> <z>` to jump to location, e.g. `XTeleportTo 446880 654920 -2150` (Rookie Village).
+* Use quest references to doors to open doors, e.g. `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
+* Start quests with `XStartQuest` (`XStartQuest E08_MQ03`), finish with `XDKFinishQuest` (`XDKFinishQuest E08_MQ01 true`).
+
+More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
 
 ## References
 
