@@ -1,4 +1,4 @@
-The game was updated to 1.4.2 (2025-06-01). Markers are from 1.3 (2025-03-19).
+The tileset was updated to 1.4.2 (2025-06-01). Markers are from 1.3 (2025-03-19).
 
 * Live map: https://joric.github.io/stalker/
 * Source: https://github.com/joric/stalker/
