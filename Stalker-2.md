@@ -22,10 +22,6 @@ The PDA tileset is from 1.0.3 (1.3 just makes CNPP pixelated, all the seams are 
 * Export `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap` as json (may take a while)
 * Run `build_markers.py` to build markers (delete `cache.json` if exists), `build_sprites.py` to build sprites.
 
-## Localization
-
-The localization asset is `Stalker2/Content/_Stalker_2/Localization/LocalizationDB.uasset` it is in `pakchunk29-Windows.utoc`. Extract it as raw data in FModel, you get .ubulk file. You may need [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON and vice-versa. (To get the pak name for the asset, load everything in FModel and then search by asset name, it shows the pak. The pak name may change in the future as they just use sequential numbering.)
-
 ## Tileset
 
 The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset`. It's a 65536х65536 virtual texture (the data size is over 3GB). It is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format. You can use [[ZenTools|tools#ZenTools]] to extract `T_WorldMap_UDIM.ubulk` from `pakchunk16-Windows.utoc`. The virtual texture is simply a bunch of tiles (in a lossy 6:1 DXT1 compression format) stiched together (the raw data size would be over 18 GB). I've made a script that can export virtual textures from .ubulk in a custom number of chunks:
@@ -43,6 +39,10 @@ There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
 * extras/s1: https://www.nexusmods.com/stalker2heartofchornobyl/images/212 (8599x7452 -> 8192x8192, png)
 
 "LD" in T_WorldMap_LDScheme.uasset possibly means "Low Detail". Or "Longer Days". Or "Last Day". Not sure.
+
+## Localization
+
+The localization asset is `Stalker2/Content/_Stalker_2/Localization/LocalizationDB.uasset` it is in `pakchunk29-Windows.utoc`. Extract it as raw data in FModel, you get .ubulk file. You may need [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON and vice-versa. (To get the pak name for the asset, load everything in FModel and then search by asset name, it shows the pak. The pak name may change in the future as they just use sequential numbering.)
 
 ## Regions
 
