@@ -2,7 +2,7 @@ The game was updated to 1.4.2 (01 Jun 2025).
 
 * Live map: https://joric.github.io/stalker/
 * Source: https://github.com/joric/stalker/
-* Tileset: https://github.com/joric/stalker2_tileset/wiki
+* Tileset wiki: https://github.com/joric/stalker2_tileset/wiki
 
 ## Usage
 
