@@ -11,12 +11,6 @@ The PDA tileset is from 1.0.3 (1.3 just makes CNPP pixelated, all the seams are 
 * Click on item properties in the list to copy console commands to run quests related to the item.
 * Use chain icon to copy map address to clipboard to share backlinks.
 
-## TODO
-
-* Better search with autocomplete, categories and layers.
-* Stash generators UI with player rank selector.
-* Quests graph.
-
 ## Development
 
 * Download [FModel](https://fmodel.app/), add undetected game, UE5_1 (you have to set the engine to 5.1, later versions are incompatible).
