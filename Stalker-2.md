@@ -41,6 +41,10 @@ The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/Wor
 * Tileset repository wiki (download links): https://github.com/joric/stalker2_tileset/wiki/
 * Generating tiles: https://github.com/joric/stalker/blob/main/scripts/gentiles.py
 
+Note that Python PIL cannot handle 64k images, so you can generate the first few zoom levels from the 32k image, and generate the last level separately using scripts from here:
+
+* https://github.com/joric/stalker2_tileset/tree/main/scripts
+
 ### Tileset Extras
 
 There are other maps, see: https://github.com/joric/stalker2_tileset/wiki#extras
