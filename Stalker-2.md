@@ -39,9 +39,7 @@ The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/Wor
 
 * Virtual Texture export script: https://github.com/joric/stalker/blob/main/scripts/vt_simple.py
 
-Note that Python PIL cannot handle 64k images, so you can make a 32k image first to and generate the first few zoom levels, and generate the last level separately using scripts from here:
-
-* Stalker 2 tileset wiki (download links) https://github.com/joric/stalker2_tileset/wiki
+Note that Python PIL cannot handle 64k images, so you can make a 32k image first to and generate the first few zoom levels, and generate the last level separately using scripts from here: https://github.com/joric/stalker2_tileset/wiki
 
 ### Tileset Extras
 
