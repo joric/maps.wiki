@@ -41,7 +41,6 @@ The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/Wor
 
 Note that Python PIL cannot handle 64k images, so you can make a 32k image first to and generate the first few zoom levels, and generate the last level separately using scripts from here:
 
-* https://github.com/joric/stalker2_tileset/tree/main/scripts
 * https://github.com/joric/stalker2_tileset/wiki/
 
 ### Tileset Extras
