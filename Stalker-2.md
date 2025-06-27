@@ -35,9 +35,7 @@ More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=33
 
 ## Tileset
 
-The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset`. It's a 65536х65536 virtual texture (the data size is over 3GB). It is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format. You can use [[ZenTools|tools#ZenTools]] to extract `T_WorldMap_UDIM.ubulk` from `pakchunk16-Windows.utoc`. The virtual texture is simply a bunch of tiles (in a lossy 6:1 DXT1 compression format) stiched together (the raw data size would be over 18 GB). I've made a script that can export virtual textures from .ubulk in a custom number of chunks:
-
-* Virtual Texture export script: https://github.com/joric/stalker/blob/main/scripts/vt_simple.py
+The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset`. It's a 65536х65536 virtual texture (the data size is over 3GB). It is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format. You can use [[ZenTools|tools#ZenTools]] to extract `T_WorldMap_UDIM.ubulk` from `pakchunk16-Windows.utoc`. The virtual texture is simply a bunch of tiles (in a lossy 6:1 DXT1 compression format) stiched together (the raw data size would be over 18 GB). I've made a [script](https://github.com/joric/stalker/blob/main/scripts/vt_simple.py) that can export virtual textures from .ubulk in a custom number of chunks.
 
 Python (PIL) cannot handle 64k images, so you can make a 32k image first to generate the first few zoom levels, and generate the last level separately using scripts from here: https://github.com/joric/stalker2_tileset/tree/main/scripts
 
