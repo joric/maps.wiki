@@ -42,7 +42,7 @@ The PDA map is `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/Wor
 
 ### Tileset Extras
 
-There are extra tilesets, see: https://github.com/joric/stalker2_tileset/wiki#extras
+There are other example tilesets, see: https://github.com/joric/stalker2_tileset/wiki#extras
 
 ## Localization
 
