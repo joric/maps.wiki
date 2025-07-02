@@ -24,8 +24,6 @@ More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=33
 
 * 2025-06-02: The 1.5 game update is incompatible with 1.4 UETools, you can use [Simple ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console.
 
-To fly, you may use `XSetNoClipGSC true 1000` and ` XSetNoClipGSC false`.
-
 ## Development
 
 * Download [FModel](https://fmodel.app/), add undetected game, UE5_1 (you have to set the engine to 5.1, later versions are incompatible).
