@@ -22,6 +22,8 @@ The tileset and the markers were updated to 1.4.2 (2025-06-01).
 
 More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
 
+The 1.5 update (2025-06-02) is incompatible with UETools, you can try Simple ModLoader to enable console.
+
 ## Development
 
 * Download [FModel](https://fmodel.app/), add undetected game, UE5_1 (you have to set the engine to 5.1, later versions are incompatible).
