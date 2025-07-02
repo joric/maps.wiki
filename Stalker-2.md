@@ -22,7 +22,7 @@ The tileset and the markers were updated to 1.4.2 (2025-06-01).
 
 More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
 
-* 2025-06-02: The 1.5 update is incompatible with UETools, use [Simple ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console and god mode trainers.
+* 2025-06-02: The 1.5 update crashes UETools, use [Simple ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console, and trainers for god mode.
 
 ## Development
 
