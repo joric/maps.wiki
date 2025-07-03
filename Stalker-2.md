@@ -22,7 +22,7 @@ The tileset and the markers were updated to 1.4.2 (2025-05-29).
 
 More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
 
-* 2025-06-02: The 1.5 update crashed recent UETools, use [Simple ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console.
+* 2025-06-02: in case if 1.5 update crashes your UETools, use [Simple ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console.
 
 ## Development
 
