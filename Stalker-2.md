@@ -82,6 +82,7 @@ There are a lot of markers in MarkerPrototypes, SpawnActorPrototypes and other c
 
 CFG files do not have all items, about half of the game uses conventional UE map making, looks like it was made in a rush.
 
+
 ### CFG Items
 
 They are exported from CFG files (created by a proprietary GSC plugin). It'a pretty straightforward, you just scan all of them and collect coordinates. You can extract them in bulk as raw data (uasset), there is about 300 megs of CFG files.
@@ -288,6 +289,10 @@ The proper thing to do is to add quest references to items, akin to [[Fallout-Lo
 Some items are tied to guests and added to stashes during quests via `EQuestNodeType::ItemAdd` nodes.
 
 The `EQ110_HermitPDA` is added to Hermit's backpack via quest connector `EQ110_P.cfg`. The node name is `EQ110_P_ItemAdd_EQ110_HermitPDA`, it has `NodeType = EQuestNodeType::ItemAdd` and `TargetQuestGuid = 06FA06464829ACE48D0D6CBBD1962021` (backpack sid).
+
+## Issues
+
+* Could not find translation for `GunThreeLine_SP` introduced in 1.5, apparently it's mapped to `sid_items_GunMosina_SP_name` but there's no proto. Same for GunNightStalker_HG (the name "Night Stalker" doesn't seem to be in the translation files at all).
 
 ## Misc
 
