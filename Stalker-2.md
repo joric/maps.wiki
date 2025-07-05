@@ -14,13 +14,13 @@ The tileset and the markers were updated to game version 1.5 (2025-06-25).
 
 ## Cheats
 
+In case if 1.5 update crashes your UETools, use [Simple ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console. More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
+
 * `XSetGodMode true` does not seem to work for this game. Use `uetools_god` (needs [UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64)) or trainers for god mode.
 * Bind C to noclip in console: `UETools_BindToggle C "XSetNoClipGSC true 1000" "XSetNoClipGSC false"`.
 * Use `XTeleportTo <x> <y> <z>` to jump to location, e.g. `XTeleportTo 446880 654920 -2150` (Rookie Village).
 * Use quest references to doors to open doors, e.g. `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
 * Start quests with `XStartQuest` (`XStartQuest E08_MQ03`), finish with `XDKFinishQuest` (`XDKFinishQuest E08_MQ01 true`).
-
-In case if 1.5 update crashes your UETools, use [Simple ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console. More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
 
 ## Development
 
