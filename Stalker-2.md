@@ -50,8 +50,6 @@ There are community maps (e.g. Stalker 1 overimposing Stalker 2), see: https://g
 
 You will need [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON and vice-versa. The localization asset is `Stalker2/Content/_Stalker_2/Localization/LocalizationDB.uasset`, S2HOC can extract it for you and dump JSONs automatically, you just give it path to the game.
 
-* 1.5 issues: could not find proto for `GunThreeLine_SP`, apparently it should be mapped to `sid_items_GunMosina_SP_name`. Same for `GunNightStalker_HG` (the name "Night Stalker" shown in the game doesn't seem to be in the translation files).
-
 ## Regions
 
 See `Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset`, it's a texture that marks regions. Every region is different color. It's not very web friendly because it needs pixel access. The exported 2048x2048 png file is just 20 kb though.
