@@ -292,7 +292,7 @@ The `EQ110_HermitPDA` is added to Hermit's backpack via quest connector `EQ110_P
 
 ## Issues
 
-* Could not find translation for `GunThreeLine_SP` introduced in 1.5, apparently it's mapped to `sid_items_GunMosina_SP_name` but there's no proto. Same for GunNightStalker_HG (the name "Night Stalker" doesn't seem to be in the translation files at all).
+* Could not find translation for `GunThreeLine_SP` introduced in 1.5, apparently it's mapped to `sid_items_GunMosina_SP_name` but there's no proto. Same for `GunNightStalker_HG` (the name "Night Stalker" show in the game doesn't seem to be in the translation files).
 
 ## Misc
 
