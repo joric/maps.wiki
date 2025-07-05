@@ -50,6 +50,8 @@ There are community maps (e.g. Stalker 1 overimposing Stalker 2), see: https://g
 
 You will need [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON and vice-versa. The localization asset is `Stalker2/Content/_Stalker_2/Localization/LocalizationDB.uasset`, S2HOC can extract it for you and dump JSONs automatically, you just give it path to the game.
 
+* Could not find translation for `GunThreeLine_SP` introduced in 1.5, apparently it's mapped to `sid_items_GunMosina_SP_name` but there's no proto. Same for `GunNightStalker_HG` (the name "Night Stalker" show in the game doesn't seem to be in the translation files).
+
 ## Regions
 
 See `Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset`, it's a texture that marks regions. Every region is different color. It's not very web friendly because it needs pixel access. The exported 2048x2048 png file is just 20 kb though.
@@ -289,10 +291,6 @@ The proper thing to do is to add quest references to items, akin to [[Fallout-Lo
 Some items are tied to guests and added to stashes during quests via `EQuestNodeType::ItemAdd` nodes.
 
 The `EQ110_HermitPDA` is added to Hermit's backpack via quest connector `EQ110_P.cfg`. The node name is `EQ110_P_ItemAdd_EQ110_HermitPDA`, it has `NodeType = EQuestNodeType::ItemAdd` and `TargetQuestGuid = 06FA06464829ACE48D0D6CBBD1962021` (backpack sid).
-
-## Issues
-
-* Could not find translation for `GunThreeLine_SP` introduced in 1.5, apparently it's mapped to `sid_items_GunMosina_SP_name` but there's no proto. Same for `GunNightStalker_HG` (the name "Night Stalker" show in the game doesn't seem to be in the translation files).
 
 ## Misc
 
