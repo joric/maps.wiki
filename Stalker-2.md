@@ -6,7 +6,7 @@ The tileset and the markers were updated to game version 1.5 (2025-06-25).
 
 ## Usage
 
-* Use search to find stuff (finds in currently selected language across all fields).
+* Use search box to find stuff (finds in currently selected language across all fields).
 * Use crosshair icon in the item popup to copy item location and paste it into game console to teleport to the item.
 * Click on Wikipedia icon in the popup to jump to the [fandom wiki](https://stalker.fandom.com/wiki/) page about the selected item.
 * Click on item properties in the list to copy console commands to run quests related to the item.
