@@ -14,7 +14,7 @@ The tileset and the markers were updated to game version 1.5 (2025-06-25).
 
 ## Cheats
 
-Use either [UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64) (you will need an updated version for 1.5, 30 November 2024 version crashes), or [Simple ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console.
+Use either [UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64) (needs an updated version for 1.5, 30 November 2024 version crashes), or [Simple ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console.
 
 * `XSetGodMode true` does not seem to work for this game. Use `uetools_god` (needs UeTools) or trainers for god mode.
 * You can bind C to noclip in console: `UETools_BindToggle C "XSetNoClipGSC true 1000" "XSetNoClipGSC false"`.
