@@ -48,7 +48,7 @@ There are community maps (e.g. Stalker 1 overimposing Stalker 2), see: https://g
 
 ## Localization
 
-You will need [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON and vice-versa. The localization asset is `Stalker2/Content/_Stalker_2/Localization/LocalizationDB.uasset`, S2HOC can extract it for you and dump JSONs automatically.
+You will need [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON and vice-versa. The localization asset is `Stalker2/Content/_Stalker_2/Localization/LocalizationDB.uasset`, S2HOC can extract it for you and dump JSONs automatically, you just give it path to the game.
 
 ## Regions
 
