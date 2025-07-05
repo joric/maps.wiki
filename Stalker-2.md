@@ -20,9 +20,7 @@ The tileset and the markers were updated to game version 1.5 (2025-06-25).
 * Use quest references to doors to open doors, e.g. `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
 * Start quests with `XStartQuest` (`XStartQuest E08_MQ03`), finish with `XDKFinishQuest` (`XDKFinishQuest E08_MQ01 true`).
 
-More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
-
-* 2025-06-02: in case if 1.5 update crashes your UETools, use [Simple ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console.
+In case if 1.5 update crashes your UETools, use [Simple ModLoader](https://www.nexusmods.com/stalker2heartofchornobyl/mods/304) to enable console. More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
 
 ## Development
 
