@@ -19,8 +19,8 @@ Use either [UETools](https://www.nexusmods.com/stalker2heartofchornobyl/mods/64)
 * Use `XSetFactionGodMode Player true` or `UETools_God` for god mode (`XSetGodMode true` does not work).
 * Use `XSetNoClipGSC` for noclip, e.g. `UETools_BindToggle C "XSetNoClipGSC true 1000" "XSetNoClipGSC false"`.
 * Use `XTeleportTo <x> <y> <z>` to jump to location, e.g. `XTeleportTo 446880 654920 -2150` (Rookie Village).
-* Use quest references to doors to open doors, e.g. `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
-* Start quests with `XStartQuest` (`XStartQuest E08_MQ03`), finish with `XDKFinishQuest` (`XDKFinishQuest E08_MQ01 true`).
+* Use `XStartQuestNodeBySID` to open doors, e.g. `XStartQuestNodeBySID E07_MQ01_SendSignal_HubDoor_Open`.
+* Use `XStartQuest` to start quests (`XStartQuest E08_MQ03`), finish with `XDKFinishQuest` (`XDKFinishQuest E08_MQ01 true`).
 
 More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=3370986723
 
