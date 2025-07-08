@@ -11,7 +11,7 @@ The tileset and the markers were updated to game version 1.5 (2025-06-25). Added
 * Click on Wikipedia icon in the popup to jump to the [fandom wiki](https://stalker.fandom.com/wiki/) page about the selected item.
 * Click on item properties in the list to copy console commands to run quests related to the item.
 * Use chain icon to copy map address to clipboard to share backlinks.
-* You can backlink to map using a search term or item id, e.g. http://joric.github.io/stalker/#kora-1911
+* You can backlink with a search term, e.g. http://joric.github.io/stalker/#kora-1911
 
 ## Cheats
 
