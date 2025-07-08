@@ -6,6 +6,7 @@ The tileset and the markers were updated to game version 1.5 (2025-06-25). Added
 
 ## Usage
 
+* You can backlink to map using a search term or item id, e.g. http://joric.github.io/stalker/#kora-1911
 * Use search box to find stuff (finds in currently selected language across all fields).
 * Use crosshair icon in the item popup to copy item location and paste it into game console to teleport to the item.
 * Click on Wikipedia icon in the popup to jump to the [fandom wiki](https://stalker.fandom.com/wiki/) page about the selected item.
