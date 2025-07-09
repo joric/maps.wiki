@@ -337,7 +337,7 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 
 ### Modding
 
-* https://rentry.org/TravesS2moddingBible
+* https://rentry.org/TravesS2moddingBible Stalker 2 Modding Bible
 * https://github.com/Dmgvol/UE_Modding UE4/5 modding guides
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/262 A Monolith's Guide to Replacing Virtual Textures
 * https://github.com/CnRJay/Stalker-2-Dump-Files all cfg files from all patches
