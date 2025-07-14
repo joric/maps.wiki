@@ -50,7 +50,7 @@ There are community maps (e.g. Stalker 1 overimposing Stalker 2), see: https://g
 
 You will need [S2HOC Multi Localization Utility](https://www.nexusmods.com/stalker2heartofchornobyl/mods/540) to convert ubulk file to JSON and vice-versa. The localization asset is `Stalker2/Content/_Stalker_2/Localization/LocalizationDB.uasset`, S2HOC can extract it for you and dump JSONs automatically, you just give it path to the game. I've made a script that exports localization to JSON files:
 
-* https://github.com/joric/stalker/blob/main/scripts/copy_lang.cmd
+* Localization script: https://github.com/joric/stalker/blob/main/scripts/copy_lang.cmd
 
 ## Regions
 
@@ -58,7 +58,7 @@ See `Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset`, it's a texture that ma
 
 The regions texture was autotraced to SVG (https://joric.github.io/stalker/scripts/T_Regions_Map.svg), scaled into 8192x8192, edited to match `T_GLOBAL_MAP_BASE.uasset` and exported to geojson with [svg2geojson](https://github.com/Phrogz/svg2geojson). It's virtually impossible to edit SVG's in map's native 65536x65536 resolution, so you'd have to scale it up on the client to match the markers.
 
-* https://github.com/joric/stalker/blob/main/scripts/convert_svg.cmd
+* Regions script: https://github.com/joric/stalker/blob/main/scripts/convert_svg.cmd
 
 ## Markers
 
