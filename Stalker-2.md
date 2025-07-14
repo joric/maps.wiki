@@ -64,8 +64,6 @@ The regions texture was autotraced to SVG (https://joric.github.io/stalker/scrip
 
 Stalker 2 uses UE5 blueprints with a proprietary plugin that stores all the metainfo in .cfg files. Most of the marker data is in the .cfg files that are in the `Stalker2/Content/GameLite/GameData/SpawnActorPrototypes` folder.
 
-* The base export script is here: https://github.com/joric/stalker/blob/main/scripts/build_markers.py
-
 For the markers you'd have to scan all .cfg files in GameData and extract spawn coordinates and other properties. I personally just use FModel to export all .cfg files as raw data, then read them from the disk.
 
 I got about 60k markers from .cfg files. It does not include desctuctible objects (ESpawnType::DestructibleObject, e.g. pots), because that would be 120k+ markers. Still lacks reference info such as quests and container spawns.
@@ -73,6 +71,8 @@ I got about 60k markers from .cfg files. It does not include desctuctible object
 To identify the markers, draw them all in the square CRS (about 812900 units wide) and compare them to what's happening in the game.
 
 The 812900 is the largest landscape allowed in UE5 (8129x8129, NOT 8192) with 100x scaling, see [UE5 Techincal Guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-technical-guide-in-unreal-engine).
+
+* Markers script: https://github.com/joric/stalker/blob/main/scripts/build_markers.py
 
 ### OOB Markers
 
