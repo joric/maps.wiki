@@ -100,5 +100,5 @@ There are tools that allow decoding Unity save files in es3 format, e.g. [Blue P
 
 * https://github.com/alextusinean/es3-editor, https://es3.tusinean.ro/ (NodeJS-based, but server-side only)
 * https://github.com/BEMZ01/LethalCompanySaveEditor (Python, also GUI tool for Windows)
-* https://github.com/AssetRipper/AssetRipper (can export the whole Unity game as Unity project for editing)
-* https://sourceforge.net/projects/utinyripper/ (the project AssetRipper originated from in case it fails)
+* https://github.com/AssetRipper/AssetRipper/ (can export the whole Unity game as Unity project for editing)
+* https://sourceforge.net/projects/utinyripper/ (the project AssetRipper originated from in case if AssetRipper fails)
