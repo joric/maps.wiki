@@ -8,10 +8,10 @@ I have plenty of maps to support already, some lack search, etc., so I need a co
 
 ## Maps
 
-* Fallout London: https://joric.github.io/maps/fallout-london/
-* Supraland: https://joric.github.io/supraland/3d/
-* Stalker 2: https://joric.github.io/stalker/
-* Windlands 2: https://joric.github.io/windlands/
+* Fallout London (Bethesda): https://joric.github.io/maps/fallout-london/
+* Supraland (UE4): https://joric.github.io/supraland/3d/
+* Stalker 2 (UE5): https://joric.github.io/stalker/
+* Windlands 2 (Unity): https://joric.github.io/windlands/
 
 ## License
 
