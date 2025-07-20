@@ -96,9 +96,14 @@ A tool designed for low-level examination and modification of Unreal Engine game
 
 ## Unity
 
+### AssetRipper
+
+* https://github.com/AssetRipper/AssetRipper/ (can export the whole Unity game as Unity project for editing)
+* https://sourceforge.net/projects/utinyripper/ (the project AssetRipper originated from in case if AssetRipper fails)
+
+### ES3
+
 There are tools that allow decoding Unity save files in es3 format, e.g. [Blue Prince save files](https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2), i.e. EasySave3 format. They appear to be AES-encrypted JSON files. You can dump AES password with [MelonLoader](https://youtu.be/g-sC2k0OM-I).
 
 * https://github.com/alextusinean/es3-editor, https://es3.tusinean.ro/ (NodeJS-based, but server-side only)
 * https://github.com/BEMZ01/LethalCompanySaveEditor (Python, also GUI tool for Windows)
-* https://github.com/AssetRipper/AssetRipper/ (can export the whole Unity game as Unity project for editing)
-* https://sourceforge.net/projects/utinyripper/ (the project AssetRipper originated from in case if AssetRipper fails)
