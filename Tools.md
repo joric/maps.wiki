@@ -99,7 +99,7 @@ A tool designed for low-level examination and modification of Unreal Engine game
 ### AssetRipper
 
 * https://github.com/AssetRipper/AssetRipper/ (can export the whole Unity game as Unity project for editing)
-* https://sourceforge.net/projects/utinyripper/ (the project AssetRipper originated from in case if AssetRipper fails)
+* https://sourceforge.net/projects/utinyripper/ (the project AssetRipper originated from, in case if AssetRipper fails)
 
 ### ES3
 
