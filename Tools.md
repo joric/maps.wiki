@@ -65,7 +65,7 @@ A tool to facilitate converting Bethesda plugin files to a text based format tha
 
 ## Unreal Engine
 
-Tools for Unreal Engine.
+Tools for Unreal Engine. I use FModel and pyUE4Parse where possible (doesn't support InvocationLists).
 
 ### FModel
 
