@@ -2,6 +2,8 @@ Welcome to the maps wiki!
 
 This project is supposed to unify API for all game maps and make it easier to add a new map.
 
+* Web: https://joric.github.io/maps/
+
 I have plenty of maps to support already, some lack search, etc., so I need a common API and some refactoring to reuse most of the code. Also I wanted to hotswap engines so maps could switch to leaflet/maptalks/maplibre/whatever.
 
 * Articles: [[Map Engines]], [[Tools]], [[Fallout London]], [[Supraland]], [[Stalker 2]].
