@@ -337,6 +337,12 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 6) The ItemGenerator field will be overwritten, not expanded, with either method. The best way I have found is to extend the generator in the original file by adding your generator as a subgenerator. This is the best way to easily resolve mod conflicts afterward. 2 mods that overwrite the same generator, each in their own file, is bad. It's hard to resolve the conflict because it's hard to figure out who added what and who should be referencing who.
 7) if you add a subgenerator with a non-existing sid to a generator, it will just be ignored! No crash. This means that we can add all the subgenerators we need to the original file in one mod, and add implementations of these generators in other mods, and in an optional order. And it will work! And it's better if different modders have their own calls in the generators, rather than trying to override the same file.
 
+## Community Maps
+
+There's a petition to expand the map: https://www.change.org/p/expand-the-s-t-a-l-k-e-r-2-world-map
+
+* Reddit: https://www.reddit.com/r/stalker/comments/1jzrjwf/stalker_2_we_need_cut_locations_to_be_brought_back/
+
 ## References
 
 ### Modding
