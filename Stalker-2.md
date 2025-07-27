@@ -3,7 +3,7 @@ The tileset and the markers were updated to game version 1.5 (2025-06-25). Added
 * Web: https://joric.github.io/stalker/
 * Project: https://github.com/joric/stalker/
 
-There is also a separate project to host tilesets:
+There is also a separate project hosting tilesets:
 
 * Web: https://joric.github.io/stalker2_tileset/
 * Wiki: https://github.com/joric/stalker2_tileset/wiki/
