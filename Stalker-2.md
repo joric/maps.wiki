@@ -369,6 +369,7 @@ The maps are 8k because they’re used for the debug tools where they don’t ne
 * https://github.com/CnRJay/Stalker-2-Dump-Files all cfg files from all patches
 * [S2GUITools Items Creator](https://discord.com/channels/912320241713958912/1309182885756145685/13200940259691724900) ([invite](https://discord.gg/8qg377vE54)) ([image](https://github.com/user-attachments/assets/98487841-c0ee-45e8-86ea-da63a14477d1)) a new tool for creating consumables (in progress)
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/1179 Stalker 2 Desolation Mod
+* https://www.nexusmods.com/stalker2heartofchornobyl/mods/559 Stalker 2 World Map
 
 ### Related maps
 
