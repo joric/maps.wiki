@@ -341,7 +341,8 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 
 There's a petition to bring back Korogod: https://www.change.org/p/expand-the-s-t-a-l-k-e-r-2-world-map
 
-* Reddit: https://www.reddit.com/r/stalker/comments/1jzrjwf/stalker_2_we_need_cut_locations_to_be_brought_back/
+* Petition (Reddit): https://www.reddit.com/r/stalker/comments/1jzrjwf/stalker_2_we_need_cut_locations_to_be_brought_back/
+* Raster maps DLC info: https://www.reddit.com/r/stalker/comments/1jtdvam/exact_locations_of_2_upcoming_factions_dlc/
 
 ## References
 
