@@ -342,7 +342,9 @@ Also see: https://www.nexusmods.com/stalker2heartofchornobyl/articles/138 (How t
 
 There's a petition to bring back Korogod: https://www.change.org/p/expand-the-s-t-a-l-k-e-r-2-world-map
 
-* https://www.reddit.com/r/stalker/comments/1jzrjwf/stalker_2_we_need_cut_locations_to_be_brought_back/n5eb801/
+* https://www.reddit.com/r/stalker/comments/1jzrjwf/stalker_2_we_need_cut_locations_to_be_brought_back/
+
+Comment from a Reddit user:
 
 There are three sets of map versions: 1.0, 1.3, and 1.5. PDA map only has two versions: 1.0 and 1.3. I don’t know if any subsequent versions had updated the PDA map.
 
