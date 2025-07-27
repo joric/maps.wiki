@@ -346,18 +346,17 @@ There's a petition to bring back Korogod: https://www.change.org/p/expand-the-s-
 
 Comment from a Reddit user ([permalink](https://www.reddit.com/r/stalker/comments/1jzrjwf/stalker_2_we_need_cut_locations_to_be_brought_back/n5eb801/)):
 
-There are three sets of map versions: 1.0, 1.3, and 1.5. PDA map only has two versions: 1.0 and 1.3. I don’t know if any subsequent versions had updated the PDA map.
+_There are three sets of map versions: 1.0, 1.3, and 1.5. PDA map only has two versions: 1.0 and 1.3. I don’t know if any subsequent versions had updated the PDA map._
 
-There is the PDA map, and then there are the dev maps.
+_There is the PDA map, and then there are the dev maps._
 
-Global Map Base is used for internal GSC debug tools, namely the teleport map and the Jira Board bookmarks. The tools were accidentally included in patches 1.0.2 and 1.2, but are only functional in 1.0.2 as 1.2 is missing a few plugins. It’s also used for the Zone Kit as reference for selecting world partitions to load. The 1.3 map is most often used because it contains the most information about upcoming DLC. 1.5 has blacked out all out of bounds and DLC areas.
+_Global Map Base is used for internal GSC debug tools, namely the teleport map and the Jira Board bookmarks. The tools were accidentally included in patches 1.0.2 and 1.2, but are only functional in 1.0.2 as 1.2 is missing a few plugins. It’s also used for the Zone Kit as reference for selecting world partitions to load. The 1.3 map is most often used because it contains the most information about upcoming DLC. 1.5 has blacked out all out of bounds and DLC areas._
 
-Global Map Legend is a pre-release map, that I speculate dates back to early 2024 or late 2023, but it’s definitely newer than the leaked maps from early 2023 as there are a few changes in the placement, notes, and boundary blockouts. It never was updated. It’s not used anymore and I have no clue why it’s in the files. Later was replaced by the exact same texture as Global Map Base to hide the previous outdated and unused map. That’s why it went down to 8k in resolution.
+_Global Map Legend is a pre-release map, that I speculate dates back to early 2024 or late 2023, but it’s definitely newer than the leaked maps from early 2023 as there are a few changes in the placement, notes, and boundary blockouts. It never was updated. It’s not used anymore and I have no clue why it’s in the files. Later was replaced by the exact same texture as Global Map Base to hide the previous outdated and unused map. That’s why it went down to 8k in resolution._
 
-LDScheme is a map which I assume was used as the background for Map Legend, but I am not sure as it doesn’t 100% fit the markers. It may be because the textures are very slightly stretched vertically.
+_LDScheme is a map which I assume was used as the background for Map Legend, but I am not sure as it doesn’t 100% fit the markers. It may be because the textures are very slightly stretched vertically._
 
-The maps are 8k because they’re used for the debug tools where they don’t need to be high res, only to show the general location of where what is.
-
+_The maps are 8k because they’re used for the debug tools where they don’t need to be high res, only to show the general location of where what is._
 
 ## References
 
