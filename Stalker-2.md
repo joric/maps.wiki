@@ -349,7 +349,7 @@ There's a petition to bring back Korogod: https://www.change.org/p/expand-the-s-
 
 ## Zonekit
 
-The official Stalker 2 Zonekit is has been released in Jun 2025. Probably could help with re-capturing the high resolution map without pixelated areas and fog of war with an orthographic camera.
+The official Stalker 2 Zonekit is has been released in Jun 2025. Now you can run the game in the UE5 editor. Probably could help with re-capturing the high resolution map without pixelated areas and fog of war using an orthographic camera.
 
 * https://www.reddit.com/r/stalker/comments/1lk3hoi/stalker_2_zonekit_modding_sdk_getting_started/
 * https://youtu.be/lPlO4XekUKs
