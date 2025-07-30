@@ -111,11 +111,37 @@ MarkerCluster plugin is pretty good. On changes it's faster to reload all marker
     urlTemplate: 'https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg',
     repeatWorld: false,
     tileSize: 512,
-    tileSystem: [1, -1, 0, 0],
   }).addTo(map);
 ```
 
-Note you can transform coordinates in tileSystem, e.g. use `tileSystem: [1,-1,-w/2,-h/2]` to set 0,0 to the center of the map.
+Note you can transform coordinates in tileSystem, e.g. use `tileSystem: [1,-1,-w/2,-h/2]` to set 0,0 to the center of the map and change the bounds accordingly. e.g.:
+
+```js
+  let w = h = 4096;
+  let center = [0, 0];
+  let tileSize = 512;
+  let maxZoom = 5;
+  let [left,top,right,bottom] = [-w/2,-h/2,w/2,h/2];
+
+  map = new maptalks.Map('map', {
+    zoom: 0,
+    center: [0,0],
+    maxZoom: maxZoom,
+    spatialReference: {
+      projection: 'identity',
+      resolutions: Array.from({length: maxZoom + 1},(_,i) => w / tileSize / (1<<i)),
+      fullExtent: { top: top, left: left, bottom: bottom, right: right },
+    },
+  });
+
+  new maptalks.TileLayer('base', {
+    maxAvailableZoom: maxZoom,
+    urlTemplate: 'tiles/jungle/{z}/{x}/{y}.jpg',
+    repeatWorld: false,
+    tileSize: tileSize,
+    tileSystem: [1,-1,-w/2,-h/2],
+  }).addTo(map);
+```
 
 Maptalks introduces OpenGL layers (100k+ markers at once). To add OpenGL image markers simply use `PointLayer`.
 
