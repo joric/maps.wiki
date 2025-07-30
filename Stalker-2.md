@@ -1,7 +1,7 @@
 The tileset and the markers were updated to game version 1.5 (2025-06-25). Added Kora-1911, Night Stalker, etc.
 
 * Web: https://joric.github.io/stalker/
-* Project: https://github.com/joric/stalker/
+* Source code: https://github.com/joric/stalker/
 
 There is also a separate project for the tilesets:
 
