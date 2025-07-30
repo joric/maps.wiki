@@ -125,7 +125,7 @@ Note you can transform coordinates in tileSystem, e.g. use `tileSystem: [1,-1,-w
 
   map = new maptalks.Map('map', {
     zoom: 0,
-    center: [0,0],
+    center: center,
     maxZoom: maxZoom,
     spatialReference: {
       projection: 'identity',
