@@ -111,8 +111,11 @@ MarkerCluster plugin is pretty good. On changes it's faster to reload all marker
     urlTemplate: 'https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg',
     repeatWorld: false,
     tileSize: 512,
+    tileSystem: [1, -1, 0, 0],
   }).addTo(map);
 ```
+
+Note you can transform coordinates in tileSystem, e.g. use `tileSystem: [1,-1,-w/2,-h/2]` to set 0,0 to the center of the map.
 
 Maptalks introduces OpenGL layers (100k+ markers at once). To add OpenGL image markers simply use `PointLayer`.
 
