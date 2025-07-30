@@ -110,7 +110,7 @@ MarkerCluster plugin is pretty good. On changes it's faster to reload all marker
     maxAvailableZoom: 7,
     urlTemplate: 'https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg',
     repeatWorld: false,
-    tileSize: 512,
+    tileSize: tileSize,
     tileSystem: [1, -1, left, top],
   }).addTo(map);
 ```
