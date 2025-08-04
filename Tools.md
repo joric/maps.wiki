@@ -101,7 +101,7 @@ Unity tools. I use uTinyRipper where AssetRipper fails.
 ### AssetRipper
 
 * https://github.com/AssetRipper/AssetRipper/ (can export the whole Unity game as Unity project for editing)
-* https://sourceforge.net/projects/utinyripper/ (the project AssetRipper originated from)
+* https://sourceforge.net/projects/utinyripper/ (the project AssetRipper originated from, does not crash)
 
 ### ES3
 
