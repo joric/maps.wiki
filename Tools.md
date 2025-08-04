@@ -109,3 +109,11 @@ There are tools that allow decoding Unity save files in es3 format, e.g. [Blue P
 
 * https://github.com/alextusinean/es3-editor, https://es3.tusinean.ro/ (NodeJS-based, but server-side only)
 * https://github.com/BEMZ01/LethalCompanySaveEditor (Python, also GUI tool for Windows)
+
+### Unity Explorer
+
+Unity plugin to exlore Unity games. You need BepInEx or something else to run the mod.
+
+* https://github.com/BepInEx/BepInEx
+* https://github.com/sinai-dev/UnityExplorer
+
