@@ -112,7 +112,7 @@ There are tools that allow decoding Unity save files in es3 format, e.g. [Blue P
 
 ### Unity Explorer
 
-Unity plugin to exlore Unity games. You need BepInEx or something else to run the mod.
+Unity plugin to exlore Unity games. You need BepInEx or something else to run the mod. Make sure you use compatible versions, i.e. [BepInEx_win_x64_5.4.23.3.zip](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.3/BepInEx_win_x64_5.4.23.3.zip) and [UnityExplorer.BepInEx5.Mono.zip](https://github.com/sinai-dev/UnityExplorer/releases/download/4.8.2/UnityExplorer.BepInEx5.Mono.zip).
 
 * https://github.com/BepInEx/BepInEx
 * https://github.com/sinai-dev/UnityExplorer
