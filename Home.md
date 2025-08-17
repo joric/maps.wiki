@@ -14,6 +14,7 @@ I have plenty of maps to support already, some lack search, etc., so I need a co
 * Supraland (UE4): https://joric.github.io/supraland/3d/
 * Stalker 2 (UE5): https://joric.github.io/stalker/
 * Windlands 2 (Unity): https://joric.github.io/windlands/
+* Supraworld (UE5): https://joric.github.io/supraworld/
 
 ## License
 
