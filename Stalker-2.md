@@ -36,7 +36,7 @@ More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=33
 * Export `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap` as json (takes 2 hours and ~70Gb of space)
 * Run `build_markers.py` to build markers (delete `cache.json` if exists), `build_sprites.py` to build sprites.
 
-The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK can read them at the moment. I'll try writing a decoder later. For now you can download the complete cfg dump in text format here:
+The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK can read them at the moment. I'll try writing a decoder later. For now you can download the complete cfg dump in text format here (still misses DLCGameData):
 
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653
 
