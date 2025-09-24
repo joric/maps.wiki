@@ -33,7 +33,7 @@ More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=33
 * Select all packages (pack, utoc, etc), press "Load". The game directory tree appears in "Folders", use mouse context menu.
 * Export `Stalker2/Content/GameLite/GameData` (and `GameLite/DLCGameData`) as raw data/uasset
 * Export `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures` as textures
-* Export `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap` as json (may take a while and 70Gb of space)
+* Export `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap` as json (may take some time and ~70Gb of space)
 * Run `build_markers.py` to build markers (delete `cache.json` if exists), `build_sprites.py` to build sprites.
 
 ## Tileset
