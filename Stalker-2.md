@@ -36,6 +36,10 @@ More console commands: https://steamcommunity.com/sharedfiles/filedetails/?id=33
 * Export `Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap` as json (takes 2 hours and ~70Gb of space)
 * Run `build_markers.py` to build markers (delete `cache.json` if exists), `build_sprites.py` to build sprites.
 
+Todays 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK can read them at the moment. I'll try writing a decoder later. For now you can download the complete cfg dump in text format here:
+
+* https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653
+
 ## Tileset
 
 The PDA map is in `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset`, it is a 65536х65536 virtual texture. UDIM stands for [U-Dimension](https://dev.epicgames.com/documentation/en-us/unreal-engine/streaming-virtual-texturing-in-unreal-engine) (it is a texture naming convention that enables multiple texture images to map to separate UV regions). It is not an asset FModel can process (see [#127](https://github.com/FabianFG/CUE4Parse/pull/127)), you need to extract raw bitmap data and convert it to typical container/format. You can use [[ZenTools|tools#ZenTools]] to extract `T_WorldMap_UDIM.ubulk` from `pakchunk16-Windows.utoc`. The virtual texture is simply a bunch of tiles (in a lossy 6:1 DXT1 compression format) stiched together (the raw data size of the compressed 3GB would be over 18 GB). I've made scripts that can export virtual textures from .ubulk in a custom number of chunks.
