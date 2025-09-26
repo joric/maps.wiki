@@ -1,4 +1,4 @@
-The tileset and the markers were updated to game version 1.5 (2025-06-25). Added Kora-1911, Night Stalker, etc.
+The map updated to game version 1.6 (2025-09-25). Added Night Vision Goggles, Fireball Anomaly, etc.
 
 * Web: https://joric.github.io/stalker/
 * Source code: https://github.com/joric/stalker/
