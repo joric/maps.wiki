@@ -40,7 +40,7 @@ The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK 
 
 * https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653
 
-Unfortunately, DLCGameData (journalist stashes) is not included. Even with the ultimate edition, ZoneKit does not include it. You can try using DLCGameData from 1.5.3 ([Stalker2-v1.5.3-DLCGameData.zip](https://github.com/user-attachments/files/22564248/Stalker2-v1.5.3-DLCGameData.zip)), it seems like it wasn't changed.
+Unfortunately, DLCGameData (journalist stashes) is not included. Even with the ultimate edition, ZoneKit does not include it. You can try using DLCGameData from 1.5.3 ([Stalker2-v1.5.3-DLCGameData.zip](https://github.com/user-attachments/files/22564248/Stalker2-v1.5.3-DLCGameData.zip)), it seems unchanged.
 
 ## Tileset
 
