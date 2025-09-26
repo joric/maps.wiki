@@ -397,3 +397,7 @@ The official SDK called Stalker 2 Zonekit has been released in Jun 2025. Now you
 
 * https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
 * https://www.reddit.com/r/stalker/comments/1ihnm0l/full_map_and_i_mean_full/
+
+### Tools
+
+* https://github.com/sdwvit/S2CfgToJSON Stalker 2 CFG to JSON Converter
