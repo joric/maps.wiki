@@ -98,7 +98,7 @@ A tool designed for low-level examination and modification of Unreal Engine game
 
 * https://github.com/whotookzakum/UnrealExporter
 
-Batch file exporter for Unreal Engine games. CUE4Parse command line tool. Really old and not updated for a while. Does not work with UE5.1-5.6+.
+Batch file exporter for Unreal Engine games. CUE4Parse command line tool. Really old and not updated for a while. Does not work with UE5.1+.
 
 ### UE4Export
 
