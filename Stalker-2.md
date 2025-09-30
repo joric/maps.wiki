@@ -42,7 +42,7 @@ The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK 
 
 Unfortunately, DLCGameData (journalist stashes) is not included. Even with the ultimate edition, ZoneKit does not include it. You can try using DLCGameData from 1.5.3 ([Stalker2-v1.5.3-DLCGameData.zip](https://github.com/user-attachments/files/22564248/Stalker2-v1.5.3-DLCGameData.zip)), it's probably unchanged.
 
-You can save some space on export using [Ue4Export](https://github.com/CrystalFerrai/Ue4Export), see [export_assets.cmd](https://github.com/joric/stalker/blob/main/scripts/export_assets.cmd).
+You can save some space on export using [Ue4Export](https://github.com/CrystalFerrai/Ue4Export), see [export_assets.cmd](https://github.com/joric/stalker/blob/main/scripts/export_assets.cmd) (`missing_files.txt` is generated automatically).
 
 ## Tileset
 
