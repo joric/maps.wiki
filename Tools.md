@@ -98,13 +98,13 @@ A tool designed for low-level examination and modification of Unreal Engine game
 
 * https://github.com/whotookzakum/UnrealExporter
 
-Batch file exporter for Unreal Engine games. Really old and not updated for a while. Does not work with UE5.1-5.6+.
+Batch file exporter for Unreal Engine games. CUE4Parse command line tool. Really old and not updated for a while. Does not work with UE5.1-5.6+.
 
 ### UE4Export
 
 * https://github.com/CrystalFerrai/Ue4Export
 
-Ue4 asset exporter. Works with UE5.7. Really new and raw. Needs patching for images ([#3](https://github.com/CrystalFerrai/Ue4Export/issues/4)), does not support PB_BC7 ([#4](https://github.com/CrystalFerrai/Ue4Export/issues/4)).
+Ue4 asset exporter. Works with UE5.7. CUE4Parse command line tool. Really new and raw. Needs patching for images ([#3](https://github.com/CrystalFerrai/Ue4Export/issues/4)), does not support PB_BC7 ([#4](https://github.com/CrystalFerrai/Ue4Export/issues/4)).
 
 ## Unity
 
