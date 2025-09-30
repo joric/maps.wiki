@@ -42,6 +42,8 @@ The 1.6 update (2025-09-24) introduced cfg files encoded into cfg.bin. Only SDK 
 
 Unfortunately, DLCGameData (journalist stashes) is not included. Even with the ultimate edition, ZoneKit does not include it. You can try using DLCGameData from 1.5.3 ([Stalker2-v1.5.3-DLCGameData.zip](https://github.com/user-attachments/files/22564248/Stalker2-v1.5.3-DLCGameData.zip)), it's probably unchanged.
 
+You can save some space on export using [Ue4Export](https://github.com/CrystalFerrai/Ue4Export), see `export_assets.cmd`.
+
 ## Tileset
 
 The PDA map is in `Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/PDA/WorldMap/T_WorldMap_UDIM.uasset`, it is a 65536х65536 virtual texture. UDIM stands for [U-Dimension](https://dev.epicgames.com/documentation/en-us/unreal-engine/streaming-virtual-texturing-in-unreal-engine) (it is a texture naming convention that enables multiple texture images to map to separate UV regions). It is not an asset FModel can process (see [#127](https://github.com/FabianFG/CUE4Parse/pull/127)), you need to extract raw bitmap data and convert it to typical container/format. You can use [[ZenTools|tools#ZenTools]] to extract `T_WorldMap_UDIM.ubulk` from `pakchunk16-Windows.utoc`. The virtual texture is simply a bunch of tiles (in a lossy 6:1 DXT1 compression format) stiched together (the raw data size of the compressed 3GB would be over 18 GB). I've made scripts that can export virtual textures from .ubulk in a custom number of chunks.
