@@ -94,6 +94,18 @@ Usage: `ZenTools.exe ExtractPackages "<input dir>" "<output dir>" -AES=0x... -Ze
 
 A tool designed for low-level examination and modification of Unreal Engine game assets by hand. Untested.
 
+### UnrealExporter
+
+* https://github.com/whotookzakum/UnrealExporter
+
+Batch file exporter for Unreal Engine games. Really old and not updated for a while. Does not work with UE5.1-5.6+.
+
+### UE4Export
+
+* https://github.com/CrystalFerrai/Ue4Export
+
+Ue4 asset exporter. Works with UE5.7. Really new and raw. Needs patching for images ([#3](https://github.com/CrystalFerrai/Ue4Export/issues/4)), does not support PB_BC7 ([#4](https://github.com/CrystalFerrai/Ue4Export/issues/4)).
+
 ## Unity
 
 Unity tools. I use uTinyRipper where AssetRipper fails.
