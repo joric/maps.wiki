@@ -1,6 +1,6 @@
 The map updated to game version 1.6 (2025-09-23). Added Night Vision Goggles, Fireball Anomaly, etc.
 
-**New!** There is a new Stalker 2 interactive map at https://map.stalker.wiki/ (not affiliated with it, and don't want to).
+**New!** There is a new Stalker 2 interactive map at https://map.stalker.wiki/ (I am not affiliated with it and I don't want to).
 
 * Web: https://joric.github.io/stalker/
 * Source code: https://github.com/joric/stalker/
