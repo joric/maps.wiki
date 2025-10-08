@@ -100,6 +100,12 @@ A tool designed for low-level examination and modification of Unreal Engine game
 
 Batch file exporter for Unreal Engine games. CUE4Parse command line tool. Really old and not updated for a while. Does not work with UE5.1+.
 
+### CUE4Parse.CLI
+
+* https://github.com/joric/CUE4Parse.CLI
+
+I maded it.
+
 ### UE4Export
 
 * https://github.com/CrystalFerrai/Ue4Export
