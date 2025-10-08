@@ -102,7 +102,7 @@ Batch file exporter for Unreal Engine games. CUE4Parse command line tool. Really
 
 ### CUE4Parse.CLI
 
-* https://github.com/joric/CUE4Parse.CLI
+* https://github.com/joric/CUE4Parse.CLI/wiki
 
 I maded it.
 
