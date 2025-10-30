@@ -88,29 +88,11 @@ It's a little bit less complete than FModel, see [#22](https://github.com/Minshu
 
 Usage: `ZenTools.exe ExtractPackages "<input dir>" "<output dir>" -AES=0x... -ZenPackageVersion=Initial`
 
-### UAssetGUI
-
-* https://github.com/atenfyr/UAssetGUI
-
-A tool designed for low-level examination and modification of Unreal Engine game assets by hand. Untested.
-
-### UnrealExporter
-
-* https://github.com/whotookzakum/UnrealExporter
-
-Batch file exporter for Unreal Engine games. CUE4Parse command line tool. Really old and not updated for a while. Does not work with UE5.1+.
-
 ### CUE4Parse.CLI
 
 * https://github.com/joric/CUE4Parse.CLI/wiki
 
 I maded it.
-
-### UE4Export
-
-* https://github.com/CrystalFerrai/Ue4Export
-
-Ue4 asset exporter. Works with UE5.7. CUE4Parse command line tool. Really new and raw. Needs patching for images ([#3](https://github.com/CrystalFerrai/Ue4Export/issues/4)), does not support PB_BC7 ([#4](https://github.com/CrystalFerrai/Ue4Export/issues/4)).
 
 ## Unity
 
