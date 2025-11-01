@@ -2,7 +2,6 @@ The map was updated to Fallout London 1.02 (2024-10-18).
 
 * Live map: https://joric.github.io/maps/fallout-london
 * Report issues here: https://github.com/joric/maps/issues
-* Game updates: https://www.gog.com/en/game/fallout_london
 
 ## The Map
 
@@ -49,6 +48,8 @@ I've benchmarked a bunch of mods that speed up the game. This test runs on a "ho
 It's also recommended to disable weapon debris (you can do it in the graphics settings of the Fallout 4 launcher).
 
 ## Development
+
+To install updates, go to https://www.gog.com/en/game/fallout_london, download GOG Galaxy, "install" the game (it's not the game but rather another installer) into temporary directory (e.g. "E:\Games\Fallout London"), then run the game from GOG Galaxy launcher and click update, the game installs into Fallout 4 directory, e.g. "E:\Games\Fallout 4 GOTY"), then run the game from the launcher as usual.
 
 ### TL;DR
 
