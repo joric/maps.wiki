@@ -1,4 +1,4 @@
-The map was updated to Fallout London 1.02 (2024-10-18).
+The map was updated to Fallout London 1.03 (2025-09-30).
 
 * Live map: https://joric.github.io/maps/fallout-london
 * Report issues here: https://github.com/joric/maps/issues
