@@ -6,7 +6,8 @@ This project is supposed to unify API for all game maps and make it easier to ad
 
 I have plenty of maps to support already, some lack search, etc., so I need a common API and some refactoring to reuse most of the code. Also I wanted to hotswap engines so maps could switch to leaflet/maptalks/maplibre/whatever.
 
-* Articles: [[Map Engines]], [[Tools]]
+* Articles: [[Map Engines]], [[Tools]].
+* Map Wikis: [Fallout London][https://github.com/joric/folon/wiki], [Stalker 2][https://github.com/joric/stalker/wiki], [Supraland][https://github.com/joric/supraland/wiki], [Supraworld][https://github.com/joric/supraworld/wiki].
 
 ## Maps
 
