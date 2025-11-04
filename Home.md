@@ -11,7 +11,7 @@ I have plenty of maps to support already, some lack search, etc., so I need a co
 
 ## Maps
 
-* Fallout London (Creation Engine): https://joric.github.io/maps/fallout-london/
+* Fallout London (Creation Engine): https://joric.github.io/folon/
 * Supraland (UE4): https://joric.github.io/supraland/3d/
 * Stalker 2 (UE5): https://joric.github.io/stalker/
 * Windlands 2 (Unity): https://joric.github.io/windlands/
