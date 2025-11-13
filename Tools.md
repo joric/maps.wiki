@@ -18,7 +18,7 @@ Bethesda Archive extractor by hexabit. Does NOT have command line support, besid
 
 Bethesda Archive extractor by hexabit. Does NOT have command line support, besides ba2 input files, it just opens GUI.
 
-* https://www.nexusmods.com/fallout4/mods/ (source code: https://github.com/matortheeternal/bae/)
+* https://www.nexusmods.com/fallout4/mods/84 (source code: https://github.com/matortheeternal/bae/)
 
 ### xEdit
 
