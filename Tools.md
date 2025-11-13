@@ -4,6 +4,13 @@ This article is about modding and extraction tools for game engines such as Crea
 
 Tools for Creation Engine used in Bethesda games (Skyrim, Fallout 4, Fallout London). I use xEdit with Pascal scripting.
 
+### BAE
+
+Bethesda Archive extractor by hexabit. Does NOT have command line support, besides input files, it just opens GUI.
+
+* https://www.nexusmods.com/fallout4/mods/78
+* https://github.com/matortheeternal/bae/
+
 ### xEdit
 
 * https://github.com/TES5Edit/TES5Edit (Fallout 4 version is called [FO4Edit](https://www.nexusmods.com/fallout4/mods/2737))
