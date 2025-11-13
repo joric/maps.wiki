@@ -16,6 +16,13 @@ Bethesda Archive extractor by hexabit. Does NOT have command line support, besid
 
 * https://www.nexusmods.com/fallout4/mods/78 (source code: https://github.com/matortheeternal/bae/)
 
+### JPEGX
+
+JPEXS Free Flash Decompiler. Used to extract SVG icons from Pip-Boy SWF interface.
+
+* https://github.com/jindrapetrik/jpexs-decompiler
+* https://github.com/jindrapetrik/jpexs-decompiler/wiki/Commandline-arguments
+
 ### xEdit
 
 * https://github.com/TES5Edit/TES5Edit (Fallout 4 version is called [FO4Edit](https://www.nexusmods.com/fallout4/mods/2737))
