@@ -8,7 +8,7 @@ Tools for Creation Engine used in Bethesda games (Skyrim, Fallout 4, Fallout Lon
 
 Fallout 4 Script Extender (https://f4se.silverlock.org/). Has Utilities to help with Fallout 4 modding.
 
-* https://f4se.silverlock.org/beta/fallout4_tools_0003.7z (has `ba2extract.exe` and `scriptdump.exe`)
+* https://f4se.silverlock.org/beta/fallout4_tools_0003.7z (contains `ba2extract.exe` and `scriptdump.exe`)
 
 ### BAE
 
