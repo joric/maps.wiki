@@ -23,7 +23,7 @@ Fallout 4 Script Extender. Has Utilities to help with Fallout 4 modding.
 Download:
 
 * https://f4se.silverlock.org/
-* http://f4se.silverlock.org/beta/fallout4_tools_0003.7z
+* https://f4se.silverlock.org/beta/fallout4_tools_0003.7z
 
 ### xEdit
 
