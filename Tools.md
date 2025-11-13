@@ -11,6 +11,20 @@ Bethesda Archive extractor by hexabit. Does NOT have command line support, besid
 * https://www.nexusmods.com/fallout4/mods/78
 * https://github.com/matortheeternal/bae/
 
+### F4SE
+
+Fallout 4 Script Extender. Has Utilities to help with Fallout 4 modding.
+
+
+
+* ba2extract.exe - a command-line tool to extract the contents of ba2 files
+* scriptdump.exe - a command-line tool to disassemble pex files.
+
+Download:
+
+* https://f4se.silverlock.org/
+* http://f4se.silverlock.org/beta/fallout4_tools_0003.7z
+
 ### xEdit
 
 * https://github.com/TES5Edit/TES5Edit (Fallout 4 version is called [FO4Edit](https://www.nexusmods.com/fallout4/mods/2737))
