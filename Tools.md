@@ -4,17 +4,17 @@ This article is about modding and extraction tools for game engines such as Crea
 
 Tools for Creation Engine used in Bethesda games (Skyrim, Fallout 4, Fallout London). I use xEdit with Pascal scripting.
 
-### F4SE
-
-Fallout 4 Script Extender (https://f4se.silverlock.org/). Has Utilities to help with Fallout 4 modding.
-
-* https://f4se.silverlock.org/beta/fallout4_tools_0003.7z (contains `ba2extract.exe` and `scriptdump.exe`)
-
 ### BAE
 
 Bethesda Archive extractor by hexabit. Does NOT have command line support, besides ba2 input files, it just opens GUI.
 
 * https://www.nexusmods.com/fallout4/mods/78 (source code: https://github.com/matortheeternal/bae/)
+
+### F4SE
+
+Fallout 4 Script Extender (https://f4se.silverlock.org/). Has command line utilities to help with Fallout 4 modding.
+
+* https://f4se.silverlock.org/beta/fallout4_tools_0003.7z (contains `ba2extract.exe` and `scriptdump.exe`)
 
 ### JPEGX
 
