@@ -6,7 +6,7 @@ Tools for Creation Engine used in Bethesda games (Skyrim, Fallout 4, Fallout Lon
 
 ### BAE
 
-Bethesda Archive extractor by hexabit. Does NOT have command line support, besides input files, it just opens GUI.
+Bethesda Archive extractor by hexabit. Does NOT have command line support, besides input file list, it just opens GUI.
 
 * https://www.nexusmods.com/fallout4/mods/78
 * https://github.com/matortheeternal/bae/
