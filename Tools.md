@@ -14,10 +14,6 @@ Fallout 4 Script Extender (https://f4se.silverlock.org/). Has Utilities to help 
 
 Bethesda Archive extractor by hexabit. Does NOT have command line support, besides ba2 input files, it just opens GUI.
 
-* ### BAE
-
-Bethesda Archive extractor by hexabit. Does NOT have command line support, besides ba2 input files, it just opens GUI.
-
 * https://www.nexusmods.com/fallout4/mods/84 (source code: https://github.com/matortheeternal/bae/)
 
 ### xEdit
