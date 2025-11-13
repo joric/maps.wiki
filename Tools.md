@@ -15,7 +15,7 @@ Bethesda Archive extractor by hexabit. Does NOT have command line support, besid
 
 Fallout 4 Script Extender (https://f4se.silverlock.org/). Has Utilities to help with Fallout 4 modding.
 
-* https://f4se.silverlock.org/beta/fallout4_tools_0003.7z (ba2extract.exe/scriptdump.exe)
+* https://f4se.silverlock.org/beta/fallout4_tools_0003.7z (contains ba2extract.exe and scriptdump.exe)
 
 ### xEdit
 
