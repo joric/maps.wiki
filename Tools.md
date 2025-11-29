@@ -6,7 +6,7 @@ Tools for Creation Engine used in Bethesda games (Skyrim, Fallout 4, Fallout Lon
 
 ### F4SE
 
-Command line utilities to help with file extraction and dumping. Part of Fallout 4 Script Extender (https://f4se.silverlock.org/). 
+Fallout 4 Script Extender (https://f4se.silverlock.org/). Has command line utilities to help with file extraction.
 
 * https://f4se.silverlock.org/beta/fallout4_tools_0003.7z (contains `ba2extract.exe` and `scriptdump.exe`)
 
