@@ -151,6 +151,12 @@ Proprietary commercial license, wants your credit card for the API key.
 
 JSON-based config. Doesn't seem to support CRS customization ([#3890](https://github.com/maplibre/maplibre-gl-js/issues/3890)).
 
+## Tile size
+
+I use 512x512 px tiles. It's the healthy choice for modern browsers. Official Mapbox Documentation also confirms 512px default. From Mapbox's own Static Tiles API documentation: "The returned raster tile will be 512 pixels by 512 pixels by default."
+There's a practical business reason too. As Mapbox notes: "Requesting 256×256 tiles from the endpoint can have significant cost implications because they are one quarter of the size of 512×512 tiles, thus requiring 4 times as many billable API requests to render the same area."
+So they actively recommend against using 256px tiles to keep your costs lower.
+
 ## References
 
 * https://github.com/Leaflet/Leaflet
