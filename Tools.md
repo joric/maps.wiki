@@ -107,6 +107,12 @@ It's a little bit less complete than FModel, see [#22](https://github.com/Minshu
 
 Usage: `ZenTools.exe ExtractPackages "<input dir>" "<output dir>" -AES=0x... -ZenPackageVersion=Initial`
 
+### UE4SS
+
+The ultimate scripting tool for everything. Also see [SupraTools](https://github.com/joric/SupraTools/wiki) wiki.
+
+* https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/experimental-latest
+
 ### CUE4Parse.CLI
 
 * https://github.com/joric/CUE4Parse.CLI/wiki
