@@ -1,1 +1,1 @@
-Moved to its own wiki, https://github.com/joric/folon/wiki
+Moved to its own wiki for convenience, https://github.com/joric/folon/wiki
