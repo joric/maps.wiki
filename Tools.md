@@ -111,7 +111,7 @@ Usage: `ZenTools.exe ExtractPackages "<input dir>" "<output dir>" -AES=0x... -Ze
 
 * https://github.com/joric/CUE4Parse.CLI/wiki
 
-I maded it.
+I maked these.
 
 ## Unity
 
