@@ -1,5 +1,65 @@
 This article is about modding and extraction tools for game engines such as Creation Engine and Unreal Engine.
 
+## Unreal Engine
+
+Tools for Unreal Engine. I use FModel and pyUE4Parse where possible (doesn't support InvocationLists).
+
+### FModel
+
+* https://github.com/4sval/FModel
+
+Allows exporting entire Unreal Engine maps in JSON (takes a long time and needs a lot of RAM though).
+A 150Mb JSON packs into 6-8Mb and can be parsed on the client (e.g. using gzip or zip library for multi-file archives).
+Used in the unpublished version of the Supraland map. There was about 3-5 second delay to unpack the archive so it was not very snappy.
+
+### pyUE4Parse
+
+* https://github.com/MinshuG/pyUE4Parse
+
+Python library to parse UE files. Used in released [Joric's Supraland](https://github.com/joric/supraland/wiki/Scripts) maps.
+It's a little bit less complete than FModel, see [#22](https://github.com/MinshuG/pyUE4Parse/issues/22).
+
+### Zentools
+
+* https://github.com/LongerWarrior/ZenTools/releases
+
+Usage: `ZenTools.exe ExtractPackages "<input dir>" "<output dir>" -AES=0x... -ZenPackageVersion=Initial`
+
+### UE4SS
+
+The ultimate scripting tool for everything. Also see [SupraTools](https://github.com/joric/SupraTools/wiki) wiki.
+
+* https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/experimental-latest
+
+### CUE4Parse.CLI
+
+* https://github.com/joric/CUE4Parse.CLI/wiki
+
+I maked these.
+
+## Unity
+
+Unity tools. I use uTinyRipper where AssetRipper fails. Also see [Windlands 2](https://github.com/joric/windlands/wiki/) wiki.
+
+### AssetRipper
+
+* https://github.com/AssetRipper/AssetRipper/ (can export the whole Unity game as Unity project for editing)
+* https://sourceforge.net/projects/utinyripper/ (the project AssetRipper originated from, does not crash)
+
+### ES3
+
+There are tools that allow decoding Unity save files in es3 format, e.g. [Blue Prince save files](https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2), i.e. EasySave3 format. They appear to be AES-encrypted JSON files. You can dump AES password with [MelonLoader](https://youtu.be/g-sC2k0OM-I).
+
+* https://github.com/alextusinean/es3-editor, https://es3.tusinean.ro/ (NodeJS-based, but server-side only)
+* https://github.com/BEMZ01/LethalCompanySaveEditor (Python, also GUI tool for Windows)
+
+### Unity Explorer
+
+Unity plugin to exlore Unity games. You need BepInEx or something else to run the mod. Make sure you use compatible versions, i.e. [BepInEx_win_x64_5.4.23.3.zip](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.3/BepInEx_win_x64_5.4.23.3.zip) and [UnityExplorer.BepInEx5.Mono.zip](https://github.com/sinai-dev/UnityExplorer/releases/download/4.8.2/UnityExplorer.BepInEx5.Mono.zip). Trying to use BepInEx 5 with Unity Explorer 6 is a common pitfall. Unzip BepInEx into game folder and unzip Unity Explorer into its plugins folder. Run the game, UI should appear. From there you can use UnityExplorer Freecam to fly, etc.
+
+* https://github.com/BepInEx/BepInEx
+* https://github.com/sinai-dev/UnityExplorer
+
 ## Creation Engine
 
 Tools for Creation Engine used in Bethesda games (Skyrim, Fallout 4, Fallout London). I use xEdit with Pascal scripting.
@@ -81,63 +141,3 @@ The author of Mutagen started [Spriggit](https://mutagen-modding.github.io/Sprig
 * https://github.com/Mutagen-Modding/Spriggit
 
 A tool to facilitate converting Bethesda plugin files to a text based format that can be stored in Git.
-
-## Unreal Engine
-
-Tools for Unreal Engine. I use FModel and pyUE4Parse where possible (doesn't support InvocationLists).
-
-### FModel
-
-* https://github.com/4sval/FModel
-
-Allows exporting entire Unreal Engine maps in JSON (takes a long time and needs a lot of RAM though).
-A 150Mb JSON packs into 6-8Mb and can be parsed on the client (e.g. using gzip or zip library for multi-file archives).
-Used in the unpublished version of the Supraland map. There was about 3-5 second delay to unpack the archive so it was not very snappy.
-
-### pyUE4Parse
-
-* https://github.com/MinshuG/pyUE4Parse
-
-Python library to parse UE files. Used in released [Joric's Supraland](https://github.com/joric/supraland/wiki/Scripts) maps.
-It's a little bit less complete than FModel, see [#22](https://github.com/MinshuG/pyUE4Parse/issues/22).
-
-### Zentools
-
-* https://github.com/LongerWarrior/ZenTools/releases
-
-Usage: `ZenTools.exe ExtractPackages "<input dir>" "<output dir>" -AES=0x... -ZenPackageVersion=Initial`
-
-### UE4SS
-
-The ultimate scripting tool for everything. Also see [SupraTools](https://github.com/joric/SupraTools/wiki) wiki.
-
-* https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/experimental-latest
-
-### CUE4Parse.CLI
-
-* https://github.com/joric/CUE4Parse.CLI/wiki
-
-I maked these.
-
-## Unity
-
-Unity tools. I use uTinyRipper where AssetRipper fails. Also see [Windlands 2](https://github.com/joric/windlands/wiki/) wiki.
-
-### AssetRipper
-
-* https://github.com/AssetRipper/AssetRipper/ (can export the whole Unity game as Unity project for editing)
-* https://sourceforge.net/projects/utinyripper/ (the project AssetRipper originated from, does not crash)
-
-### ES3
-
-There are tools that allow decoding Unity save files in es3 format, e.g. [Blue Prince save files](https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2), i.e. EasySave3 format. They appear to be AES-encrypted JSON files. You can dump AES password with [MelonLoader](https://youtu.be/g-sC2k0OM-I).
-
-* https://github.com/alextusinean/es3-editor, https://es3.tusinean.ro/ (NodeJS-based, but server-side only)
-* https://github.com/BEMZ01/LethalCompanySaveEditor (Python, also GUI tool for Windows)
-
-### Unity Explorer
-
-Unity plugin to exlore Unity games. You need BepInEx or something else to run the mod. Make sure you use compatible versions, i.e. [BepInEx_win_x64_5.4.23.3.zip](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.3/BepInEx_win_x64_5.4.23.3.zip) and [UnityExplorer.BepInEx5.Mono.zip](https://github.com/sinai-dev/UnityExplorer/releases/download/4.8.2/UnityExplorer.BepInEx5.Mono.zip). Trying to use BepInEx 5 with Unity Explorer 6 is a common pitfall. Unzip BepInEx into game folder and unzip Unity Explorer into its plugins folder. Run the game, UI should appear. From there you can use UnityExplorer Freecam to fly, etc.
-
-* https://github.com/BepInEx/BepInEx
-* https://github.com/sinai-dev/UnityExplorer
