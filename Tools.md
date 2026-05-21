@@ -4,7 +4,7 @@ This article is about modding and extraction tools for game engines such as Unre
 
 Tools for Unreal Engine. I use FModel and pyUE4Parse where possible (doesn't support InvocationLists).
 
-* Also see a big collection of tools here: https://github.com/Buckminsterfullerene02/UE-Modding-Tools
+* Also see a big collection of UE tools here: https://github.com/Buckminsterfullerene02/UE-Modding-Tools
 
 ### FModel
 
