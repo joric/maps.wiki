@@ -17,6 +17,10 @@ I have plenty of maps to support already, some lack search, etc., so I need a co
 * Windlands 2 (Unity): https://joric.github.io/windlands/
 * Supraworld (UE5): https://joric.github.io/supraworld/
 
+## Other games
+
+* http://github.com/joric/blueprince
+
 ## License
 
 This is free and unencumbered software released into the public domain.
