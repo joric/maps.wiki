@@ -17,7 +17,7 @@ I have plenty of maps to support already, some lack search, etc., so I need a co
 * Windlands 2 (Unity): https://joric.github.io/windlands/
 * Supraworld (UE5): https://joric.github.io/supraworld/
 * Subnautica 2 (UE5): https://joric.github.io/subnautica/
-* OotSS: https://joric.github.io/ootss/
+* Order of the Sinking Star: https://joric.github.io/ootss/
 
 ## Other games
 
