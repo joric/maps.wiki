@@ -36,6 +36,7 @@ The ultimate scripting tool for everything. Also see [SupraTools](https://github
 ### CUE4Parse.CLI
 
 * https://github.com/joric/CUE4Parse.CLI/wiki
+* https://github.com/joric/CUE4Parse-Python/wiki
 
 I maked these.
 
