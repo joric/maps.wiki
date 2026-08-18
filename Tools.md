@@ -53,7 +53,7 @@ Nightly releases:
 
 * https://assetripper.github.io/AssetRipper/articles/Downloads.html
 
-It's a single executable GUI, but you can build a CLI Tool. This is the last release with console version:
+It's a single executable GUI, but you can build a CLI Tool. This is the last prebuilt console version:
 
 * https://github.com/AssetRipper/AssetRipper/releases/tag/0.2.1.1
 
