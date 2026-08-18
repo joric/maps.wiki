@@ -49,6 +49,10 @@ Unity tools. I use uTinyRipper where AssetRipper fails. Also see [Windlands 2](h
 * https://github.com/AssetRipper/AssetRipper/ (can export the whole Unity game as Unity project for editing)
 * https://sourceforge.net/projects/utinyripper/ (the project AssetRipper originated from, does not crash)
 
+There's also CLI version, may be the ultimate tool.
+
+* https://github.com/MeikoMei16/AssetRipper-CLI
+
 ### ES3
 
 There are tools that allow decoding Unity save files in es3 format, e.g. [Blue Prince save files](https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2), i.e. EasySave3 format. They appear to be AES-encrypted JSON files. You can dump AES password with [MelonLoader](https://youtu.be/g-sC2k0OM-I).
