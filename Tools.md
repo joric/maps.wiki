@@ -48,22 +48,15 @@ Unity tools. I use uTinyRipper where AssetRipper fails. Also see [Windlands 2](h
 
 * https://github.com/AssetRipper/AssetRipper/ (can export the whole Unity game as Unity project for editing)
 * https://sourceforge.net/projects/utinyripper/ (the project AssetRipper originated from, does not crash)
+* https://assetripper.github.io/AssetRipper/articles/Downloads.html (nightly releases)
+* https://github.com/AssetRipper/AssetRipper/releases/tag/0.2.1.1 (last prebuilt version with console)
+* https://github.com/MeikoMei16/AssetRipper-CLI (non-official CLI version)
 
-Nightly releases:
-
-* https://assetripper.github.io/AssetRipper/articles/Downloads.html
-
-It's a single executable GUI, but you can build a CLI Tool. This is the last prebuilt console version:
-
-* https://github.com/AssetRipper/AssetRipper/releases/tag/0.2.1.1
-
-There's also non-official 3rd-party CLI version (may break and get obsolete):
-
-* https://github.com/MeikoMei16/AssetRipper-CLI
+Your best bet to export map is to export full unity project, then use export scripts in unity editor.
 
 ### AssetStudio
 
-Allows browsing and extracting files with CLI (probably your best bet)
+Allows browsing game resources and extracting files with CLI
 
 * https://github.com/perfare/assetstudio (archived)
 * https://github.com/Razviar/assetstudio (modern)
