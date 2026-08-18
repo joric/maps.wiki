@@ -61,6 +61,13 @@ There's also non-official 3rd-party CLI version (may break and get obsolete):
 
 * https://github.com/MeikoMei16/AssetRipper-CLI
 
+### AssetStudio
+
+Allows browsing and extracting files with CLI (probably your best bet)
+
+* https://github.com/perfare/assetstudio (archived)
+* https://github.com/Razviar/assetstudio (modern)
+
 ### ES3
 
 There are tools that allow decoding Unity save files in es3 format, e.g. [Blue Prince save files](https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2), i.e. EasySave3 format. They appear to be AES-encrypted JSON files. You can dump AES password with [MelonLoader](https://youtu.be/g-sC2k0OM-I).
