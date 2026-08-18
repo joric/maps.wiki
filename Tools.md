@@ -49,7 +49,15 @@ Unity tools. I use uTinyRipper where AssetRipper fails. Also see [Windlands 2](h
 * https://github.com/AssetRipper/AssetRipper/ (can export the whole Unity game as Unity project for editing)
 * https://sourceforge.net/projects/utinyripper/ (the project AssetRipper originated from, does not crash)
 
-There's also CLI version, may be the ultimate tool.
+Nightly releases:
+
+* https://assetripper.github.io/AssetRipper/articles/Downloads.html
+
+It's a single executable GUI, but you can build a CLI Tool. This is the last release with console version:
+
+* https://github.com/AssetRipper/AssetRipper/releases/tag/0.2.1.1
+
+There's also non-official 3rd-party CLI version (may break and get obsolete):
 
 * https://github.com/MeikoMei16/AssetRipper-CLI
 
