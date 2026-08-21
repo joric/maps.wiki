@@ -18,7 +18,7 @@ I have plenty of maps to support already, some lack search, etc., so I need a co
 * Supraworld (UE5): https://joric.github.io/supraworld/
 * Subnautica 2 (UE5): https://joric.github.io/subnautica/
 * Order of the Sinking Star: https://joric.github.io/ootss/
-* Cheap Car Repair: https://joric.github.io/fuszerka/
+* Cheap Car Repair (Unity): https://joric.github.io/fuszerka/
 
 ## Other games
 
