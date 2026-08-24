@@ -22,9 +22,9 @@ I have plenty of maps to support already, some lack search, etc., so I need a co
 
 ## Other games
 
-* http://github.com/joric/blueprince
-* http://github.com/joric/sokoban
-* http://github.com/joric/nuts
+* https://joric.github.io/blueprince
+* https://joric.github.io/sokoban
+* https://joric.github.io/nuts
 
 ## License
 
