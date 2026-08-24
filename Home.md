@@ -22,6 +22,8 @@ I have plenty of maps to support already, some lack search, etc., so I need a co
 
 ## Other games
 
+These projects feature playable games with solvers
+
 * https://joric.github.io/blueprince
 * https://joric.github.io/sokoban
 * https://joric.github.io/nuts
