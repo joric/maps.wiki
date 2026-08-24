@@ -22,7 +22,7 @@ I have plenty of maps to support already, some lack search, etc., so I need a co
 
 ## Other games
 
-These projects feature playable games with solvers
+Projects featuring playable games, game wikis and game solvers, that don't technically qualify as maps:
 
 * https://joric.github.io/blueprince
 * https://joric.github.io/sokoban
