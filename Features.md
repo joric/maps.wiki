@@ -1,3 +1,5 @@
 ## Planned
 
-Customizable set of layers for each zoom level
+* Switchable engine (maptalks/leaflet) to fix performance issues
+* Customizable set of layers for each zoom level as in Stalker 2 map
+* Global Fuzzy Search as in Fallout London map
