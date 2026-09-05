@@ -88,6 +88,8 @@ MarkerCluster plugin is pretty good. On changes it's faster to reload all marker
 
 #### Setting CRS in Maptalks
 
+The important thing here is fullExtent, it's not only fixes 404 errors but also remaps marker coordinates.
+
 ```js
   let w = h = 812900;
   let center = [w/2, h/2];
