@@ -33,13 +33,6 @@ The ultimate scripting tool for everything. Also see [SupraTools](https://github
 
 * https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/experimental-latest
 
-### CUE4Parse.CLI
-
-* https://github.com/joric/CUE4Parse.CLI/wiki
-* https://github.com/joric/CUE4Parse-Python/wiki
-
-I maked these.
-
 ## Unity
 
 Unity tools. I use uTinyRipper where AssetRipper fails. Also see [Windlands 2](https://github.com/joric/windlands/wiki/) wiki.
@@ -156,3 +149,23 @@ The author of Mutagen started [Spriggit](https://mutagen-modding.github.io/Sprig
 * https://github.com/Mutagen-Modding/Spriggit
 
 A tool to facilitate converting Bethesda plugin files to a text based format that can be stored in Git.
+
+## My Tools
+
+I maked these.
+
+### CUE4Parse.CLI
+
+Works with UE4/5 assets.
+
+* https://github.com/joric/CUE4Parse.CLI/wiki
+* https://github.com/joric/CUE4Parse-Python/wiki
+
+### Vectorizer
+
+Converts an indexed (no antialiasing) raster polygon map into GeoJSON regions.
+
+* https://github.com/joric/maps/blob/main/tools/vectorizer.py
+
+
+
