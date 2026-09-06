@@ -152,11 +152,9 @@ A tool to facilitate converting Bethesda plugin files to a text based format tha
 
 ## My Tools
 
-I maked these. Also a hint, you don't need `gentiles.py`, just use `vips dzsave`, it's much faster.
-
 ### CUE4Parse.CLI
 
-Works with UE4/5 assets.
+I maked these. Works with UE4/5 assets.
 
 * https://github.com/joric/CUE4Parse.CLI/wiki
 * https://github.com/joric/CUE4Parse-Python/wiki
@@ -167,3 +165,8 @@ Not a tool, rather a script. Converts an indexed (no antialiasing) raster polygo
 
 * https://github.com/joric/maps/blob/main/tools/vectorizer.py
 
+### Gentiles
+
+* https://github.com/joric/maps/blob/main/tools/gentiles.py
+
+Added some stuff, currently obsolete, just use `vips dzsave`, it's much faster.
