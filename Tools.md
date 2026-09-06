@@ -167,6 +167,6 @@ Not a tool, rather a script. Converts an indexed (no antialiasing) raster polygo
 
 ### Gentiles
 
-* https://github.com/joric/maps/blob/main/tools/gentiles.py
-
 Added some stuff, currently obsolete, just use `vips dzsave`, it's much faster.
+
+* https://github.com/joric/maps/blob/main/tools/gentiles.py
