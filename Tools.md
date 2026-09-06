@@ -154,7 +154,7 @@ A tool to facilitate converting Bethesda plugin files to a text based format tha
 
 ### CUE4Parse.CLI
 
-I maked these. Works with UE4/5 assets.
+I maked these. Work with UE4/5 assets.
 
 * https://github.com/joric/CUE4Parse.CLI/wiki
 * https://github.com/joric/CUE4Parse-Python/wiki
