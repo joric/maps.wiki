@@ -163,7 +163,7 @@ Works with UE4/5 assets.
 
 ### Vectorizer
 
-Converts an indexed (no antialiasing) raster polygon map into GeoJSON regions.
+Not a tool, rather a script. Converts an indexed (no antialiasing) raster polygon map into GeoJSON regions.
 
 * https://github.com/joric/maps/blob/main/tools/vectorizer.py
 
