@@ -152,7 +152,7 @@ A tool to facilitate converting Bethesda plugin files to a text based format tha
 
 ## My Tools
 
-I maked these.
+I maked these. Also a hint, you don't need `gentiles.py`, just use `vips dzsave`, it's much faster.
 
 ### CUE4Parse.CLI
 
@@ -166,6 +166,4 @@ Works with UE4/5 assets.
 Converts an indexed (no antialiasing) raster polygon map into GeoJSON regions.
 
 * https://github.com/joric/maps/blob/main/tools/vectorizer.py
-
-
 
