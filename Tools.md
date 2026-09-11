@@ -1,5 +1,26 @@
 This article is about modding and extraction tools for game engines such as Unreal Engine, Unity Engine, and Creation Engine.
 
+## My Tools
+
+### CUE4Parse.CLI
+
+I maked these. Ought to be useful stuff. Works with UE4/5 assets.
+
+* https://github.com/joric/CUE4Parse.CLI/wiki
+* https://github.com/joric/CUE4Parse-Python/wiki
+
+### Regions
+
+Uses rasterio and mapshaper. Converts an indexed (no antialiasing) raster polygon map into GeoJSON regions.
+
+* https://github.com/joric/maps/blob/main/tools/regions.py
+
+### Gentiles
+
+Added some stuff, currently obsolete, just use `vips dzsave`, it's much faster.
+
+* https://github.com/joric/maps/blob/main/tools/gentiles.py
+
 ## Unreal Engine
 
 Tools for Unreal Engine. I use FModel and pyUE4Parse where possible (doesn't support InvocationLists).
@@ -150,23 +171,3 @@ The author of Mutagen started [Spriggit](https://mutagen-modding.github.io/Sprig
 
 A tool to facilitate converting Bethesda plugin files to a text based format that can be stored in Git.
 
-## My Tools
-
-### CUE4Parse.CLI
-
-I maked these. Ought to be useful stuff. Works with UE4/5 assets.
-
-* https://github.com/joric/CUE4Parse.CLI/wiki
-* https://github.com/joric/CUE4Parse-Python/wiki
-
-### Vectorizer
-
-Uses rasterio and mapshaper. Converts an indexed (no antialiasing) raster polygon map into GeoJSON regions.
-
-* https://github.com/joric/maps/blob/main/tools/vectorizer.py
-
-### Gentiles
-
-Added some stuff, currently obsolete, just use `vips dzsave`, it's much faster.
-
-* https://github.com/joric/maps/blob/main/tools/gentiles.py
