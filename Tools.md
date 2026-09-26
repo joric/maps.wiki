@@ -15,13 +15,13 @@ I maked these. Ought to be useful stuff. Works with UE4/5 assets.
 
 Uses rasterio and mapshaper. Converts an indexed (no antialiasing) raster polygon map into GeoJSON regions.
 
-* https://github.com/joric/maps/blob/main/tools/regions.py
+* https://github.com/joric/maptools/blob/main/regions/regions.py
 
 ### Gentiles
 
 Added some stuff, currently obsolete, just use `vips dzsave`, it's much faster.
 
-* https://github.com/joric/maps/blob/main/tools/gentiles.py
+* https://github.com/joric/maptools/blob/main/tiles/gentiles.py
 
 ## Unreal Engine
 
