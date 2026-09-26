@@ -2,6 +2,8 @@ This article is about modding and extraction tools for game engines such as Unre
 
 ## My Tools
 
+Also see https://github.com/joric/maptools
+
 ### CUE4Parse.CLI
 
 I maked these. Ought to be useful stuff. Works with UE4/5 assets.
