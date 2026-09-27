@@ -20,6 +20,12 @@ I have plenty of maps to support already, some lack search, etc., so I need a co
 * Order of the Sinking Star: https://joric.github.io/ootss/
 * Cheap Car Repair (Unity): https://joric.github.io/fuszerka/
 
+## Tools
+
+See https://github.com/joric/maptools
+
+Also read [[Tools]].
+
 ## Other games
 
 Game-related projects featuring playable web games, game wikis and game solvers, that don't technically qualify as maps:
