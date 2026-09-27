@@ -1,6 +1,6 @@
 Welcome to the maps wiki!
 
-This project is supposed to unify API for all game maps and make it easier to add a new map.
+This project is supposed to unify API for all game maps and make it easier to add a new map. It is still in progress.
 
 * Web: https://joric.github.io/maps/
 
