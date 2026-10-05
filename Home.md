@@ -22,7 +22,7 @@ I have plenty of maps to support already, some lack search, etc., so I need a co
 
 ## Tools
 
-See https://github.com/joric/maptools, I recommend remap tool the most.
+See https://github.com/joric/maptools, I recommend remap tool the most: https://joric.github.io/maptools/remap/
 
 Also read [[Tools]].
 
