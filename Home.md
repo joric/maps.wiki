@@ -9,7 +9,7 @@ I have plenty of maps to support already, some lack search, etc., so I need a co
 * Articles: [[Map Engines]], [[Tools]].
 * Map Wikis: [Fallout London](https://github.com/joric/folon/wiki), [Stalker 2](https://github.com/joric/stalker/wiki), [Supraland](https://github.com/joric/supraland/wiki), [Supraworld](https://github.com/joric/supraworld/wiki).
 
-I can capture very large (128k+) UE5 and Unity tilesets pretty easily, read map wikis for more.
+I can capture very large (128k+) UE5 and Unity tilesets pretty easily, read map wikis (Subnautica, Fuszerka, etc.) for more.
 
 ## Maps
 
